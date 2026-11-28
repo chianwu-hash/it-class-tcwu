@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>整本閱讀器合成驗證</title>
+<link rel="stylesheet" href="/shared/image-lightbox.css"><link rel="stylesheet" href="/shared/quiz-textbook-reader.css">
+<style>body{font-family:system-ui;margin:16px;color:#243f37}.hidden{display:none!important}.question{max-width:700px;margin:auto}input{min-width:24px;min-height:24px}</style>
+<main id="fixture" data-subject="英語"><h1>合成閱讀器驗證</h1><p>此頁只有合成資料，不登入、不呼叫正式服務，也不保存作答。</p>
+<article class="question" data-question-id="q"><p>選一項後開啟教材，再返回確認選答保留。</p><label><input type="radio" name="answer" value="a">合成選項</label></article></main>
+<script type="module">
+import {createQuizStudy} from '/shared/quiz-study.mjs';
+const legacy=new URLSearchParams(location.search).has('legacy'),bookId='00000000-0000-4000-8000-000000000001';
+const pages=Array.from({length:legacy?3:545},(_,i)=>({id:'page-'+i,bookId,sequence:String(i+1),printedPages:legacy?[[75],[79,80],[81]][i]:i===0?[]:[i%180+1],label:i===0?'62-1':String(i%180+1),section:'章節'+(Math.floor(i/182)+1),ordinal:i+1,bookTitle:'合成教冊',url:'https://quiz-media.invalid/'+bookId+'/'+String(i+1).padStart(64,'0')}));
+if(legacy)for(const page of pages)for(const key of ['label','section','ordinal','bookTitle'])delete page[key];
+const primary=legacy?0:200;
+const reference=legacy?{bookId,primary:75,references:[75,79,80]}:{bookId,primaryId:pages[primary].id,referenceIds:[pages[primary].id]};
+const snapshot={attempt_id:'a',version_id:'v',document:{questions:[{id:'q'}]},reviews:[],study:{schema:legacy?1:2,kind:'normal',attemptId:'a',versionId:'v',packageId:'p',expectedPageCount:pages.length,pages,references:{q:reference},explanations:{}}};
+window.fixtureStats={authorizedReads:0,imageFetches:0};window.fixturePlan={primaryId:pages[primary].id,pageCount:pages.length,firstId:pages[0].id,lastId:pages.at(-1).id};
+const originalFetch=window.fetch.bind(window);window.fetch=(url,options)=>{if(String(url).startsWith('data:image/'))window.fixtureStats.imageFetches++;return originalFetch(url,options);};
+window.fixtureReader=createQuizStudy({root:document.querySelector('#fixture'),kind:'normal',getSnapshot:()=>snapshot,resolvePage:async url=>{
+ window.fixtureStats.authorizedReads++;
+ const page=pages.find(p=>p.url===url);if(!page)throw Error('synthetic_page_unavailable');
+ return 'data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1100"><rect width="800" height="1100" fill="#fff8e8"/><text x="80" y="150" font-size="48">Synthetic page '+page.id+'</text><text x="80" y="250" font-size="36">'+page.section+' / '+page.label+'</text></svg>');
+}});window.fixtureReader.refresh();
+</script></html>

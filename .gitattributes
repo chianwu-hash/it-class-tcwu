@@ -42,3 +42,5 @@ supabase/quiz-past-oauth-acceptance-rollback.sql text eol=lf
 
 supabase/quiz-partner-register-read-first.sql text eol=lf
 supabase/quiz-partner-register-read-first-rollback.sql text eol=lf
+supabase/quiz-study-whole-book.sql text eol=lf
+supabase/quiz-study-whole-book-rollback.sql text eol=lf
