@@ -31,7 +31,13 @@ test('同頁碼其他書不能代替指定原頁；未知頁、來源版本或�
  ]){const s=snapshot();mutate(s);assert.deepEqual(readQuizStudy(s,'past').references,{});}
 });
 test('整本索引缺未引用頁或重複頁序時也拒絕，不能默默縮成引用頁集合',()=>{
- for(const mutate of [s=>s.study.pages.shift(),s=>{s.study.pages[1].ordinal=1;},s=>{s.study.pages[0].label='';}]){
+ for(const mutate of [s=>s.study.pages.shift(),s=>{s.study.pages[1].ordinal=1;},s=>{s.study.pages[0].label='';},s=>{s.study.pages[2].ordinal=4;}]){
   const s=snapshot();mutate(s);assert.deepEqual(readQuizStudy(s,'past'),{pages:[],references:{},explanations:{}});
+ }
+});
+test('索引故障隱藏教材，不抹去已允許的答後解析',()=>{
+ for(const mutate of [s=>{s.study.pages[0].bookTitle='x'.repeat(161);},s=>{s.study.pages[0].label=' '.repeat(161)+'36';},s=>{s.study.pages[2].ordinal=4;}]){
+  const s=snapshot();s.records.g={};mutate(s);const value=readQuizStudy(s,'past');
+  assert.deepEqual(value.pages,[]);assert.deepEqual(value.references,{});assert.equal(value.explanations.f.text,'送答後才可見的固定解析');
  }
 });

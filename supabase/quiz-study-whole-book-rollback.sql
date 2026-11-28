@@ -2,7 +2,7 @@
 -- New v2 packages must be disabled first. No package, book or student record is deleted.
 begin;
 do $$begin
- if md5(pg_get_functiondef('public.quiz_study_payload(text,uuid,uuid,jsonb)'::regprocedure))<>'95f33b874302404d77fd9a0ebd72e6ed' then raise exception 'study_payload_rollback_baseline_changed';end if;
+ if md5(pg_get_functiondef('public.quiz_study_payload(text,uuid,uuid,jsonb)'::regprocedure))<>'bf351b594ffaa9b12af4aad726aeff4d' then raise exception 'study_payload_rollback_baseline_changed';end if;
  if exists(select 1 from public.quiz_study_packages where provenance->>'readerContract'='whole-book-v2' and enabled) then
   raise exception 'disable_whole_book_packages_before_rollback';
  end if;

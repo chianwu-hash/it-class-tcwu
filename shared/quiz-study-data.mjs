@@ -14,9 +14,12 @@ export function readQuizStudy(snapshot,kind){
  if(![1,2].includes(value?.schema)||value.kind!==kind||value.attemptId!==attempt||value.versionId!==version||typeof value.packageId!=='string')return empty;
  if(!Array.isArray(value.pages)||!value.references||!value.explanations)return empty;
  const text=v=>typeof v==='string'&&v.trim().length>0&&v.length<=160;
- const pages=value.pages.filter(p=>p&&typeof p.id==='string'&&typeof p.bookId==='string'&&typeof p.sequence==='string'&&isSavedMedia(p.url)&&Array.isArray(p.printedPages)&&p.printedPages.every(n=>Number.isInteger(n)&&n>0)&&
+ let pages=value.pages.filter(p=>p&&typeof p.id==='string'&&typeof p.bookId==='string'&&typeof p.sequence==='string'&&isSavedMedia(p.url)&&Array.isArray(p.printedPages)&&p.printedPages.every(n=>Number.isInteger(n)&&n>0)&&
   (value.schema===1?p.printedPages.length>0:text(p.label)&&text(p.section)&&text(p.bookTitle)&&Number.isInteger(p.ordinal)&&p.ordinal>0));
- if(value.schema===2&&(value.expectedPageCount!==pages.length||pages.length!==value.pages.length||new Set(pages.map(p=>p.bookId+':'+p.id)).size!==pages.length||new Set(pages.map(p=>p.bookId+':'+p.ordinal)).size!==pages.length))return empty;
+ if(value.schema===2){
+  const books=[...new Set(pages.map(p=>p.bookId))];
+  if(value.expectedPageCount!==pages.length||pages.length!==value.pages.length||new Set(pages.map(p=>p.bookId+':'+p.id)).size!==pages.length||new Set(pages.map(p=>p.bookId+':'+p.ordinal)).size!==pages.length||books.some(id=>{const order=pages.filter(p=>p.bookId===id).map(p=>p.ordinal);return Math.min(...order)!==1||Math.max(...order)!==order.length;}))pages=[];
+ }
  const references={},explanations={},groups=kind==='past'?snapshot.groups||[]:snapshot.document?.questions||[];
  for(const q of groups){
   const ref=value.schema===1?reviewedStudyReference(kind,q.id,value.references[q.id],pages):value.references[q.id];

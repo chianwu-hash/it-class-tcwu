@@ -22,7 +22,7 @@ CREATE OR REPLACE FUNCTION public.quiz_study_payload(p_kind text, p_attempt uuid
  SET search_path TO ''
 AS $function$
 declare identity jsonb;d jsonb; qa_attempt boolean:=false; private_access boolean:=false;pkg public.quiz_study_packages;link public.quiz_study_items;
- refs jsonb:='{}';explanations jsonb:='{}';pages jsonb;ref jsonb;known boolean;book_ids uuid[]:='{}';key text;field jsonb;reader_book uuid;expected_pages integer:=0;
+ refs jsonb:='{}';explanations jsonb:='{}';pages jsonb;ref jsonb;known boolean;book_ids uuid[]:='{}';key text;field jsonb;reader_book uuid;expected_pages integer:=0;unavailable_books uuid[]:='{}';hidden_groups text[]:='{}';
 begin
  if p_kind='past' then
   select a.acceptance_only,
@@ -70,37 +70,46 @@ begin
    if link.book_id is not null then
     if link.primary_page_id is null or not exists(select 1 from public.quiz_textbooks b where b.id=link.book_id and b.enabled and b.grade=(identity->>'grade')::integer)
      or exists(select 1 from unnest(link.reference_page_ids) page_id where not exists(select 1 from public.quiz_textbook_pages p where p.book_id=link.book_id and p.id=page_id)) then
-      raise exception 'study_reader_reference_invalid';
+      unavailable_books:=array_append(unavailable_books,link.book_id);
+    else
+      if not link.book_id=any(book_ids) then book_ids:=array_append(book_ids,link.book_id);end if;
+      ref:=refs->key;
+      if ref is null then ref:=jsonb_build_object('bookId',link.book_id,'primaryId',link.primary_page_id,'referenceIds',to_jsonb(link.reference_page_ids),'fields','[]'::jsonb);
+      elsif ref->>'bookId'=link.book_id::text then ref:=jsonb_set(ref,'{referenceIds}',(ref->'referenceIds')||to_jsonb(link.reference_page_ids));
+      else hidden_groups:=array_append(hidden_groups,key);end if;
+      if p_kind='past' then ref:=jsonb_set(ref,'{fields}',(ref->'fields')||jsonb_build_array(jsonb_build_object('questionId',link.question_id,'pageId',link.primary_page_id)));end if;
+      refs:=jsonb_set(refs,array[key],ref);
     end if;
-    if not link.book_id=any(book_ids) then book_ids:=array_append(book_ids,link.book_id);end if;
-    ref:=refs->key;
-    if ref is null then ref:=jsonb_build_object('bookId',link.book_id,'primaryId',link.primary_page_id,'referenceIds',to_jsonb(link.reference_page_ids),'fields','[]'::jsonb);
-    elsif ref->>'bookId'=link.book_id::text then ref:=jsonb_set(ref,'{referenceIds}',(ref->'referenceIds')||to_jsonb(link.reference_page_ids));
-    else raise exception 'study_reader_group_book_conflict';end if;
-    if p_kind='past' then ref:=jsonb_set(ref,'{fields}',(ref->'fields')||jsonb_build_array(jsonb_build_object('questionId',link.question_id,'pageId',link.primary_page_id)));end if;
-    refs:=jsonb_set(refs,array[key],ref);
    end if;
    if link.student_explanation is not null and p_disclosed ? link.question_id then
     explanations:=jsonb_set(explanations,array[link.question_id],jsonb_build_object('text',link.student_explanation,'origin',link.origin));
    end if;
   end loop;
   foreach reader_book in array book_ids loop
-   if coalesce(pkg.provenance->'bookPageCounts'->>reader_book::text,'')!~'^[1-9][0-9]{0,7}$' then raise exception 'study_reader_manifest_invalid';end if;
-   expected_pages:=expected_pages+(pkg.provenance->'bookPageCounts'->>reader_book::text)::integer;
+   if reader_book=any(unavailable_books) then continue;end if;
+   if coalesce(pkg.provenance->'bookPageCounts'->>reader_book::text,'')!~'^[1-9][0-9]{0,7}$' then unavailable_books:=array_append(unavailable_books,reader_book);continue;end if;
    if (select count(*) from public.quiz_textbook_pages p where p.book_id=reader_book)<>(pkg.provenance->'bookPageCounts'->>reader_book::text)::integer
     or exists(select 1 from public.quiz_textbook_pages p where p.book_id=reader_book and (
       coalesce(p.provenance#>>'{reader,contract}','')<>'whole-book-v2'
       or coalesce(p.provenance#>>'{reader,ordinal}','')!~'^[1-9][0-9]{0,7}$'
       or coalesce(length(btrim(p.provenance#>>'{reader,label}')),0) not between 1 and 160
       or coalesce(length(btrim(p.provenance#>>'{reader,section}')),0) not between 1 and 160))
+    or exists(select 1 from public.quiz_textbooks b where b.id=reader_book and length(btrim(b.title)) not between 1 and 160)
     or (select count(distinct p.provenance#>>'{reader,ordinal}') from public.quiz_textbook_pages p where p.book_id=reader_book)<>(pkg.provenance->'bookPageCounts'->>reader_book::text)::integer then
-     raise exception 'study_reader_publication_incomplete';
+     unavailable_books:=array_append(unavailable_books,reader_book);continue;
    end if;
+   if (select min((p.provenance#>>'{reader,ordinal}')::integer) from public.quiz_textbook_pages p where p.book_id=reader_book)<>1
+    or (select max((p.provenance#>>'{reader,ordinal}')::integer) from public.quiz_textbook_pages p where p.book_id=reader_book)<>(pkg.provenance->'bookPageCounts'->>reader_book::text)::integer then
+     unavailable_books:=array_append(unavailable_books,reader_book);continue;
+   end if;
+   expected_pages:=expected_pages+(pkg.provenance->'bookPageCounts'->>reader_book::text)::integer;
   end loop;
+  select coalesce(array_agg(id),'{}'::uuid[]) into book_ids from unnest(book_ids) id where not id=any(unavailable_books);
+  select coalesce(jsonb_object_agg(k,v),'{}'::jsonb) into refs from jsonb_each(refs) as pair(k,v) where (v->>'bookId')::uuid=any(book_ids) and not k=any(hidden_groups);
   select coalesce(jsonb_agg(jsonb_build_object('id',p.id,'bookId',p.book_id,'printedPages',p.printed_pages,
    'sequence',p.book_id::text||':'||p.sequence,'url','https://quiz-media.invalid/'||p.book_id::text||'/'||p.sha256,
-   'label',p.provenance#>>'{reader,label}','section',p.provenance#>>'{reader,section}',
-   'ordinal',(p.provenance#>>'{reader,ordinal}')::integer,'bookTitle',b.title)
+   'label',btrim(p.provenance#>>'{reader,label}'),'section',btrim(p.provenance#>>'{reader,section}'),
+   'ordinal',(p.provenance#>>'{reader,ordinal}')::integer,'bookTitle',btrim(b.title))
    order by p.book_id,(p.provenance#>>'{reader,ordinal}')::integer),'[]'::jsonb) into pages
    from public.quiz_textbook_pages p join public.quiz_textbooks b on b.id=p.book_id where p.book_id=any(book_ids);
   return jsonb_build_object('schema',2,'kind',p_kind,'attemptId',p_attempt,'versionId',p_version,'packageId',pkg.id,
