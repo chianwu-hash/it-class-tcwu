@@ -7303,6 +7303,22 @@
      "name": "teacher_notes",
      "not_null": true,
      "type": "jsonb"
+    },
+    {
+     "default": null,
+     "generated": "",
+     "identity": "",
+     "name": "primary_page_id",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "default": "'{}'::text[]",
+     "generated": "",
+     "identity": "",
+     "name": "reference_page_ids",
+     "not_null": true,
+     "type": "text[]"
     }
    ],
    "constraints": [
@@ -7311,7 +7327,7 @@
      "name": "quiz_study_items_book_id_fkey"
     },
     {
-     "def": "CHECK ((((book_id IS NULL) AND (primary_page IS NULL) AND (cardinality(reference_pages) = 0)) OR ((book_id IS NOT NULL) AND (primary_page > 0) AND (primary_page = ANY (reference_pages)))))",
+     "def": "CHECK (COALESCE((((primary_page_id IS NULL) AND (cardinality(reference_page_ids) = 0) AND (((book_id IS NULL) AND (primary_page IS NULL) AND (cardinality(reference_pages) = 0)) OR ((book_id IS NOT NULL) AND (primary_page > 0) AND (primary_page = ANY (reference_pages))))) OR ((book_id IS NOT NULL) AND (primary_page IS NULL) AND (cardinality(reference_pages) = 0) AND (primary_page_id IS NOT NULL) AND ((length(primary_page_id) >= 1) AND (length(primary_page_id) <= 160)) AND (primary_page_id = ANY (reference_page_ids)) AND (array_position(reference_page_ids, NULL::text) IS NULL))), false))",
      "name": "quiz_study_items_check"
     },
     {
@@ -7505,7 +7521,7 @@
      "name": "quiz_textbook_pages_pkey"
     },
     {
-     "def": "CHECK (((cardinality(printed_pages) > 0) AND (0 < ALL (printed_pages))))",
+     "def": "CHECK (COALESCE((((cardinality(printed_pages) > 0) AND (0 < ALL (printed_pages))) OR ((cardinality(printed_pages) = 0) AND ((provenance #>> '{reader,contract}'::text[]) = 'whole-book-v2'::text) AND ((length(btrim((provenance #>> '{reader,label}'::text[]))) >= 1) AND (length(btrim((provenance #>> '{reader,label}'::text[]))) <= 160)))), false))",
      "name": "quiz_textbook_pages_printed_pages_check"
     },
     {

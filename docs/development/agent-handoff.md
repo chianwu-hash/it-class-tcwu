@@ -1,8 +1,8 @@
 # 九年級二段效率檢討：恢復整本閱讀、批次交付優先
 
 - 使用者2026-11-29要求Codex與Claude檢討重複耗時原因；維持原訂品質、先完成二段考古卷再做三段。課本及教冊須整本可翻閱、按頁載入、有限快取並逐題開到對應頁。本輪僅一人使用，夥伴練功沿用，暫不驗證，不當成本輪阻塞。
-- Codex為本worktree唯一寫入者，持有閱讀器／媒體共用檔、測試及候選SQL；[PR #674](https://github.com/chianwu-hash/it-class-tcwu/pull/674)未發布、SQL未套用。14項本機測試、21生成物及25項桌手機合成操作通過；英語111位置、17組配題及545頁教材為候選，不能算正式完成。
-- 效率分析已逐點核實；新增契約的有效Claude唯讀審查提出三項問題，已修正並加測教材故障時仍保留作答／解析。下一步：PR/main及相容前端發布、明確SQL核准與snapshot/livecheck、固定資料登錄／全量讀回／正式抽驗。[範圍與收據](quiz-whole-book-reader-20261129.md)。
+- [PR #674](https://github.com/chianwu-hash/it-class-tcwu/pull/674)已由乾淨main發布；使用者核准SQL已套用，production snapshot及live check通過。14項本機測試、21生成物及25項桌手機合成操作沿用；英語111位置、17組配題及545頁教材仍待正式登錄與驗收，不能算完成。Codex持有本次收據／snapshot寫入。
+- 效率分析已逐點核實；新增契約的有效Claude唯讀審查提出三項問題，已修正並加測教材故障時仍保留作答／解析。下一步：私有素材SHA對帳、固定資料登錄／全量讀回／正式抽驗。[範圍與收據](quiz-whole-book-reader-20261129.md)。
 
 # 九年級二段社會57份固定配題：正式啟用及代表驗收通過
 
@@ -15,6 +15,7 @@
 
 | 狀態 | agent | 日期 | main來源 | 基準正式 | 變更 | 結果 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 已完成 | Codex-g9-whole-book-20261129 | 2026-11-28T23:23:32.485Z | `5b675a0` | `dpl_CsvUENrtyDBMyap8V8KA6rpgproz` | grade3/115-1/partner-practice.html、grade3/115-1/past-exam.html、grade3/115-1/quiz-library.html、grade3/115-1/quiz.html、grade4/115-1/partner-practice.html、grade4/115-1/past-exam.html、grade4/115-1/quiz-library.html、grade4/115-1/quiz.html、grade6/115-1/partner-practice.html、grade6/115-1/past-exam.html、grade6/115-1/quiz-library.html、grade6/115-1/quiz.html、grade9/115-1/partner-practice.html、grade9/115-1/past-exam.html、grade9/115-1/quiz-library.html、grade9/115-1/quiz.html、shared/quiz-media.mjs、shared/quiz-study-data.mjs、shared/quiz-textbook-reader.css、shared/quiz-textbook-reader.mjs、shared/quiz-workshop/generated/assets.json、shared/quiz-workshop/generated/past.css、shared/quiz-workshop/generated/quiz.css | `dpl_5v7dxBTV8yJ3Gi8Ayc3UP71Eye1k`／回滾 `dpl_CsvUENrtyDBMyap8V8KA6rpgproz`（eolOnly 0） |
 | 已完成 | Codex-g9-active-entry-20261129 | 2026-11-28T18:49:45.994Z | `bf21eb2` | `dpl_AUUheQHf367M9szxoPqAfiJm4ng1` | shared/quiz-library.mjs、shared/quiz-workshop/generated/assets.json、grade3/115-1/partner-practice.html、grade3/115-1/past-exam.html、grade3/115-1/quiz-library.html、grade3/115-1/quiz.html、grade4/115-1/partner-practice.html、grade4/115-1/past-exam.html、grade4/115-1/quiz-library.html、grade4/115-1/quiz.html、grade6/115-1/partner-practice.html、grade6/115-1/past-exam.html、grade6/115-1/quiz-library.html、grade6/115-1/quiz.html、grade9/115-1/partner-practice.html、grade9/115-1/past-exam.html、grade9/115-1/quiz-library.html、grade9/115-1/quiz.html | `dpl_CsvUENrtyDBMyap8V8KA6rpgproz`／回滾 `dpl_AUUheQHf367M9szxoPqAfiJm4ng1`（eolOnly 0） |
 
 # 九年級主動重點入口：補上考古專區連結
