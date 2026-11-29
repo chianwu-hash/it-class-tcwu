@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "fixed-plan-native-validated-not-formally-applied",
+  "status": "initial-batch-activated-and-formally-verified",
   "planFileSha256": "292a9d137b3ffb28d25f9cb049ea67faae19c455a93a4867d82c6463f7a68a4f",
   "materialsSchoolYear": 115,
   "originalVersionsAndAnswersPreserved": true,
@@ -317,6 +317,7 @@
       }
     }
   ],
-  "formalOAuthAccepted": false,
-  "secondExamAllComplete": false
+  "formalOAuthAccepted": true,
+  "secondExamAllComplete": false,
+  "formalProof": "zhongzheng-g9-english-first-binding-formal-proof-20261129.json"
 }
