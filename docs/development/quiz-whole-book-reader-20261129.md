@@ -24,3 +24,10 @@
 - Claude實際提供效率分析；該次supervisor因共用origin/main推進而拒絕回覆驗證，工作檔diff未變。Codex逐點核實後採用上述措施；未採用新增「545頁全部人工目視」關卡，也未把五筆教材缺對照誤稱為五筆缺配題。
 - 新共用契約另經一次有效的Claude唯讀審查；三項索引／解析降級問題已按建議修正，並以針對性測試核實，不將審查標記冒稱正式發布接受。
 - 追蹤各卷可交付／正式完成數、確定性步驟重做數、準備與發布耗時；沒有完整耗時計，不宣稱效率倍率。
+
+## 正式功能與資料庫套用紀錄
+
+- [PR #674](https://github.com/chianwu-hash/it-class-tcwu/pull/674) 已合併；乾淨 main `5b675a0` 由發布腳本完成 start／deploy／promote。完整檔案樹比對 `ok:true`，23 變更／0 新增／0 移除／0 換行差異；正式部署 `dpl_5v7dxBTV8yJ3Gi8Ayc3UP71Eye1k`，回滾基準 `dpl_CsvUENrtyDBMyap8V8KA6rpgproz`。
+- 使用者已明確核准 PR #674 SQL；2026-11-29 從乾淨 main `42d1607` 套用，先確認 SQL 位元組與核准版本相同。來源 SQL SHA-256：`53d60205274f8990656eadfec549304650fb8c8651f85a45f5a84a640bb0affc`；交易內核對函式 MD5 從 `880aa459a85f01430d851eb7d2f25f8f` 變為 `bf351b594ffaa9b12af4aad726aeff4d`。
+- 已重新產生 production snapshot，`db-snapshot-check.mjs --live` 通過：182 函式、113 資料表、21 政策、22 觸發器，失敗 0。既有舊 SQL 覆蓋提醒保持，不重跑舊修正檔。
+- 本次套用未登錄或啟用任何新版教材包，不修改原卷、答案、分數、作答或教材釘選；英語 545 頁仍待私有素材對帳、固定資料登錄、全量正式讀回及適用 OAuth 抽驗。功能已發布不代表二段考古卷已全部完成；三段尚待接續。
