@@ -1,0 +1,39 @@
+{
+  "atUtc": "2026-11-29T00:36:07.851Z",
+  "passed": true,
+  "nativePostgreSQL": true,
+  "engine": "PGlite PostgreSQL WASM, isolated memory database",
+  "planFileSha256": "292a9d137b3ffb28d25f9cb049ea67faae19c455a93a4867d82c6463f7a68a4f",
+  "transactionModuleSha256": "6e1d354cfc7ea8e1b8a157290b3e8a212feb97aeb622b293d2568aedef0c2e0c",
+  "sqlHashes": {
+    "rehearsal": "65e0a2a37ed548bb6a518337b5c01e5afd8b32bd368bc5f115d4d8eafb2af2fe",
+    "activate": "f52aaae200c47bf4222ccef4c491a5753cdfc06ce68261c225e21e2db8d23777",
+    "detach": "969be450b8479880b17e76d455375cb8386e294c37ec41be3334ee3103478466",
+    "restore": "465c42ac3e22d83c782075d029b6fc5815d247d9e3820de26462ad3889a0d6bb"
+  },
+  "realCommittedTriggersInstalled": [
+    "quiz_past_versions.quiz_past_immutable",
+    "quiz_study_attempts.study_immutable",
+    "quiz_study_items.study_immutable",
+    "quiz_study_items.study_insert_guard",
+    "quiz_study_packages.study_immutable",
+    "quiz_textbook_pages.study_immutable",
+    "quiz_textbook_pages.study_insert_guard",
+    "quiz_textbooks.study_immutable",
+    "quiz_versions.quiz_version_meta"
+  ],
+  "practiceDocuments": 17,
+  "topicBindings": 20,
+  "studyItems": 141,
+  "publicationPages": 545,
+  "allPastReferencesMatched": 107,
+  "allNormalReferencesMatched": 34,
+  "authorizedGuidePageDescriptors": 545,
+  "crossUserGuidePageDenials": 545,
+  "rehearsalLeavesNoRows": true,
+  "duplicateActivationRejected": true,
+  "enabledPublicationPagesImmutable": true,
+  "detachRestorePreservesAttemptsAndPins": true,
+  "formalWrites": false,
+  "formalOAuth": false
+}

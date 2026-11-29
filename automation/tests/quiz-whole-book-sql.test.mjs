@@ -11,9 +11,12 @@ test('整本教材真SQL：重複頁碼、章首頁、全量索引、既有版�
  try{
   await db.exec(await fs.readFile('supabase/quiz-past-exams.sql','utf8'));
   await db.exec(await fs.readFile('supabase/quiz-study.sql','utf8'));
-  const snapshot=await fs.readFile('supabase/production-snapshot/functions.sql','utf8');
-  const baselineMd5=snapshot.match(/-- quiz_study_payload\([^\n]*md5=([a-f0-9]{32})/)[1];
-  const original=snapshot.match(/CREATE OR REPLACE FUNCTION public\.quiz_study_payload\([\s\S]*?end\$function\$;/)[0];
+  // The production snapshot advances after deployment; rollback retains the
+  // exact pre-migration function needed to exercise the forward migration.
+  const forward=await fs.readFile('supabase/quiz-study-whole-book.sql','utf8');
+  const rollback=await fs.readFile('supabase/quiz-study-whole-book-rollback.sql','utf8');
+  const baselineMd5=forward.match(/<>\s*'([a-f0-9]{32})'/)[1];
+  const original=rollback.match(/CREATE OR REPLACE FUNCTION public\.quiz_study_payload\([\s\S]*?end\$function\$;/)[0];
   await db.exec(original);
   await db.exec(await fs.readFile('supabase/quiz-study-whole-book.sql','utf8'));
   const [book,bank,version,session,pack]=Array.from({length:5},randomUUID);
