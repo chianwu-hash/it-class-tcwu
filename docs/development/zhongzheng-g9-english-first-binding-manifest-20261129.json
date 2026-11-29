@@ -1,0 +1,322 @@
+{
+  "schema": 1,
+  "status": "fixed-plan-native-validated-not-formally-applied",
+  "planFileSha256": "292a9d137b3ffb28d25f9cb049ea67faae19c455a93a4867d82c6463f7a68a4f",
+  "materialsSchoolYear": 115,
+  "originalVersionsAndAnswersPreserved": true,
+  "generalPoolMemberWrites": 0,
+  "beforeAnswerGuideReadingAllowed": true,
+  "readerContract": "whole-book-v2",
+  "counts": {
+    "originalPositions": 111,
+    "materialLinkedPositions": 107,
+    "materialMissingPositions": 4,
+    "practiceBanks": 17,
+    "topicLinks": 20,
+    "practicePlacements": 34,
+    "uniquePublisherSources": 32,
+    "guideBooks": 1,
+    "completeGuidePages": 545,
+    "studyPackages": 19,
+    "studyItems": 141
+  },
+  "papers": [
+    {
+      "paperId": "zhongzheng-113-1-g9-exam2-english",
+      "sourceVersion": "c218b70f-a015-3bc7-18e0-5ede70beff16",
+      "sourceDocumentSha256": "57bc0d4dced984bce945dd5b169b7ba3d7e98cce59de0341910872a0eeca5f6b",
+      "mapFileSha256": "0f20599f2070fe7f77359f5e32a6a54fbaa13a309c81b2cc230067de54c85e9f"
+    },
+    {
+      "paperId": "zhongzheng-114-1-g9-exam2-english",
+      "sourceVersion": "bb06ffec-8e02-451f-3a11-d960adaa660d",
+      "sourceDocumentSha256": "8ad3bafbf332ab3419e3930d1d9178d722db8c349ca63e158deab0ccf6ff3be4",
+      "mapFileSha256": "50fdb9919e0a21af0bc9fccdaef10c8e8f99d82fb506fd8b15b5f8db47c606c4"
+    }
+  ],
+  "books": [
+    {
+      "id": "f4dd1bec-c79c-5f86-94e2-a4bb3ca252c6",
+      "grade": 9,
+      "school_year": 115,
+      "semester": 1,
+      "source_sha256": "50d8493f4149dcb430f0588becf660e4b28195df7f5624cf161f1258b3129a76"
+    }
+  ],
+  "practices": [
+    {
+      "conceptId": "g9-en-emotion",
+      "title": "分清感受與造成感受的特質",
+      "bankId": "0b94823c-f984-48cb-bc86-0d9b5f9538a2",
+      "versionId": "818c6221-b2f9-4cba-ba3e-0507887495a2",
+      "packageId": "bbc88377-8411-45c8-903e-c67a4f506f43",
+      "documentSha256": "2c55bdfd7e50bb133612fa37bf43f58e4d26cce24f55b0da38792ea809a4f93d",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "練情緒用語與情境搭配；不宣稱已涵蓋所有-ed／-ing句構。"
+      }
+    },
+    {
+      "conceptId": "g9-en-tired",
+      "title": "表達對某件事感到厭倦",
+      "bankId": "cede6864-c200-4536-90d1-490f00c6f572",
+      "versionId": "22bbc61f-3b21-4478-8cb3-2dcd2e77cd1b",
+      "packageId": "2dd55148-104c-4664-8ae6-db30d36aeb15",
+      "documentSha256": "e13c0f52b18eb25a434005ac80c6f3fe51c11e0538b550d12da23ff52537b3cf",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "依原題語境練習此詞語或句型，不冒稱涵蓋整章。"
+      }
+    },
+    {
+      "conceptId": "g9-en-whinf",
+      "title": "用疑問詞加不定詞表達該做什麼",
+      "bankId": "ecf86664-9f00-4bd7-8709-ff52075a846a",
+      "versionId": "d6ecf92f-da12-4cc5-96d4-27540cd7fdad",
+      "packageId": "8f95f1ad-bea5-4a5d-93ae-a42a1c6872f4",
+      "documentSha256": "1022fb55363b6cc340560bee327778be2c57faf758909f97a228962f14882236",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "依原題語境練習此詞語或句型，不冒稱涵蓋整章。"
+      }
+    },
+    {
+      "conceptId": "g9-en-whclause",
+      "title": "間接問句使用陳述語序",
+      "bankId": "30e55565-d9b3-4d64-8787-134a92974965",
+      "versionId": "df7560cd-d671-4af7-8688-31b29faa8ba1",
+      "packageId": "b88f25d4-9053-4ccd-9dfa-c5111379471f",
+      "documentSha256": "6e41b79a3eae7f8448b42ba4d28017b030676e7d904a8f3509ba5ab2f1e6921e",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "一題核一般間接問句語序，一題辨認疑問詞作主詞的特例。"
+      }
+    },
+    {
+      "conceptId": "g9-en-whether",
+      "title": "用whether或if表達是否",
+      "bankId": "a2108c89-95a0-411b-a1c8-07ef32389253",
+      "versionId": "7992d886-e113-4f6a-b73d-c123e903a17a",
+      "packageId": "ccf1ff46-7cd9-4d35-8c12-a45a2fb65c6b",
+      "documentSha256": "a2bc38f0a87627d4d520e3844eca9c876362df464cab44ec16e944ce6569f7f0",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "一題選whether，一題區分是否子句中的未來式；不當作條件if規則。"
+      }
+    },
+    {
+      "conceptId": "g9-en-below",
+      "title": "分辨圖中的相對位置",
+      "bankId": "ed8f4162-0267-4d99-b1a6-770a8b9ce039",
+      "versionId": "cd39fbcf-aae8-4786-88df-e729417ded21",
+      "packageId": "eed54595-6513-4fc4-9f62-a03da3b86f7d",
+      "documentSha256": "ad41983ee3b0aa636021fdee6c0c4de1368f70509d673143819c79e46f4d1b07",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "兩題為文字情境的下方位置；不宣稱已驗原卷的讀圖辨位。"
+      }
+    },
+    {
+      "conceptId": "g9-en-toe",
+      "title": "依情境辨認腳趾",
+      "bankId": "eea8455e-f0f5-40c1-8539-27ede4ac5197",
+      "versionId": "962e41cb-50c4-4025-b800-8164f70ef832",
+      "packageId": "e0b4075e-6d90-4b21-ba25-1d69dd7a1f5a",
+      "documentSha256": "e4dd107b96c3fb5ea199500c473261ba5e23ce3d59784dc04e988c2a3cd82a93",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "第一題辨認腳趾，第二題對照戴戒指的手指；第二題不是另一道toe填空。"
+      }
+    },
+    {
+      "conceptId": "g9-en-interest",
+      "title": "區分interest動詞與情緒形容詞",
+      "bankId": "03c306e0-4fe5-4c00-a4d4-507f60ba882a",
+      "versionId": "27d3e553-ebbe-4eaf-b7cc-0a8dd128c8fd",
+      "packageId": "338c1d74-161e-4e12-ae11-94b7e417be41",
+      "documentSha256": "7311a14dd488b99eb5cb2d3ed3c053dd44d28d60c1ee3c66b8e07db0ec4db79e",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "一題練interest動詞目的用法，一題練be interested in；不把動詞與形容詞混為同一結構。"
+      }
+    },
+    {
+      "conceptId": "g9-en-interview",
+      "title": "辨認採訪與專訪",
+      "bankId": "9d60042a-6fc5-4561-9ed5-1e32c1734734",
+      "versionId": "15e6c7f1-a7c0-49a7-97bd-cd92154ceea7",
+      "packageId": "31271337-f621-4eaf-9435-339a05efa722",
+      "documentSha256": "76352b4f9e47c80e489f7756d0474bf47a5d9764d5aa9f5928c4e94b5bd283a8",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "依原題語境練習此詞語或句型，不冒稱涵蓋整章。"
+      }
+    },
+    {
+      "conceptId": "g9-en-crazy",
+      "title": "用形容詞描述想法",
+      "bankId": "b0512524-dce4-4930-a1d2-9b4b1cfe6af5",
+      "versionId": "22769f8e-aaf9-4e67-a284-fe4230816bec",
+      "packageId": "dd73c880-fa03-43b1-acf3-fccb6397556a",
+      "documentSha256": "f8e0d80cadb3f88cd42f5252f032d1c0b9d97cedd9736c45ec8b5bec9008ccd5",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "依原題語境練習此詞語或句型，不冒稱涵蓋整章。"
+      }
+    },
+    {
+      "conceptId": "g9-en-list",
+      "title": "用list整理待辦事項",
+      "bankId": "4bbeb38d-dea2-4401-9a3e-4b86cb304fee",
+      "versionId": "280fae74-3a49-49c7-9026-96485aa2f9b6",
+      "packageId": "165334ee-c85c-47c4-9dc2-100d533ddf56",
+      "documentSha256": "363fc268d8f4403ac695c915d3f5b5060f6cc524f956da182eb63f6762c8eaf2",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "依原題語境練習此詞語或句型，不冒稱涵蓋整章。"
+      }
+    },
+    {
+      "conceptId": "g9-en-fact",
+      "title": "區分事實與流傳說法",
+      "bankId": "a394db8f-3748-4b24-9316-234b9b37936a",
+      "versionId": "369291f7-b3f6-4af1-9906-29baefc6d757",
+      "packageId": "f5f2b2b9-2e0e-46b4-8352-91f5a611cf33",
+      "documentSha256": "8ee5e45673f80aa7564254dd7ac266199f4fa71abd67fc69cc74d5ef8de1cb37",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "一題辨認fact字義，一題練分享前fact-check；未涵蓋完整文章論證。"
+      }
+    },
+    {
+      "conceptId": "g9-en-habit",
+      "title": "表達養成習慣",
+      "bankId": "73f12534-8901-4684-84a8-0dce7f6947e7",
+      "versionId": "433be805-435c-4f78-ae35-e115c8671239",
+      "packageId": "fbdcd386-aa83-4c97-968a-4d8cdd96740c",
+      "documentSha256": "48926a234fa33f39ffae16edf9234c155b157fce85da3b80855f1398c511296e",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "依原題語境練習此詞語或句型，不冒稱涵蓋整章。"
+      }
+    },
+    {
+      "conceptId": "g9-en-fool",
+      "title": "用fool表達愚弄",
+      "bankId": "d4293cbd-cab0-4e7e-ac89-d09393a388a1",
+      "versionId": "b3344b3e-458e-4d1b-a4bd-7d77d4baf724",
+      "packageId": "035609a3-45ec-4925-8f3e-4a4af2c22817",
+      "documentSha256": "c595ff3e69deb7058843647d7f5c75ef0f330495dcd620e2a4ad1e9548d41f4f",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "依原題語境練習此詞語或句型，不冒稱涵蓋整章。"
+      }
+    },
+    {
+      "conceptId": "g9-en-roll",
+      "title": "依情境使用roll down",
+      "bankId": "d89d38f3-6207-4b3e-8d92-f826f9f3cd60",
+      "versionId": "584d58c3-030c-46d6-922a-b096b150d208",
+      "packageId": "995df00b-0fad-426c-bbcf-86a232aa7445",
+      "documentSha256": "f3affd5f96d7f8d1f62754d6c9c61f082010163fc6d4bb0db8792081d6237a44",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "依原題語境練習此詞語或句型，不冒稱涵蓋整章。"
+      }
+    },
+    {
+      "conceptId": "g9-en-news",
+      "title": "分享前查證新聞",
+      "bankId": "cf67a178-2685-4a5b-865c-38282318da66",
+      "versionId": "bc703454-23b8-44c7-9e53-ced361e1da50",
+      "packageId": "008e49bd-ec29-4637-b385-cd908e708806",
+      "documentSha256": "fad7f3638be9e31112f29c6c00367dbd4ebbeb49c12aaf82aa3a4af45bc13cd9",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "練查核動作與來源可信度詞彙；不宣稱兩題已涵蓋原卷全部新聞查證閱讀能力。"
+      }
+    },
+    {
+      "conceptId": "g9-en-tags",
+      "title": "附加問句依主要子句判斷",
+      "bankId": "de7866c9-21af-423d-a7a5-a2664832cea1",
+      "versionId": "012d6da1-72e3-4f14-8e30-4d6a63da921b",
+      "packageId": "00fdca93-6ccb-446e-afc8-af97d848d522",
+      "documentSha256": "1607110809aef2057f003f7047dd1994f0bcb2284937672baca13d852df7fb7a",
+      "coverage": {
+        "sourceGroups": 2,
+        "originalSubquestions": 2,
+        "convertedSubquestions": 2,
+        "allOriginalSharedMaterialPreserved": true,
+        "semanticMatch": "reviewed",
+        "boundary": "練there be及過去進行式的基本附加問句；尚無本組because從屬句干擾例。"
+      }
+    }
+  ],
+  "formalOAuthAccepted": false,
+  "secondExamAllComplete": false
+}
