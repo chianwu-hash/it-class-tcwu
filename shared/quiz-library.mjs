@@ -52,14 +52,41 @@ for(const [view,label,panel] of views){
 el('cloud-library').querySelector('.filters').before(tabs);
 const scopeBox=document.createElement('section');scopeBox.id='practice-scope';scopeBox.className='practice-scope';
 scopeBox.innerHTML='<h2>選擇複習範圍</h2><div class="practice-scope-options" role="group" aria-label="複習範圍"></div><p>之前的卷仍可複習，已開始的練習可以繼續完成。</p>';
-for(const [value,label]of practiceScopeOptions(pageGrade)){const b=document.createElement('button');b.type='button';b.textContent=label;b.dataset.scope=value;b.setAttribute('aria-pressed',String(value===practiceScope));b.addEventListener('click',()=>{if(composer.setPracticeScope(value)===false)return;practiceScope=value;for(const n of scopeBox.querySelectorAll('button'))n.setAttribute('aria-pressed',String(n===b));render();});scopeBox.querySelector('.practice-scope-options').append(b);}
+let pastScope='all';
+const separatePastScope=()=>pageGrade===9&&activeView==='past';
+function showScopeButtons(){
+ const group=scopeBox.querySelector('.practice-scope-options');
+ const separate=separatePastScope();
+ if(group.dataset.past===String(separate)){
+  for(const button of group.children)button.setAttribute('aria-pressed',String(button.dataset.scope===(separate?pastScope:practiceScope)));
+  return;
+ }
+ group.dataset.past=String(separate);
+ group.replaceChildren();
+ for(const [value,label] of practiceScopeOptions(pageGrade,{past:separate})){
+  const button=document.createElement('button');
+  button.type='button';button.textContent=label;button.dataset.scope=value;
+  button.setAttribute('aria-pressed',String(value===(separate?pastScope:practiceScope)));
+  button.addEventListener('click',()=>{
+   if(separate)pastScope=value;
+   else{
+    if(composer.setPracticeScope(value)===false)return;
+    practiceScope=value;
+   }
+   for(const other of group.children)other.setAttribute('aria-pressed',String(other===button));
+   render();
+  });
+  group.append(button);
+ }
+}
+showScopeButtons();
 tabs.before(scopeBox);composer.setPracticeScope(practiceScope);
 const continueBox=document.createElement('section');continueBox.id='continue-practice';continueBox.className='continue-practice';continueBox.hidden=true;el('compose-entry').before(continueBox);
 const home=initLibraryHome({tabs,scopeBox,ownSection,continueBox});
-function applyView(){ownSection.hidden=activeView!=='mine'||!studentView;presetSection.hidden=activeView!=='preset';pastSection.hidden=activeView!=='past'||!studentView;el('wrong-panel').hidden=activeView==='wrong'?false:true;scopeBox.hidden=activeView==='wrong';el('cloud-library').querySelector('.filters').hidden=activeView==='wrong';el('cloud-status').hidden=activeView==='wrong';for(const b of tabs.children){const selected=b.dataset.view===activeView;b.setAttribute('aria-selected',String(selected));b.tabIndex=selected?0:-1;}}
+function applyView(){showScopeButtons();ownSection.hidden=activeView!=='mine'||!studentView;presetSection.hidden=activeView!=='preset';pastSection.hidden=activeView!=='past'||!studentView;el('wrong-panel').hidden=activeView==='wrong'?false:true;scopeBox.hidden=activeView==='wrong';el('cloud-library').querySelector('.filters').hidden=activeView==='wrong';el('cloud-status').hidden=activeView==='wrong';for(const b of tabs.children){const selected=b.dataset.view===activeView;b.setAttribute('aria-selected',String(selected));b.tabIndex=selected?0:-1;}}
 function showView(view){activeView=views.some(v=>v[0]===view)?view:'preset';history.replaceState(null,'',location.pathname+location.search+(activeView==='wrong'?'#wrong':activeView==='mine'?'#mine':activeView==='past'?'#past-exams':''));applyView();wrongQuestions.activate(activeView==='wrong');}
 function focusOwnPaper(){if(activeView!=='mine'||!focusPaperId)return;const card=[...el('my-papers').querySelectorAll('[data-session-id]')].find(n=>n.dataset.sessionId===focusPaperId);if(card){const folder=card.closest('details');if(folder)folder.open=true;card.querySelector('.paper-start').focus();focusPaperId=null;}}
-document.addEventListener('quiz-show-own',e=>{el('subject-filter').value='';scopeBox.querySelector('[data-scope="all"]').click();render();showView('mine');focusPaperId=e.detail.sessionId;el('my-papers-title').focus();focusOwnPaper();el('cloud-status').textContent='已切到全部範圍與全部科目，方便找到剛儲存的自組卷。';});
+document.addEventListener('quiz-show-own',e=>{el('subject-filter').value='';showView('mine');scopeBox.querySelector('[data-scope="all"]').click();render();focusPaperId=e.detail.sessionId;el('my-papers-title').focus();focusOwnPaper();el('cloud-status').textContent='已切到全部範圍與全部科目，方便找到剛儲存的自組卷。';});
 addEventListener('hashchange',()=>showView(viewFromHash()));
 const node = (tag, text, className) => {
   const n = document.createElement(tag); if (text !== undefined) n.textContent = text;
@@ -130,7 +157,7 @@ function render() {
     list.append(a);
   }
   el('cloud-status').textContent = `進度已從${localContext?'本機測試資料庫':'雲端'}讀取`;
-  const visiblePast=hasPastExams&&studentView?pastPaperDisplays(pastPapers).filter(p=>p.grade===pageGrade&&(!subject||subject===p.subject)&&(matchesPracticeScope(paperPracticeScope(p,{past:true}),practiceScope)||paperPracticeScope(p,{past:true})==='unknown')):[];
+  const visiblePast=hasPastExams&&studentView?pastPaperDisplays(pastPapers).filter(p=>p.grade===pageGrade&&(!subject||subject===p.subject)&&(matchesPracticeScope(paperPracticeScope(p,{past:true}),pageGrade===9?pastScope:practiceScope)||paperPracticeScope(p,{past:true})==='unknown')):[];
   for(const p of visiblePast){
     const card=node('article',undefined,'paper-card');card.dataset.subject=p.subject;card.dataset.kind='past-exam';
     const classification=paperPracticeScope(p,{past:true});card.dataset.practiceScope=classification;
@@ -225,7 +252,7 @@ function handleSession(session, {force=false}={}) {
   showLock(session?.user?'正在確認學生資格，請稍候…':'請使用名冊中的學生帳號登入後開始練習。');
   reloadAfter=false;focusPaperId=null;
   generation++; busy = false; papers = []; pastPapers=[];pastCatalogError=false;el('cloud-papers').replaceChildren(); el('cloud-status').textContent = '';
-  practiceScope='after';for(const n of scopeBox.querySelectorAll('button'))n.setAttribute('aria-pressed',String(n.dataset.scope===practiceScope));
+  practiceScope='after';pastScope='all';
   studentView=false;el('my-papers').replaceChildren();clearPastPapers();ownSection.hidden=true;ownSection.dataset.enabled='false';continueBox.hidden=true;continueBox.replaceChildren();activeView=same?activeView:viewFromHash();el('subject-filter').value='';applyView();
   wrongQuestions.reset();
   composer?.reset();
