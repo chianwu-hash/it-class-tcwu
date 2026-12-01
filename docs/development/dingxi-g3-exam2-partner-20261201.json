@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-01",
+  "environment": "production",
+  "workflow": "兩個獨立登入的三年級帳號由學生端呼叫正式組隊、加入、分題、送答、回顧及完成介面。兩端重新讀回，並從學生頁面開啟指定小隊紀錄。",
+  "papers": [
+    {
+      "sourcePaper": "dingxi-114-1-g3-exam2-math",
+      "partnerPaper": "past-bbb4767b-5b0b-4c57-a7bf-c510d959cab3",
+      "teamAssignments": [
+        32,
+        32
+      ],
+      "fieldsSubmitted": 64,
+      "automaticCorrect": 57,
+      "selfChecked": 7,
+      "reviewers": 2,
+      "readBackAccounts": 2,
+      "recordOpenedInBrowserAccounts": 2
+    },
+    {
+      "sourcePaper": "dingxi-114-1-g3-exam2-chinese",
+      "partnerPaper": "past-06f4142e-4387-44c9-92c4-683df7683642",
+      "teamAssignments": [
+        34,
+        36
+      ],
+      "fieldsSubmitted": 70,
+      "automaticCorrect": 58,
+      "selfChecked": 12,
+      "reviewers": 2,
+      "readBackAccounts": 2,
+      "recordOpenedInBrowserAccounts": 2
+    },
+    {
+      "sourcePaper": "dingxi-114-1-g3-exam2-english",
+      "partnerPaper": "past-4c17bd23-1d56-47b4-8c6e-c87ec7ce3a99",
+      "teamAssignments": [
+        9,
+        9
+      ],
+      "fieldsSubmitted": 18,
+      "automaticCorrect": 16,
+      "selfChecked": 2,
+      "reviewers": 2,
+      "readBackAccounts": 2,
+      "recordOpenedInBrowserAccounts": 2
+    },
+    {
+      "sourcePaper": "dingxi-114-1-g3-exam2-science",
+      "partnerPaper": "past-b7362ce2-5aaa-48bf-a27e-0f034b421303",
+      "teamAssignments": [
+        25,
+        26
+      ],
+      "fieldsSubmitted": 51,
+      "automaticCorrect": 50,
+      "selfChecked": 1,
+      "reviewers": 2,
+      "readBackAccounts": 2,
+      "recordOpenedInBrowserAccounts": 2
+    },
+    {
+      "sourcePaper": "dingxi-114-1-g3-exam2-social",
+      "partnerPaper": "past-9f6a4be0-3390-4f04-9d9e-79e3ddf5cfae",
+      "teamAssignments": [
+        28,
+        31
+      ],
+      "fieldsSubmitted": 59,
+      "automaticCorrect": 57,
+      "selfChecked": 2,
+      "reviewers": 2,
+      "readBackAccounts": 2,
+      "recordOpenedInBrowserAccounts": 2
+    }
+  ]
+}
