@@ -44,3 +44,15 @@ test('開卷前核對正式目錄，開卷後再次核對版本與題組，防�
  assert.doesNotThrow(()=>assertPastStudySource(null,null));
  assert.doesNotThrow(()=>assertPastStudySnapshot(null,null));
 });
+
+test('三段教材入口只列正式讀回有原頁的題組', () => {
+ const paper = 'zhongzheng-113-1-g9-exam3-chinese';
+ const pinned = '0d47c289-bc05-5cd5-b09f-5a55efd38dc6';
+ const source = {paperInfo:{grade:9, past:{sourcePaper:paper}, sourceVersion:pinned}};
+ const link = group => partnerPastStudyHref(source, {past:{group}});
+ assert.ok(link('q01'));
+ assert.equal(link('q42'), null);
+ const forged = new URL(link('q01'), 'https://example.invalid');
+ forged.searchParams.set('study_group','q42');
+ assert.throws(() => readPastStudyEntry(forged.href,paper), /版本/);
+});

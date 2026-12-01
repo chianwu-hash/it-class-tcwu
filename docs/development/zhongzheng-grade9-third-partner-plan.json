@@ -1,0 +1,92 @@
+[
+  {
+    "paper": "zhongzheng-113-1-g9-exam3-chinese",
+    "version": "0d47c289-bc05-5cd5-b09f-5a55efd38dc6",
+    "sha256": "1b4947dc0bfd1dcf3405893802c4c968f7dd1c5f9fb3f6d3af7a3020b1935d78",
+    "fields": 42,
+    "packCount": 38,
+    "media": 13,
+    "readableGroups": 11
+  },
+  {
+    "paper": "zhongzheng-114-1-g9-exam3-chinese",
+    "version": "44ad8190-d791-555d-8a2e-4fa6f169ee57",
+    "sha256": "3e3ac771c410e0ee8ad5cc03e8ef000812e48cda5bdfa45e7c0afd6cc98bfffd",
+    "fields": 47,
+    "packCount": 38,
+    "media": 14,
+    "readableGroups": 7
+  },
+  {
+    "paper": "zhongzheng-113-1-g9-exam3-english",
+    "version": "ae5651ce-e3c1-58ca-b813-3bace479da3c",
+    "sha256": "0d5826521966e6ade30632110463986ad06adc73ddb252bf0633eb342e423e21",
+    "fields": 58,
+    "packCount": 49,
+    "media": 49,
+    "readableGroups": 53
+  },
+  {
+    "paper": "zhongzheng-114-1-g9-exam3-english",
+    "version": "b4ca8459-72ad-543e-bed0-c9a5ce9945e5",
+    "sha256": "0675b405b44bab45c09807c5b16a14baeceef88e0d0caaf174a3b3136e36ed0f",
+    "fields": 56,
+    "packCount": 45,
+    "media": 48,
+    "readableGroups": 39
+  },
+  {
+    "paper": "zhongzheng-113-1-g9-exam3-math",
+    "version": "d1b37261-a335-53cb-af06-8f3edf19c7fd",
+    "sha256": "e1dd50989bf7052129bb8af0c79dc80e32c5aff04f88492d941942605f12606a",
+    "fields": 28,
+    "packCount": 28,
+    "media": 27,
+    "readableGroups": 28
+  },
+  {
+    "paper": "zhongzheng-114-1-g9-exam3-math",
+    "version": "78df4161-9305-5299-852e-569447a36374",
+    "sha256": "222ccc7a17aed0fba10ec813fc21a29d4d9f68e4e2b7e0931ba47fb11559bb4e",
+    "fields": 30,
+    "packCount": 29,
+    "media": 15,
+    "readableGroups": 30
+  },
+  {
+    "paper": "zhongzheng-113-1-g9-exam3-science",
+    "version": "721dc89b-c23b-5398-abe4-5b5543d5c33e",
+    "sha256": "2e3b7d95a35b6ea56d36f87d3ceb595e748c8138def512a5fedbab23f1797af3",
+    "fields": 34,
+    "packCount": 34,
+    "media": 30,
+    "readableGroups": 34
+  },
+  {
+    "paper": "zhongzheng-114-1-g9-exam3-science",
+    "version": "bffe9b93-7262-5197-9208-aec490e48e64",
+    "sha256": "cc06b0969a25a2b104490ae07a9e8ff4ffe5cc965d40fdbac8df66696ab56365",
+    "fields": 40,
+    "packCount": 38,
+    "media": 31,
+    "readableGroups": 40
+  },
+  {
+    "paper": "zhongzheng-113-1-g9-exam3-social",
+    "version": "3cce4901-8f18-51cb-8042-de0fd0af3c3d",
+    "sha256": "e42560308d05eb4add677e6f0b1cc92cc67eaa742a9acea4feb53d73866e181b",
+    "fields": 50,
+    "packCount": 48,
+    "media": 19,
+    "readableGroups": 47
+  },
+  {
+    "paper": "zhongzheng-114-1-g9-exam3-social",
+    "version": "1756adf8-a184-52fb-9541-750c884da669",
+    "sha256": "5321cde7f3515ada9496e34cc6362a8f999ee7c89732e3e605587c64512a8f52",
+    "fields": 50,
+    "packCount": 46,
+    "media": 18,
+    "readableGroups": 46
+  }
+]
