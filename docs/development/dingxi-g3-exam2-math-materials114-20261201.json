@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-01",
+  "paper": "dingxi-114-1-g3-exam2-math",
+  "version": "bbb4767b-5b0b-4c57-a7bf-c510d959cab3",
+  "groups": 35,
+  "fields": 64,
+  "auto": 57,
+  "selfCheck": 7,
+  "held": [
+    "s4-q03d",
+    "s4-q03e"
+  ],
+  "unitFieldCounts": {
+    "5": 12,
+    "6": 8,
+    "7": 11,
+    "8": 17,
+    "9": 16
+  },
+  "pageLinks": [
+    {
+      "group": "s1-q01",
+      "field": "s1-q01",
+      "unit": 5,
+      "student": 78
+    },
+    {
+      "group": "s1-q02",
+      "field": "s1-q02",
+      "unit": 6,
+      "student": 98
+    },
+    {
+      "group": "s2-q01",
+      "field": "s2-q01",
+      "unit": 7,
+      "student": 106
+    },
+    {
+      "group": "s2-q02",
+      "field": "s2-q02",
+      "unit": 7,
+      "student": 107
+    },
+    {
+      "group": "s3-q01",
+      "field": "s3-q01",
+      "unit": 5,
+      "student": 85
+    },
+    {
+      "group": "s3-q02",
+      "field": "s3-q02",
+      "unit": 9,
+      "student": 132
+    },
+    {
+      "group": "s4-q01",
+      "field": "s4-q01-1a",
+      "unit": 7,
+      "student": 109
+    },
+    {
+      "group": "s4-q01",
+      "field": "s4-q01-1b",
+      "unit": 7,
+      "student": 109
+    },
+    {
+      "group": "s4-q01",
+      "field": "s4-q01-2",
+      "unit": 7,
+      "student": 109
+    },
+    {
+      "group": "s4-q01",
+      "field": "s4-q01-3",
+      "unit": 7,
+      "student": 109
+    },
+    {
+      "group": "s4-q02",
+      "field": "s4-q02-1",
+      "unit": 8,
+      "student": 120
+    },
+    {
+      "group": "s4-q02",
+      "field": "s4-q02-2",
+      "unit": 8,
+      "student": 120
+    },
+    {
+      "group": "s4-q02",
+      "field": "s4-q02-3",
+      "unit": 8,
+      "student": 120
+    },
+    {
+      "group": "s4-q03a",
+      "field": "s4-q03a",
+      "unit": 5,
+      "student": 82
+    },
+    {
+      "group": "s4-q03b",
+      "field": "s4-q03b",
+      "unit": 5,
+      "student": 82
+    },
+    {
+      "group": "s4-q03c",
+      "field": "s4-q03c",
+      "unit": 5,
+      "student": 83
+    },
+    {
+      "group": "s4-q03c2",
+      "field": "s4-q03c2",
+      "unit": 5,
+      "student": 82
+    },
+    {
+      "group": "s4-q03e2",
+      "field": "s4-q03e2",
+      "unit": 5,
+      "student": 82
+    },
+    {
+      "group": "s4-q04",
+      "field": "s4-q04-1",
+      "unit": 6,
+      "student": 97
+    },
+    {
+      "group": "s4-q04",
+      "field": "s4-q04-2",
+      "unit": 6,
+      "student": 97
+    },
+    {
+      "group": "s4-q04",
+      "field": "s4-q04-3",
+      "unit": 6,
+      "student": 97
+    },
+    {
+      "group": "s4-q05",
+      "field": "s4-q05",
+      "unit": 6,
+      "student": 94
+    },
+    {
+      "group": "s4-q06",
+      "field": "s4-q06-1",
+      "unit": 8,
+      "student": 119
+    },
+    {
+      "group": "s4-q06",
+      "field": "s4-q06-2",
+      "unit": 8,
+      "student": 119
+    },
+    {
+      "group": "s4-q06",
+      "field": "s4-q06-3",
+      "unit": 8,
+      "student": 116
+    },
+    {
+      "group": "s4-q07",
+      "field": "s4-q07-1",
+      "unit": 8,
+      "student": 123
+    },
+    {
+      "group": "s4-q07",
+      "field": "s4-q07-2",
+      "unit": 8,
+      "student": 123
+    },
+    {
+      "group": "s4-q07",
+      "field": "s4-q07-3a",
+      "unit": 8,
+      "student": 123
+    },
+    {
+      "group": "s4-q07",
+      "field": "s4-q07-3b",
+      "unit": 8,
+      "student": 123
+    },
+    {
+      "group": "s4-q07",
+      "field": "s4-q07-4a",
+      "unit": 8,
+      "student": 123
+    },
+    {
+      "group": "s4-q07",
+      "field": "s4-q07-4b",
+      "unit": 8,
+      "student": 123
+    },
+    {
+      "group": "s5-q01",
+      "field": "s5-q01-1",
+      "unit": 5,
+      "student": 75
+    },
+    {
+      "group": "s5-q01",
+      "field": "s5-q01-2",
+      "unit": 5,
+      "student": 75
+    },
+    {
+      "group": "s5-q02a",
+      "field": "s5-q02a",
+      "unit": 5,
+      "student": 79
+    },
+    {
+      "group": "s5-q02b",
+      "field": "s5-q02b",
+      "unit": 5,
+      "student": 81
+    },
+    {
+      "group": "s5-q02c",
+      "field": "s5-q02c",
+      "unit": 5,
+      "student": 81
+    },
+    {
+      "group": "s5-q03a",
+      "field": "s5-q03a-1",
+      "unit": 9,
+      "student": 129
+    },
+    {
+      "group": "s5-q03a",
+      "field": "s5-q03a-2",
+      "unit": 9,
+      "student": 129
+    },
+    {
+      "group": "s5-q03a",
+      "field": "s5-q03a-3",
+      "unit": 9,
+      "student": 129
+    },
+    {
+      "group": "s5-q03b",
+      "field": "s5-q03b-1",
+      "unit": 9,
+      "student": 130
+    },
+    {
+      "group": "s5-q03b",
+      "field": "s5-q03b-2",
+      "unit": 9,
+      "student": 130
+    },
+    {
+      "group": "s5-q04",
+      "field": "s5-q04-1",
+      "unit": 9,
+      "student": 130
+    },
+    {
+      "group": "s5-q04",
+      "field": "s5-q04-2",
+      "unit": 9,
+      "student": 130
+    },
+    {
+      "group": "s5-q04",
+      "field": "s5-q04-3",
+      "unit": 9,
+      "student": 130
+    },
+    {
+      "group": "s5-q04",
+      "field": "s5-q04-4",
+      "unit": 9,
+      "student": 130
+    },
+    {
+      "group": "s6-q01",
+      "field": "s6-q01",
+      "unit": 6,
+      "student": 96
+    },
+    {
+      "group": "s6-q02",
+      "field": "s6-q02",
+      "unit": 6,
+      "student": 95
+    },
+    {
+      "group": "s6-q03",
+      "field": "s6-q03",
+      "unit": 6,
+      "student": 93
+    },
+    {
+      "group": "s7-q01",
+      "field": "s7-q01-1",
+      "unit": 8,
+      "student": 124
+    },
+    {
+      "group": "s7-q01",
+      "field": "s7-q01-2",
+      "unit": 8,
+      "student": 124
+    },
+    {
+      "group": "s7-q01",
+      "field": "s7-q01-3",
+      "unit": 8,
+      "student": 124
+    },
+    {
+      "group": "s7-q01",
+      "field": "s7-q01-4",
+      "unit": 8,
+      "student": 124
+    },
+    {
+      "group": "s7-q01",
+      "field": "s7-q01-5",
+      "unit": 8,
+      "student": 124
+    },
+    {
+      "group": "s7-q02",
+      "field": "s7-q02",
+      "unit": 9,
+      "student": 131
+    },
+    {
+      "group": "s7-q03",
+      "field": "s7-q03-1",
+      "unit": 9,
+      "student": 129
+    },
+    {
+      "group": "s7-q03",
+      "field": "s7-q03-2",
+      "unit": 9,
+      "student": 131
+    },
+    {
+      "group": "s7-q03",
+      "field": "s7-q03-3",
+      "unit": 9,
+      "student": 130
+    },
+    {
+      "group": "s7-q03",
+      "field": "s7-q03-4",
+      "unit": 9,
+      "student": 129
+    },
+    {
+      "group": "s7-q03",
+      "field": "s7-q03-5",
+      "unit": 9,
+      "student": 130
+    },
+    {
+      "group": "s8-q01",
+      "field": "s8-q01",
+      "unit": 7,
+      "student": 111
+    },
+    {
+      "group": "s8-q02a",
+      "field": "s8-q02a",
+      "unit": 7,
+      "student": 111
+    },
+    {
+      "group": "s8-q02b",
+      "field": "s8-q02b",
+      "unit": 7,
+      "student": 111
+    },
+    {
+      "group": "s8-q03a",
+      "field": "s8-q03a",
+      "unit": 7,
+      "student": 111
+    },
+    {
+      "group": "s8-q03b",
+      "field": "s8-q03b",
+      "unit": 7,
+      "student": 111
+    }
+  ],
+  "sourceSHA256": {
+    "5": "5e79cd81ce5420713b58dbb75d21ea9fb186537c7202d1be3af757925e21c638",
+    "6": "261199de48cf4168e5e81a759271c2dccdf990e917b4d38904f16e4d36949a3d",
+    "7": "0231723a55b34e1eef3ea2ccbaa3c1862e7616fc32eec742e834e734e0f5a3e8",
+    "8": "b28544254177379928cc6a7eca168a091bb649f83504ecf616a3cda089e6852a",
+    "9": "9a0da020e3df09087d3508807ad1b566118720ab7c4f3110330912827f115507"
+  },
+  "uniqueStudentPages": 26,
+  "privateAndLiveOAuthSamples": [
+    "s1-q01",
+    "s1-q02"
+  ],
+  "widths": [
+    1280,
+    390
+  ],
+  "measuredWindow": {
+    "start": "2026-12-01T13:53:56.021783+00:00",
+    "end": "2026-12-01T14:02:38.049096+00:00",
+    "seconds": 522,
+    "usage": {
+      "requests": 44,
+      "uncachedInput": 37357,
+      "cachedInput": 8792064,
+      "output": 14325
+    },
+    "scope": "自逐欄映射腳本定稿至正式入口讀回；含其間英語來源查找，不含先前下載時間。"
+  },
+  "evidenceSHA256": {
+    "manifest": "728864521555cee4507fd12fb63e6bac0e38af15be8fd2cfb038dea6c6b0b5a0",
+    "whole-publication-worker-receipt": "c9cc3e8c58f60e60fca3f6ece1806f7d0ecac989db3d816a8f304cbfe9132bd4",
+    "stage-readback": "e433b58ec2b29b6fc20ef415945506069b94e585ff1e6b07e1724ad65a4b618a",
+    "qa-oauth": "f7284d8ecba4fc85148207a3af6f14b56380c0fb88ae1c582ed314e7c5fe1366",
+    "activation-readback": "3c6f2622de4b2778964cb2350e320303c53f011ffa8df48be59b02c5842ac3e9",
+    "live-oauth": "4d41ecba1647d982eee8111e99301b4f091c7eab0918fd4800f2e552ce7da9e6",
+    "qa-restore-result": "f256c6638c01cd51a2218b9883d805acbb56549fc1f940ee8a2797e39d424f82"
+  }
+}
