@@ -46,7 +46,11 @@ function reviewedCourseRule(c={}){
  if(c.school_year!==undefined&&String(c.school_year)!=='115'||c.grade!==undefined&&Number(c.grade)!==grade||c.volume!==undefined&&c.volume!==grade+'年級上學期'||c.publisher!==undefined&&c.publisher!==publisher||c.subject!==undefined&&c.subject!==subject)return null;
  return {grade,before:grade===4?units:[],after:grade===9?units:laterUnits};
 }
-export function practiceScopeOptions(grade){return [
+export function practiceScopeOptions(grade,{past=false}={}){
+ if(Number(grade)===9&&past)return [
+  ['third','第3次段考'],['after','第2次段考'],['before','第1次段考'],['all','全部'],
+ ];
+ return [
  ['after',Number(grade)===9?'本次範圍・第2次段考':'期末範圍'],
  ['before',Number(grade)===9?'前次範圍・第1次段考':'期中範圍'],['all','全部'],
 ];}
@@ -98,7 +102,11 @@ function catalogUnitIds(c){
 }
 export function paperPracticeScope(p,{past=false}={}){
  const c=p.catalog||p,marked=explicit(c.practice_scope);if(marked)return marked;
- if(past){const exam=Number(c.exam);return exam===1?'before':exam===2?'after':'unknown';}
+ if(past){
+  const exam=Number(c.exam);
+  if(Number(p.grade??c.grade)===9&&exam===3)return 'third';
+  return exam===1?'before':exam===2?'after':'unknown';
+ }
  const verified=reviewedPaper(p);if(verified)return verified.scope;
  const rule=scopeRule(c)||(p.generated&&reviewedCourseRule(c));if(!rule)return 'unknown';
  let units=p.unit_ids;
@@ -122,7 +130,7 @@ export const matchesPracticeScope=(classification,selected)=>selected==='all'||c
 export function practiceScopeBadge(classification,{past=false,grade=3,basis=null}={}){
  if(classification==='mixed')return '含期中前內容';
  if(classification==='unknown')return '範圍待核對';
- if(Number(grade)===9){const label=classification==='before'?'第1次段考卷':'第2次段考卷';return basis==='historical_reference'?label+'・歷年參考':label;}
+ if(Number(grade)===9){const label=classification==='third'?'第3次段考卷':classification==='before'?'第1次段考卷':'第2次段考卷';return basis==='historical_reference'?label+'・歷年參考':label;}
  if(basis==='publisher_midterm'&&classification==='before')return '期中範圍・依書商分類';
  return classification==='before'?'期中範圍':past?'期末考古卷・依原卷範圍':'期末範圍';
 }

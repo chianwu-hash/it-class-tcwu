@@ -167,3 +167,16 @@ test('六年級康軒國語及翰林數學依115上實際課本區分期末，�
   for(const id of [0,13,99])assert.equal(unitPracticeScope(c,{id}),'unknown');
  }
 });
+
+test('九年級考古卷按段考次別篩選，第三次段考不混入前兩次',()=>{
+ const scopes=practiceScopeOptions(9,{past:true}).map(([scope])=>scope);
+ assert.deepEqual(scopes,['third','after','before','all']);
+ for(const [exam,expected] of [[1,'before'],[2,'after'],[3,'third']]){
+  const classification=paperPracticeScope({grade:9,catalog:{exam}},{past:true});
+  assert.equal(classification,expected);
+  for(const scope of scopes)assert.equal(matchesPracticeScope(classification,scope),scope==='all'||scope===expected);
+ }
+ assert.equal(practiceScopeBadge('third',{past:true,grade:9}),'第3次段考卷');
+ assert.equal(practiceScopeOptions(9).some(([scope])=>scope==='third'),false);
+ assert.equal(paperPracticeScope({grade:4,catalog:{exam:3}},{past:true}),'unknown');
+});
