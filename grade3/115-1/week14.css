@@ -1,0 +1,34 @@
+@import url('./week11.css?v=20261110');
+@import url('./week11-infographic.css?v=20261111');
+
+.card-amber { --border: #fde68a; --light: #fffbeb; --deep: #92400e; }
+.section-links { flex-wrap: wrap; }
+.steps { list-style: decimal; margin: 0 0 20px; padding-inline-start: 1.5em; }
+.steps li + li { margin-top: 10px; }
+.operation-grid, .quick-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+.operation-grid figure, .quick-grid article {
+    min-width: 0;
+    padding: 16px;
+    border-radius: 18px;
+    border: 2px solid var(--border, #bae6fd);
+    background: var(--light, #f0f9ff);
+}
+figure { margin: 18px 0; }
+figcaption { margin-top: 8px; color: #475569; font-size: 1rem; font-weight: 700; }
+.quick-grid a { margin-top: 10px; }
+.quick-grid a + a { margin-inline-start: 6px; }
+.typing-area { margin-top: 28px; }
+.teacher-demo { margin: 20px 0 0; padding: 16px; border: 2px solid #fde68a; border-radius: 16px; background: #fffbeb; }
+.teacher-demo summary, .offline-preview summary { cursor: pointer; font-weight: 900; }
+.teacher-demo .infographic-link { max-width: 780px; }
+.offline-preview { margin-top: 24px; }
+.offline-preview pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width: 680px) {
+    .operation-grid, .quick-grid { grid-template-columns: 1fr; gap: 10px; }
+    .operation-grid figure { margin: 6px 0; }
+    .quick-grid a + a { margin-inline-start: 0; }
+}
