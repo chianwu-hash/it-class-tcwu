@@ -54,7 +54,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=r
    const block=p.candidates.flatMap(c=>c.doc.blocks).find(b=>b.questions.some(q=>q.id===s.question_id));
    const question=block.questions.find(q=>q.id===s.question_id);
    const expected=plan.sampleExpected[s.question_id];assert.deepEqual(expected,expectedResponse(question,s.work,p.openResponses?.[s.question_id]));const ref=p.studyRows.find(r=>r.question_id===s.question_id);
-   const primaryPage=p.pages.find(a=>a.printedPages.includes(ref.primary));const neighbor=p.pages.filter(a=>a.id!==primaryPage.id).sort((a,b)=>Math.abs(a.printed-ref.primary)-Math.abs(b.printed-ref.primary))[0]?.printedPages[0];assert.ok(neighbor);
+   const primaryPage=p.pages.find(a=>a.printedPages.includes(ref.primary));const neighborPage=p.pages.filter(a=>a.id!==primaryPage.id).sort((a,b)=>Math.abs(a.printed-ref.primary)-Math.abs(b.printed-ref.primary))[0];assert.ok(neighborPage);const neighbor=neighborPage.printedPages[0];
    await page.goto(gradeUrl+'/quiz.html?cloud=1&session='+s.session,{waitUntil:'domcontentloaded',timeout:45000});
    const article=page.locator('article.question[data-question-id="'+s.question_id+'"]');await article.waitFor();await identity();
    assert.ok((await page.locator('body').innerText()).includes(qaClass+' \u73ed 30 \u865f'),'dedicated account not visibly identified');
@@ -245,7 +245,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=r
     if(width===1280&&audible.length)await verifyAudio();
     await checkAnswer();await article.locator('.qtb-entry').click();await book.waitFor();await assertPage(ref.primary);
     assert.equal(await book.locator('.qtb-book-toolbar [data-reading-direction]').getAttribute('data-reading-direction'),readingDirection);
-    await book.locator('.qtb-book-toolbar select').selectOption(String(neighbor));await assertPage(neighbor);
+    await book.getByRole('combobox',{name:/選擇教材頁碼$/}).selectOption(neighborPage.id);await assertPage(neighbor);
     await book.getByRole('button',{name:'\u56de\u672c\u984c\u9801',exact:true}).click();await assertPage(ref.primary);
     await book.locator('#lightbox-close').click();await book.waitFor({state:'hidden'});await checkAnswer();
     checks.push({width,pages:[ref.primary,neighbor],sha_verified:true,returned_to_primary:true,retained_answer_and_work:true,
