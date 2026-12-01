@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-01",
+  "grade": 3,
+  "course": "115-1-kang-g3-so",
+  "paper": "班級與我、學校與我・期末練習（10 題）",
+  "session": "d34c70fa-48d4-4e80-a73c-f44d08a24a65",
+  "scope": "期末",
+  "fieldReadback": [
+    {
+      "questionId": "kang_g3_so_ESO1501001335_vbbf4aebca63b",
+      "unit": 3,
+      "printedPage": 59
+    },
+    {
+      "questionId": "kang_g3_so_ESO1501001363_v1937bb47ea35",
+      "unit": 3,
+      "printedPage": 65
+    },
+    {
+      "questionId": "kang_g3_so_ESO1501000950_vf591a64ece85",
+      "unit": 3,
+      "printedPage": 69
+    },
+    {
+      "questionId": "kang_g3_so_ESO1501001217_v3f0373c6afc0",
+      "unit": 3,
+      "printedPage": 61
+    },
+    {
+      "questionId": "kang_g3_so_ESO1501001063_v8c9c7d1d6a5c",
+      "unit": 3,
+      "printedPage": 71
+    },
+    {
+      "questionId": "kang_g3_so_ESO1501001213_v3e06e01b534c",
+      "unit": 4,
+      "printedPage": 84
+    },
+    {
+      "questionId": "kang_g3_so_ESO1501000888_v61a318d01885",
+      "unit": 4,
+      "printedPage": 87
+    },
+    {
+      "questionId": "kang_g3_so_ESO1501000990_va83ee08cf74f",
+      "unit": 4,
+      "printedPage": 90
+    },
+    {
+      "questionId": "kang_g3_so_ESO1501000393_v904fe40c470b",
+      "unit": 4,
+      "printedPage": 93
+    },
+    {
+      "questionId": "kang_g3_so_ESO1501001391_v6e1e672a3516",
+      "unit": 4,
+      "printedPage": 81
+    }
+  ],
+  "formalOAuth": {
+    "samples": 1,
+    "widths": [
+      1280,
+      390
+    ],
+    "reopened": true,
+    "teacherLibraryOpened": true
+  },
+  "partnerTeacherCopy": {
+    "registered": true,
+    "readbackFields": 10
+  },
+  "productionRollbackChecks": [
+    {
+      "answer_read_back": true,
+      "kind": "self",
+      "new_submission": true,
+      "questions": 10,
+      "refs": 10,
+      "subject": "國語"
+    },
+    {
+      "answer_read_back": true,
+      "kind": "teacher",
+      "new_submission": true,
+      "questions": 10,
+      "refs": 10,
+      "subject": "國語"
+    },
+    {
+      "answer_read_back": true,
+      "kind": "self",
+      "new_submission": true,
+      "questions": 10,
+      "refs": 10,
+      "subject": "數學"
+    },
+    {
+      "answer_read_back": true,
+      "kind": "teacher",
+      "new_submission": false,
+      "questions": 10,
+      "refs": 10,
+      "subject": "數學"
+    },
+    {
+      "answer_read_back": true,
+      "kind": "self",
+      "new_submission": true,
+      "questions": 10,
+      "refs": 10,
+      "subject": "社會"
+    },
+    {
+      "answer_read_back": true,
+      "kind": "teacher",
+      "new_submission": true,
+      "questions": 10,
+      "refs": 10,
+      "subject": "社會"
+    },
+    {
+      "answer_read_back": true,
+      "kind": "self",
+      "new_submission": true,
+      "questions": 10,
+      "refs": 10,
+      "subject": "自然"
+    },
+    {
+      "answer_read_back": true,
+      "kind": "teacher",
+      "new_submission": false,
+      "questions": 20,
+      "refs": 20,
+      "subject": "自然"
+    },
+    {
+      "answer_read_back": true,
+      "kind": "self",
+      "new_submission": true,
+      "questions": 10,
+      "refs": 10,
+      "subject": "英語"
+    },
+    {
+      "answer_read_back": true,
+      "kind": "teacher",
+      "new_submission": true,
+      "questions": 10,
+      "refs": 10,
+      "subject": "英語"
+    }
+  ]
+}
