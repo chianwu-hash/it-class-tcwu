@@ -2,12 +2,14 @@
 
 - 教師已授權經 Claude 複核後發布。第一輪指出全班下載入口必須固定，修正後第二輪通過。台灣官網 12 月桌布尚未上架，主課固定使用已驗證可下載的 11 月電腦版。
 - 已對照國語 p.92–94、英語 p.64–65 原頁與六關題目。桌機、手機各完成八行逐字注音與亮鍵驗證。合成登入、六關保存與失敗鎖定、圖卡解碼與放大，及隔離資料庫的登記與本人權限驗證通過。資料庫只登記第 14 週活動及獎勵。
+- [PR #687](https://github.com/chianwu-hash/it-class-tcwu/pull/687) 合併週頁與活動來源。[PR #688](https://github.com/chianwu-hash/it-class-tcwu/pull/688) 依建置關卡重建 17 個練功坊版本指紋。第一次 Vercel 候選因版本指紋舊版被擋，第二次由最新乾淨 main 發布。完整檔案樹比較通過，正式 33 檔讀回相符。
+- 正式努力樹目錄為 104／104，缺漏、設定差異及多餘項目皆為零。正式函式快照讀回 182 個函式核對通過。正式網址以合成身分完成桌機／手機共 16 行注音亮鍵重驗，沒有替學生提交進度或觸發首頁成長動畫。
 
 ## 發布登記
 
 | 狀態 | agent | 日期 | main來源 | 基準正式 | 變更 | 結果 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 發布中 | Codex-g3w14-20261201 | 2026-12-01（臺灣） | 本次第 14 週 PR 合併後 | `dpl_5v7dxBTV8yJ3Gi8Ayc3UP71Eye1k` | 三年級第 14 週課頁、首頁、導覽、後台週次、努力樹與圖卡 | 候選與正式驗證待執行 |
+| 已完成 | Codex-g3w14-20261201 | 2026-12-01T07:39:30.421Z | `f331a9d` | `dpl_5v7dxBTV8yJ3Gi8Ayc3UP71Eye1k` | admin-progress.html、grade3/115-1/index.html、grade3/115-1/navbar.js、grade3/115-1/partner-practice.html、grade3/115-1/past-exam.html、grade3/115-1/quiz-library.html、grade3/115-1/quiz.html、grade4/115-1/partner-practice.html、grade4/115-1/past-exam.html、grade4/115-1/quiz-library.html、grade4/115-1/quiz.html、grade6/115-1/partner-practice.html、grade6/115-1/past-exam.html、grade6/115-1/quiz-library.html、grade6/115-1/quiz.html、grade9/115-1/partner-practice.html、grade9/115-1/past-exam.html、grade9/115-1/quiz-library.html、grade9/115-1/quiz.html、shared/quiz-workshop/generated/assets.json、shared/reward-tree-config.js、+grade3/115-1/images/week14/infographic.json、+grade3/115-1/images/week14/week14-delete-1920x1080-q80.webp、+grade3/115-1/images/week14/week14-download-1920x1080-q80.webp、+grade3/115-1/images/week14/week14-empty-1920x1080-q80.webp、+grade3/115-1/images/week14/week14-infographic-1920x1080-q80.webp、+grade3/115-1/images/week14/week14-restore-1920x1080-q80.webp、+grade3/115-1/images/week14/week14-wallpaper-1920x1080-q80.webp、+grade3/115-1/week14-content.mjs、+grade3/115-1/week14.css、+grade3/115-1/week14.html、+grade3/115-1/week14.js、+grade3/LessonPlan/115-1/Week 14.md | `dpl_GLecKKQ9246ygUCk28KiWYcmA5jN`／回滾 `dpl_5v7dxBTV8yJ3Gi8Ayc3UP71Eye1k`（eolOnly 0） |
 
 # 九年級二段英語：545頁教冊與17份配題首次登錄
 
