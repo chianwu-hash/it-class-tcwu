@@ -1,0 +1,370 @@
+{
+  "school": "土城中正國中",
+  "grade": 9,
+  "exam": "上學期第二次段考",
+  "subject": "數學",
+  "material": "翰林115學年度九上數學備課用書",
+  "date": "2026-12-01",
+  "papers": {
+    "113": {
+      "version": "6aba04ca-80da-9cb0-0605-f9cc184e791a",
+      "fields": [
+        {
+          "field": "basic-01",
+          "guide": 209,
+          "student": 123,
+          "match": "direct"
+        },
+        {
+          "field": "basic-02",
+          "guide": 123,
+          "student": 67,
+          "match": "direct"
+        },
+        {
+          "field": "basic-03",
+          "guide": 186,
+          "student": 100,
+          "match": "direct"
+        },
+        {
+          "field": "basic-04",
+          "guide": 179,
+          "student": 93,
+          "match": "direct"
+        },
+        {
+          "field": "basic-05",
+          "guide": 123,
+          "student": 67,
+          "match": "direct"
+        },
+        {
+          "field": "basic-06",
+          "guide": 204,
+          "student": 118,
+          "match": "direct"
+        },
+        {
+          "field": "basic-07",
+          "guide": 208,
+          "student": 122,
+          "match": "direct"
+        },
+        {
+          "field": "basic-08",
+          "guide": 191,
+          "student": 105,
+          "match": "direct"
+        },
+        {
+          "field": "basic-09",
+          "guide": 191,
+          "student": 105,
+          "match": "direct"
+        },
+        {
+          "field": "basic-10",
+          "guide": 132,
+          "student": 76,
+          "match": "direct"
+        },
+        {
+          "field": "choice-01",
+          "guide": 131,
+          "student": 75,
+          "match": "direct"
+        },
+        {
+          "field": "choice-02",
+          "guide": 182,
+          "student": 96,
+          "match": "direct"
+        },
+        {
+          "field": "choice-03",
+          "guide": 126,
+          "student": 70,
+          "match": "direct"
+        },
+        {
+          "field": "choice-04",
+          "guide": 184,
+          "student": 98,
+          "match": "direct"
+        },
+        {
+          "field": "choice-05",
+          "guide": 205,
+          "student": 119,
+          "match": "related"
+        },
+        {
+          "field": "choice-06",
+          "guide": 121,
+          "student": 65,
+          "match": "direct"
+        },
+        {
+          "field": "fill-01",
+          "guide": 205,
+          "student": 119,
+          "match": "related"
+        },
+        {
+          "field": "fill-02",
+          "guide": 179,
+          "student": 93,
+          "match": "direct"
+        },
+        {
+          "field": "fill-03",
+          "guide": 208,
+          "student": 122,
+          "match": "direct"
+        },
+        {
+          "field": "fill-04",
+          "guide": 205,
+          "student": 119,
+          "match": "related"
+        },
+        {
+          "field": "fill-05",
+          "guide": 187,
+          "student": 101,
+          "match": "direct"
+        },
+        {
+          "field": "fill-06",
+          "guide": 188,
+          "student": 102,
+          "match": "direct"
+        },
+        {
+          "field": "fill-07",
+          "guide": 176,
+          "student": 90,
+          "match": "related"
+        },
+        {
+          "field": "fill-08",
+          "guide": 191,
+          "student": 105,
+          "match": "related"
+        },
+        {
+          "field": "fill-09",
+          "guide": 205,
+          "student": 119,
+          "match": "related"
+        },
+        {
+          "field": "fill-10",
+          "guide": 207,
+          "student": 121,
+          "match": "related"
+        },
+        {
+          "field": "fill-11",
+          "guide": 204,
+          "student": 118,
+          "match": "related"
+        },
+        {
+          "field": "fill-12",
+          "guide": 185,
+          "student": 99,
+          "match": "related"
+        },
+        {
+          "field": "calculation-01",
+          "guide": 126,
+          "student": 70,
+          "match": "direct"
+        },
+        {
+          "field": "calculation-02",
+          "guide": 130,
+          "student": 74,
+          "match": "related"
+        }
+      ],
+      "sampled": [
+        "choice-01",
+        "choice-03"
+      ]
+    },
+    "114": {
+      "version": "20b0d3f5-13bd-15fc-cbed-bd88027f10b4",
+      "fields": [
+        {
+          "field": "basic-01",
+          "guide": 132,
+          "student": 76,
+          "match": "direct"
+        },
+        {
+          "field": "basic-02",
+          "guide": 179,
+          "student": 93,
+          "match": "direct"
+        },
+        {
+          "field": "basic-03",
+          "guide": 179,
+          "student": 93,
+          "match": "direct"
+        },
+        {
+          "field": "basic-04",
+          "guide": 186,
+          "student": 100,
+          "match": "direct"
+        },
+        {
+          "field": "basic-05",
+          "guide": 182,
+          "student": 96,
+          "match": "direct"
+        },
+        {
+          "field": "basic-06",
+          "guide": 177,
+          "student": 91,
+          "match": "direct"
+        },
+        {
+          "field": "basic-07",
+          "guide": 205,
+          "student": 119,
+          "match": "direct"
+        },
+        {
+          "field": "basic-08",
+          "guide": 204,
+          "student": 118,
+          "match": "direct"
+        },
+        {
+          "field": "basic-09",
+          "guide": 209,
+          "student": 123,
+          "match": "direct"
+        },
+        {
+          "field": "fill-01",
+          "guide": 121,
+          "student": 65,
+          "match": "direct"
+        },
+        {
+          "field": "fill-02",
+          "guide": 126,
+          "student": 70,
+          "match": "related"
+        },
+        {
+          "field": "fill-03",
+          "guide": 191,
+          "student": 105,
+          "match": "related"
+        },
+        {
+          "field": "fill-04",
+          "guide": 188,
+          "student": 102,
+          "match": "direct"
+        },
+        {
+          "field": "fill-05",
+          "guide": 191,
+          "student": 105,
+          "match": "direct"
+        },
+        {
+          "field": "fill-06",
+          "guide": 189,
+          "student": 103,
+          "match": "direct"
+        },
+        {
+          "field": "fill-07",
+          "guide": 208,
+          "student": 122,
+          "match": "related"
+        },
+        {
+          "field": "fill-08",
+          "guide": 209,
+          "student": 123,
+          "match": "related"
+        },
+        {
+          "field": "fill-09",
+          "guide": 187,
+          "student": 101,
+          "match": "related"
+        },
+        {
+          "field": "fill-10",
+          "guide": 205,
+          "student": 119,
+          "match": "related"
+        },
+        {
+          "field": "fill-11",
+          "guide": 179,
+          "student": 93,
+          "match": "related"
+        },
+        {
+          "field": "challenge-01",
+          "guide": 207,
+          "student": 121,
+          "match": "related"
+        },
+        {
+          "field": "challenge-02",
+          "guide": 185,
+          "student": 99,
+          "match": "related"
+        },
+        {
+          "field": "challenge-03",
+          "guide": 109,
+          "student": 53,
+          "match": "related"
+        },
+        {
+          "field": "challenge-04",
+          "guide": 122,
+          "student": 66,
+          "match": "related"
+        },
+        {
+          "field": "challenge-05",
+          "guide": 180,
+          "student": 94,
+          "match": "related"
+        }
+      ],
+      "sampled": [
+        "basic-06",
+        "basic-09"
+      ]
+    }
+  },
+  "distinctGuidePages": 25,
+  "httpChecksAcrossPapers": 40,
+  "unencryptedPublicSourceFiles": 0,
+  "evidenceSha256": {
+    "manifest": "c26dd32260797c71d29aa38bd1876d072511811f2e796a592856cbd72c9ff0ec",
+    "activate-result": "1b4860c54521cb7ff93f4d925413cf673a3c708a749cb5ffba0b3ace8019e761",
+    "readback-result": "f25f634add460954089f6eab36974e1c27716a06ded777afbd32a19a19c5d506",
+    "whole-publication-worker-receipt": "53ebd2f530b1e78fae0ae6749371686ef8a4adf45e1fee78efcc951645adaad8",
+    "oauth": "dde30b1c95bbf1724e8cf0ef29ff2874a2b59e84fb305da168e79d886be83c03",
+    "http-113": "96bf1f8ebb754eaab95ad9dd98ff8806cd96ebae3662b91d3b7c5a0c7b0c030b",
+    "http-114": "a77cbfcf6e4843d70e80a2c0ac76abc512ac4c1bce295625715d836d10891819"
+  }
+}
