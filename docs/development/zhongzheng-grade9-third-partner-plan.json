@@ -49,9 +49,31 @@
     "version": "78df4161-9305-5299-852e-569447a36374",
     "sha256": "222ccc7a17aed0fba10ec813fc21a29d4d9f68e4e2b7e0931ba47fb11559bb4e",
     "fields": 30,
-    "packCount": 29,
+    "packCount": 22,
     "media": 15,
-    "readableGroups": 30
+    "readableGroups": 30,
+    "sharedFieldNumbers": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        28,
+        29
+      ]
+    ]
   },
   {
     "paper": "zhongzheng-113-1-g9-exam3-science",
