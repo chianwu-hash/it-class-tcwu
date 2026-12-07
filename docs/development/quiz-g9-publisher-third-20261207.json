@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "batch": "g9-third-publisher-20261207",
- "status": "frozen_pending_formal_acceptance",
+ "status": "frozen_formal_acceptance_passed",
  "publisherQuestions": 2549,
  "scienceReadingRevisions": 74,
  "teacherPresets": 48,
@@ -32620,5 +32620,24 @@
  ],
  "frozenBundleSha256": "e659253826a1c137b704a4f54f1c77ae93bccaf7349cde7208204171a0474ccd",
  "contractPR": 715,
- "schemaLiveCheck": true
+ "schemaLiveCheck": true,
+ "receipt": "https://github.com/chianwu-hash/it-class-tcwu/pull/716#issuecomment-7482134644",
+ "formalAcceptance": {
+  "publisherSampleQuestions": 89,
+  "normalOperations": 91,
+  "nativeOperations": 4,
+  "correctAndSaved": 95,
+  "openedReturnedSaved": 95
+ },
+ "privateStageFingerprint": {
+  "relations": 19,
+  "rows": 11919,
+  "matched": true,
+  "activeNative": 2
+ },
+ "workerSupply": {
+  "verifiedAssets": 2749,
+  "unsignedStatus": 401,
+  "existingIndexAndSettingsPreserved": true
+ }
 }

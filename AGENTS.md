@@ -52,6 +52,7 @@ For new week pages, also read:
 - **只能用發布腳本**：正式發布一律在「從 `origin/main` 建立的乾淨 worktree」執行 `node automation/release-from-main.mjs start --agent <名稱> --changed … --added … --removed …` → `deploy --agent <名稱>` → `promote --agent <名稱>`。不要自己執行 `vercel deploy --prod` 或 `vercel promote`。舊的凍結發布包、功能分支、有未 commit 修改的目錄都會被腳本擋下。
 - **一次一個發布**：腳本的發布鎖被別人持有時，停止並問使用者；不得刪除別人的鎖。放棄或失敗用 `abort --agent <名稱>` 釋放自己的鎖。
 - **Git 不自動部署**：`vercel.json` 的 `git.deploymentEnabled` 保留 `"main": false`，並以 `"**": false` 關閉所有功能分支（含帶斜線的分支）的自動預覽；不得重新開啟或用失敗預覽當發布依據。PR 與 CLI 發布腳本維持原流程。promote 後把腳本輸出的 `handoffRow` 經 PR 記到 `docs/development/agent-handoff.md` 頂部。
+- **同批收據回寫**：使用者指定收據與批次同 PR 時，發布前先經原功能 PR 將固定收據評論連結寫入總帳與交接頂部；收據在開始發布時標記「發布中」，promote 後在同一評論回寫完整 `handoffRow`、正式識別、讀回及收尾結果，不另開只有收據的 PR。已進 main 的固定連結與完整回寫收據視為本批發布登記；發布鎖、乾淨 main 與完整檔案樹比對規則不變。
 - **核准與復原（2026-11-22 更新）**：在使用者交辦範圍內，能完整復原且已有可驗證回復方式的操作直接執行，包含私有驗收卷、題庫資料寫入、啟用及資料庫函式變更。影響無法完整復原時，先說明影響並取得核准。以發布鎖、版本比對及交易守衛處理多人並行變更。
 - **資料庫函式**：改函式要寫成 `supabase/` 下的 SQL 檔，並依上述可復原原則執行；套用後執行 `node automation/db-schema-snapshot.mjs` 與 `node automation/db-snapshot-check.mjs --live`，通過後把 `supabase/production-snapshot/` 一併 commit。不可單獨重跑 `supabase/quiz-order-fix.sql`（會蓋掉 `quiz_action` 的學習包裝層）。
 - **公開 repo**：不 commit 課本 PDF、學生資料、權杖、`*.private.json` 或私有輸出。

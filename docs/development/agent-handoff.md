@@ -9,6 +9,8 @@
 
 ## 發布登記
 
+- 九上三段書商自組題庫、老師卷及自然教冊修正版：本批依使用者「收據與批次同 PR」指示，部署 `handoffRow`、正式識別、全量讀回與收尾狀態持續回寫於 [PR #716 固定收據](https://github.com/chianwu-hash/it-class-tcwu/pull/716#issuecomment-7482134644)。同批[凍結總帳](quiz-g9-publisher-third-20261207.md)及指紋清冊保持可追溯，不另開收據 PR；發布中與完成狀態以該收據及腳本發布鎖核實。
+
 | 狀態 | agent | 日期 | main來源 | 基準正式 | 變更 | 結果 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 已完成 | Codex-g9-third-basis-20261207 | 2026-12-07T09:51:27.804Z | `b4dc58e` | `dpl_5F39z66m8yRgHkDk5wJmCR6UnG4W` | grade3/115-1/partner-practice.html、grade3/115-1/past-exam.html、grade3/115-1/quiz-library.html、grade3/115-1/quiz.html、grade4/115-1/partner-practice.html、grade4/115-1/past-exam.html、grade4/115-1/quiz-library.html、grade4/115-1/quiz.html、grade6/115-1/partner-practice.html、grade6/115-1/past-exam.html、grade6/115-1/quiz-library.html、grade6/115-1/quiz.html、grade9/115-1/partner-practice.html、grade9/115-1/past-exam.html、grade9/115-1/quiz-library.html、grade9/115-1/quiz.html、shared/quiz-practice-scope.mjs、shared/quiz-workshop/generated/assets.json | `dpl_8fRrpjH36tPpYHiqpMJHhhbg6ihA`／回滾 `dpl_5F39z66m8yRgHkDk5wJmCR6UnG4W`（eolOnly 0） |
