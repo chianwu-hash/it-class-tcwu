@@ -1,0 +1,2635 @@
+{
+  "schema": 1,
+  "batch": "g9-guide789-20261207",
+  "baseline": "dc57d2ba74dc07927aff2ea3cc7337b209325c67",
+  "status": "frozen_formal_acceptance_passed",
+  "inputSources": 789,
+  "mappingRecovered": 198,
+  "newQuestions": 196,
+  "existingDuplicateSources": 1,
+  "withinBatchDuplicateSources": 1,
+  "remainingSources": 591,
+  "diagnosis": {
+    "國文延伸能力缺直接教冊文字依據：詞語、成語": 85,
+    "國文延伸能力缺直接教冊文字依據：文法、修辭、寫作技巧": 42,
+    "國文延伸能力缺直接教冊文字依據：句義理解、文意理解": 190,
+    "國文延伸能力缺直接教冊文字依據：字形、字音、字義": 90,
+    "國文延伸能力缺直接教冊文字依據：語文常識、國學常識": 17,
+    "教冊直排讀序修正後，原對照規則通過": 4,
+    "原書商具體知識點未納入對照，現可精確定位教冊段落": 194,
+    "具體知識點仍缺可確認的教冊教學段落": 56,
+    "書商知識點仍缺可確認的教冊教學段落": 86,
+    "書商知識碼缺少唯一名稱，不能安全補配": 7,
+    "字詞／語法應用仍缺直接教冊依據": 18
+  },
+  "subjects": {
+    "chinese": 3,
+    "science": 75,
+    "geography": 31,
+    "history": 56,
+    "civics": 19,
+    "math": 12
+  },
+  "sampling": {
+    "rate": 0.03,
+    "inputSources": 198,
+    "samples": 6,
+    "method": "six_affected_subjects_with_largest_document_branch_and_stable_id"
+  },
+  "media": {
+    "total": 182,
+    "reused": 52,
+    "uploaded": 130
+  },
+  "reused": {
+    "courses": 6,
+    "books": 12,
+    "pages": 530
+  },
+  "questions": [
+    {
+      "questionId": "g9pub_1da40119502083cc258b02598810ecdfc3808ecc",
+      "sourceIdSha256": "cda120979e0c2ce4b6d7d55ff718f18ee0b84091f390793ec582f61bf8d559c3",
+      "sourceVersion": "615f6e7f64a9c06dd75047e498ffb039f2b7e759289ed262e0cc2c6e68242adf",
+      "courseId": "115-1-g9-publisher-third-hanlin-chinese",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "d895ad072de357360337bac12a6270987ded49ca1a5fe5da3e4de3ce7c4b58ef",
+      "guidePage": 23,
+      "guidePrintedLabel": "4-23",
+      "method": "vertical_order_existing_threshold"
+    },
+    {
+      "questionId": "g9pub_9bbcc309440e324a357eba08ef0dfc8243a37b9a",
+      "sourceIdSha256": "6465cff12a1917f8de9e00e3a78c333097c69420ae76dbff2776419e40f08e56",
+      "sourceVersion": "2016d4914540812cc48bd3bcc479ff1184240ae18bd61d2e97df32d9388b53db",
+      "courseId": "115-1-g9-publisher-third-hanlin-chinese",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "06bdd03289007c8ca8d845b0722ba0edd0cd8c6ff9b7242256344e108c17a462",
+      "guidePage": 29,
+      "guidePrintedLabel": "154",
+      "method": "vertical_order_existing_threshold"
+    },
+    {
+      "questionId": "g9pub_14105f154b765ab9fe699a2d332e324127c4833f",
+      "sourceIdSha256": "bea265fba00cb167d5d1eba92a3bfb77f53f0013e25eda745f09bc4d95a5c0f1",
+      "sourceVersion": "62fff131977e71b2fc1e2a2e5a3fdbf86e8bb7f26cc5367dde5883e975ca46ca",
+      "courseId": "115-1-g9-publisher-third-hanlin-chinese",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "06bdd03289007c8ca8d845b0722ba0edd0cd8c6ff9b7242256344e108c17a462",
+      "guidePage": 46,
+      "guidePrintedLabel": "162-9",
+      "method": "vertical_order_existing_threshold"
+    },
+    {
+      "questionId": "g9pub_dbade8a790487679d19cf31b012a20f22c1adb09",
+      "sourceIdSha256": "22891ead851536369f0173f35683568bc9ddf383de12e83b609348591de97029",
+      "sourceVersion": "8f1815e29ce839047175a22c56760b18322f306d2e63cb1e1dcc624339e382e4",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "79c22a70759c05408fa166f7a0066217363faf9d6d36374647bf98ecdfb33e0e",
+      "guidePage": 25,
+      "guidePrintedLabel": "112",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_66b46d87db5949a26e3f8d621bc0466f2f137329",
+      "sourceIdSha256": "89ac64e6656bdcb0a6b0a4f8fa780f9c53058716a0d9b13e3d48dbb0aed0b159",
+      "sourceVersion": "aadaf6dac2ed54576dd0ad802dc0fcbebad695232e2e73464288d2716c36e8fe",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "79c22a70759c05408fa166f7a0066217363faf9d6d36374647bf98ecdfb33e0e",
+      "guidePage": 21,
+      "guidePrintedLabel": "108",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_ee6507441c99096fafbed2b90256803be66c2581",
+      "sourceIdSha256": "1db4ca1ffd691b752015fd596313620ecd24908e4cca0dcd14f70c628f900d79",
+      "sourceVersion": "813ef7ee1785f0189a9a29df99440e4452325932882fe51ce9d2d9d46be28587",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "79c22a70759c05408fa166f7a0066217363faf9d6d36374647bf98ecdfb33e0e",
+      "guidePage": 26,
+      "guidePrintedLabel": "113",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_1e87c37128d44f3f9196d94274e37ae8edf7bb80",
+      "sourceIdSha256": "31435dd70a448a67b0c08d9132cbbd0eccdee016d0a8faaa02d8987d0c5a6983",
+      "sourceVersion": "9b409955970b5244bac18884324f869debfc9076bad20cc4bfb0a28d5915536a",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "79c22a70759c05408fa166f7a0066217363faf9d6d36374647bf98ecdfb33e0e",
+      "guidePage": 26,
+      "guidePrintedLabel": "113",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_5af52dad564ea9d8514163215408e04786e0efe0",
+      "sourceIdSha256": "c4bd58049aa55a63f001a9c78749eba7a673ef5c17c968bb09eb53448dbf2c47",
+      "sourceVersion": "b640e269356cfad43177a8345f2ef508d97931ac13440c0f839f0cfe501235da",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "79c22a70759c05408fa166f7a0066217363faf9d6d36374647bf98ecdfb33e0e",
+      "guidePage": 23,
+      "guidePrintedLabel": "110",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_97f42854cb77bded8a263f0f62891bc5458bb447",
+      "sourceIdSha256": "702f67d70d32a6efc70001f05414bbeef3e921cbfe1425ea8acf59376d422326",
+      "sourceVersion": "cd7870c23ff4dbf9ff5b655a9dc4987148bc5263a5a1dbd1e17a0940645feed7",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "79c22a70759c05408fa166f7a0066217363faf9d6d36374647bf98ecdfb33e0e",
+      "guidePage": 22,
+      "guidePrintedLabel": "109",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_9a86021059e5ab9392d0caf284659a45b9f7d0d0",
+      "sourceIdSha256": "f9ee756fbf9b65f0e61fd0246511ff5f32999ef6f44ac8ca3352a6a75aa028ef",
+      "sourceVersion": "987147b9f29d2f22977a7c014df6e4d556e6e0059a7c1ecb387e1d99150410cc",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "79c22a70759c05408fa166f7a0066217363faf9d6d36374647bf98ecdfb33e0e",
+      "guidePage": 22,
+      "guidePrintedLabel": "109",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_0afbdb8d0eaafbbd75e7c41c388d3e0ce1753777",
+      "sourceIdSha256": "5ae6abe404a7542c336633321c86bea9f9d28adc2bd8581df6bdac79d9912432",
+      "sourceVersion": "40f4e4361a9dd32df15a0929a4c3098718e8a9a9c857e601033de09d28635250",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "79c22a70759c05408fa166f7a0066217363faf9d6d36374647bf98ecdfb33e0e",
+      "guidePage": 24,
+      "guidePrintedLabel": "111",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_a44ae51ce33d529303c5b3418eeda51366600a3e",
+      "sourceIdSha256": "14ca48873df1239a67c5f94b8f64c9fac8b94d6745a62e813f9a8ae45f3c562f",
+      "sourceVersion": "1e26d3d7b4070473d9bab8ca2c929b4f1e93260434514a176d61db746a184aca",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "79c22a70759c05408fa166f7a0066217363faf9d6d36374647bf98ecdfb33e0e",
+      "guidePage": 22,
+      "guidePrintedLabel": "109",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_57fc0be9a8755d7b70491dc7846b9a52981c556f",
+      "sourceIdSha256": "c6aa70b28add71c1344ee712066352a9fc069611a586336a9918f51287c5d24a",
+      "sourceVersion": "b0183b424b593e556a8ee0726a3a7b47b9b0ce5db7c5a59a4b779218345ea4be",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "79c22a70759c05408fa166f7a0066217363faf9d6d36374647bf98ecdfb33e0e",
+      "guidePage": 25,
+      "guidePrintedLabel": "112",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_51dbe7c8f59ed6f6fc730d7d450b339b3a42a3cc",
+      "sourceIdSha256": "880c4bb77ad69b4a8f573e61fc1d63b7cf60f7acce403bf3b0a04893821f856f",
+      "sourceVersion": "5f3b2eedb20ae94e67a90f5758a484a2291b33a8f76203b19ac74104b78a94be",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "79c22a70759c05408fa166f7a0066217363faf9d6d36374647bf98ecdfb33e0e",
+      "guidePage": 25,
+      "guidePrintedLabel": "112",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_d1171a4ad64bae79cb96e66f7f12625e2f1750bb",
+      "sourceIdSha256": "ee74986008787063bb91d4e6767093e4146ec4b82326b964dde23becd978c361",
+      "sourceVersion": "4caa4c245a4e47e86979dacc35419fe7924cf19f23e9b60bb295cb030ef5f8b7",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "79c22a70759c05408fa166f7a0066217363faf9d6d36374647bf98ecdfb33e0e",
+      "guidePage": 26,
+      "guidePrintedLabel": "113",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_7b160fec5be039bae7b7f9de9498b335e909ca2e",
+      "sourceIdSha256": "d7cc4e657888663de5b0f9a645e4805c17ff71ef0a67657b5ab65c33050203fa",
+      "sourceVersion": "a868ddf0e599784f1c9082ba0280df0f04c42bcac6a800d1a1344e79b34e35da",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "79c22a70759c05408fa166f7a0066217363faf9d6d36374647bf98ecdfb33e0e",
+      "guidePage": 24,
+      "guidePrintedLabel": "111",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_6dda4c937efeb5e7fd59f0e985c0733cedf21d08",
+      "sourceIdSha256": "e31766a64e8cfba69454e8af44d32ecd2791ad0a9eaa370bfccc267e048374f8",
+      "sourceVersion": "e8df85bb89916656e163d2bc2ae5c49a15ce2a731724c4c26f9080e58fa8d614",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        2
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 9,
+      "guidePrintedLabel": "126",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_b7c29788cd260b270b28c616552316381c1a9df3",
+      "sourceIdSha256": "510284271dabf2a70393396699893bd41cc3304562a4d1dd7dc289235607cf49",
+      "sourceVersion": "62711d960c26da4a317db1c2c0cac267dedda62a5d57ab7173af39d275b1cb41",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        2
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 9,
+      "guidePrintedLabel": "126",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_bf5723db586c0849b209071681392f8badf11b0e",
+      "sourceIdSha256": "e2b750bd8fef18572057b6c21ae92ec30d21aea458e1ea96e485f8033b084cd5",
+      "sourceVersion": "7e3ecd7f29f3c122f00abb91c44f734f2b319748b21989a645e70ea0acb08a65",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        2
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 12,
+      "guidePrintedLabel": "129",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_ae8d322d97ba28854ff1f954e40b9f87b798e6af",
+      "sourceIdSha256": "707019310ccb8cda57efbd6f209021471cc8523ce095d1a728da5fd47e6ffb4e",
+      "sourceVersion": "8cd228dd392c2c354c85fb463f04055ec2a030f860e041ba6dd35958907ab1e0",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 21,
+      "guidePrintedLabel": "138",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_b419ef6e15904661153eceb134211bd2db99bc62",
+      "sourceIdSha256": "534325780dc7b9d5586f61192e8898b678189af18526a983154f31a704833d28",
+      "sourceVersion": "fa87c1b572818f2eb7f5dbaf1faf8337162e22108663bd5b543b65ba09640a5b",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 16,
+      "guidePrintedLabel": "133",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_04f739447e8f28449cef41e342326b7e90b28b46",
+      "sourceIdSha256": "60839fa2ed14d13b9c1425e150dd679cf5bb015649678e4c2645a12c29d5d8cf",
+      "sourceVersion": "fac6c6775d9f0379a4d5e2430a932f9d5de09a7d17b4451e513ae6e8acf37d24",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 29,
+      "guidePrintedLabel": "146",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_0d4703e3871d7fe82773f2a8ce1fbed4f87de7a3",
+      "sourceIdSha256": "20823eb0e7024ed07443aeca3c9bacf28646c49379f1c8726e96bc0b0658d814",
+      "sourceVersion": "6d97c3533a835eb5441e25082b584287f4a97fe9690cf365bb573633acacc121",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 16,
+      "guidePrintedLabel": "133",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_f4341dce14f0668c3057ce69dd2dfac19a48c080",
+      "sourceIdSha256": "60907f0edc8132682760a8b6104443af94ac56642a0d19704af1c135fc1b1428",
+      "sourceVersion": "7876f7dce50f3ad6b4e60df88c727c60ce863e5790901595a6f272b9e467a944",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 17,
+      "guidePrintedLabel": "134",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_b655600cf679707d2ef221546581158d1e00edd1",
+      "sourceIdSha256": "f9c6c8cac6ef1a68dc28e87d0265aa6ce4b15e3c7b1aa9ac647e446a16c323ab",
+      "sourceVersion": "fba34b304bf5e6ff4e098157a5d6f2ef36d9578a02262f2dbf3100fed1af8333",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 21,
+      "guidePrintedLabel": "138",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_254a2614698c95e074b70e9a62ec866a2b9fad6e",
+      "sourceIdSha256": "f8d5066b9049b4eadf97ee2baa2bc0fac2619e726c832f4dd0289b8793afad26",
+      "sourceVersion": "25e6f4bd9b8efcd2f96f0830d2d740bf1a6f25f3b29893272126c72e1d53dd12",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 21,
+      "guidePrintedLabel": "138",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_a4e96e5a4b13fe4f406274e682e593c90663b6eb",
+      "sourceIdSha256": "e3b5c8d71a2b8fdce362353655431e588ad2e4a87ed43b654b67be5f5bd035e6",
+      "sourceVersion": "33a661c9b52bd36bb52157492e6d543109fb749c39c82918338e228a60c0f512",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 21,
+      "guidePrintedLabel": "138",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_68b78390f71a6af5f15bbd474c4ddd9129392e51",
+      "sourceIdSha256": "32a3522ad782d0d28f73fb1d4e035d242668dbfb118a678cfdac3e36d910944c",
+      "sourceVersion": "c915654e3d834c4f29c426c15364f3a678397810e75071be206df2457749e51d",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 29,
+      "guidePrintedLabel": "146",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_ca432a6bc529e6558cde4fa34125aaa04aed2193",
+      "sourceIdSha256": "6431233a01ac7c9fc411feced1a8d20a7b1b003a071ea2e3b8a9397f47909db4",
+      "sourceVersion": "f5527d2eb44ac3bf34be618255ead63b1a5b0b4a2f0cf73a57540f3941df548c",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 16,
+      "guidePrintedLabel": "133",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_a1cc0005af2e4dfc459d6d869236f96a8eaea6e7",
+      "sourceIdSha256": "996a54b95560953bc12b31d761b0f391925b325127502e452bd2d29cacc79218",
+      "sourceVersion": "a832afb0ed7c112b4ff5ef3ac36368b091f8286157acf16a412ac2899b7c4582",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 29,
+      "guidePrintedLabel": "146",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_ea0ea6aaa318c242951fd8778f4bc51de0230c0c",
+      "sourceIdSha256": "e2c5731735794104e65300edb6bc5c7eba3c5c1296f309d2e7e068d5089b5e84",
+      "sourceVersion": "d56f438b7bbd5ebd136dc21746ce11338e1095e7c5620c5ec947aad7f22b0a4e",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 17,
+      "guidePrintedLabel": "134",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_c2f1a11fa5d3a948338058c8c46477959e76d44f",
+      "sourceIdSha256": "baa5566cc1d7a9df6f970c56bbcddbbe6a027fd90f29987308b78131e19d6cb1",
+      "sourceVersion": "fb43900ef0e86fd196600ce4ec0415e07e7aa257911c080d089f73b6d143673d",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        3
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 16,
+      "guidePrintedLabel": "133",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_1943ef107bb794eab81832a8a1a8f8e1343bb378",
+      "sourceIdSha256": "3684e4d1501474825e3bbdada7b0168d5301ec0b3b66f745d0a97a73685be744",
+      "sourceVersion": "a72e965a7e36f07dad23f8d3e4ff544f7d03f479e24e586ace415119a2d17ff0",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        4
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 19,
+      "guidePrintedLabel": "136",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_c9da6bba07eff479943cf1407201d839bcb48e63",
+      "sourceIdSha256": "faafed82f1058b489b6c5b66599716c2fcd3802b9f7a1dc7ead313c8e87cc216",
+      "sourceVersion": "4536a1d504d4ded75e9e6133fd090ae67ad53af86ba8e93a6f58956348554b1f",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        4
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 21,
+      "guidePrintedLabel": "138",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_13a039a402828f4ccd588580325cfd1cdc20808a",
+      "sourceIdSha256": "ab67581a0a50fc769d24f64ce586d92c528aa39048494b970dedfd951b94f191",
+      "sourceVersion": "bc71b729b8d268d6040ba508a834ec6425aef3c87cb967d9da6f7a3a9c11d5f8",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 22,
+      "guidePrintedLabel": "139",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_22d4e6673d756a148b5f39e207f87a941733ea93",
+      "sourceIdSha256": "9288379e5069dfd4af537c96d14c5795ea6482990e4fc5b6a262d5cf1369958b",
+      "sourceVersion": "f1aa7caa371f8f93013bd6446bec65c6e9cd1e0a6009936878bcdd8eb98413c3",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 2,
+      "guidePrintedLabel": "119",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_d3918bf2ed7af3927e1482a218bf5a07405a3e11",
+      "sourceIdSha256": "7b380b6c860e5490075dfc6c133cac05fdb63fd3c07c4d95c4967f74d0b5e40f",
+      "sourceVersion": "b4344f9c585690cbd9d4c8d87627370460d3032d35582192c442939edc5a3817",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 25,
+      "guidePrintedLabel": "142",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_4e57f1824eb537e017969cee35002b382fe75aa3",
+      "sourceIdSha256": "7cf5f65b9c9113d2b5e1b7c43232d756b3f065dd7ae1f2b44d6e0405c59a00e1",
+      "sourceVersion": "68a9bd7426bc87a50adf1825dd5c4772a20eaea53141da9f51831a9e01e605a9",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 25,
+      "guidePrintedLabel": "142",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_95892dd36338a063d64e6ae75ab5908f765214f6",
+      "sourceIdSha256": "44b8108e2902ac9d17f19f7edb473e163823b78199d790689cdb1283252887c7",
+      "sourceVersion": "e3c2ff1294d392b0add4f8dc74d7c070757e4a346f4a9a81337cb27250bfc0b6",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 2,
+      "guidePrintedLabel": "119",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_f5fa62a738bb3e43976294a938f6a4e20d2b59ab",
+      "sourceIdSha256": "a60aa5e0ce10a59ee0daba9d2619e2f30cb9c89c5dcb8d6e5591f383f7316d29",
+      "sourceVersion": "75fa02fff14596c5e0d1a66979b4b45da69e5f6c256c4fb7aa2afb8de31631f4",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 25,
+      "guidePrintedLabel": "142",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_072a40c45179db8efb1cdeca32eb2399fc4e5047",
+      "sourceIdSha256": "bf86c602c16c08052318e1c97b8f5aa94c3e3a8f0ab6168cbb408b53bac54b43",
+      "sourceVersion": "b66f3eb9b120088398373022e43ac81929c48f8790dc043a1397eae007bf490a",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 22,
+      "guidePrintedLabel": "139",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_f338088ef3f16323ea47fe686fa41433ee1e7ec1",
+      "sourceIdSha256": "83791246e05ae8546239c7dc142e0a6f1081fe21feaa45b05812f73e1a39ca27",
+      "sourceVersion": "707cb14edc07278c9fa660d6d4f4cb039831791e6511f35dd53d179c1c485146",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "9d7ec5b003ea062ed094351f1c1acace8a00266695205b8678a740e3b3078c43",
+      "guidePage": 28,
+      "guidePrintedLabel": "145",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_a35f5b30f7273e592479966dd01374f75db42648",
+      "sourceIdSha256": "5a91748f4142181f1c6dfb7132da42a0dde23766599611d9b471ae17dd8b6067",
+      "sourceVersion": "613abd3fc83d216959d56d5a4255b9be9fdc3672b104bc4697c9b2c5b7874d10",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 9,
+      "guidePrintedLabel": "94",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_6cbf16f8e6642cec4311fc6d0462a6e9467d0921",
+      "sourceIdSha256": "43768e7052c1041bf81e5c4fb5363557d55fc675c58244258a4273546e2e09d1",
+      "sourceVersion": "68a3c79c733b9a04369f8accfc848eb309ce1d61f0a537a2ce82c73d8f5f28fc",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 5,
+      "guidePrintedLabel": "90",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_e59512720c5c123ea11208fffbbe8e16f4fa730d",
+      "sourceIdSha256": "00d8bf50c63c5d19231ea130ed7b31b66b8097f640a03df9faa33adb5e789753",
+      "sourceVersion": "1efabcf51b9e731a9a550b72085f3b532625577c571afe32bbad4f32a5861b06",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 9,
+      "guidePrintedLabel": "94",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_07e42bf2507742be25868da71bbcca4909c94078",
+      "sourceIdSha256": "6f767b978ffee346d96fd405799e1541a8e453ca364913102a7da1d3b2688949",
+      "sourceVersion": "75a9d57cf1cb44167e54f96f89bce0bfdd2e1e27ccce324f74e9ba2b8cd3e3c3",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 9,
+      "guidePrintedLabel": "94",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_e809103f3ed2cc4c9f68dc940c8011c474e135cc",
+      "sourceIdSha256": "4835cf33fccad155a04f7aee56e4a28792feceaf4d705ac1ac17a07dc72a7806",
+      "sourceVersion": "75f2254468bd20e5a2b3769c41a9ddc45733a8da05a0a5dbe96c400960889023",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 1,
+      "guidePrintedLabel": "86",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_c9687718ad6fbc5c627137c197eb6e8de5aa7a24",
+      "sourceIdSha256": "22e7bba7940a71df92d75447f8d271701177a2729186f50bf61a4bfb3ec00aa8",
+      "sourceVersion": "a31237cbcc6fcc0239298a1f03436229f0527b249e6757f81e801b0854d617d4",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 10,
+      "guidePrintedLabel": "95",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_2bbd9070606af04e7284fb1491722562fdd1919f",
+      "sourceIdSha256": "b6b4bdb0010fec046d3190a8e0ee077783fa9c32385e6d63060802c6e3984858",
+      "sourceVersion": "3f18355bca21f0a9ef630037b90c616638c3342e5c7931758995f7fb9da3e806",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 7,
+      "guidePrintedLabel": "92",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_3b9aabada7a8a99b1e6bfd0b98201e434d9c3a54",
+      "sourceIdSha256": "f60bb5145b04eeafdd38d03655d56412bc82401a0f0c7588e465d62b25a9ea86",
+      "sourceVersion": "5c834626075fa3a23b92054c85e1dc44d41b9840964d8114519d83f034e0838f",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 10,
+      "guidePrintedLabel": "95",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_cb918a266ad8836228547b21ee785bf1587f446c",
+      "sourceIdSha256": "ce395a4d867db8ce548d700e83b7409692c9f486807cbd3efbf77cabc2c7a3b6",
+      "sourceVersion": "b08a268ffe5953f2e523e37488fbedea254309b8d518f7f99dd3b68f236eb5fb",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 7,
+      "guidePrintedLabel": "92",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_4fa28b35460b1726615739467002e1ac0b22675a",
+      "sourceIdSha256": "78283dd76b7b33129ac2e1af9ed752d92520e95ae7a6582a58b471714c019ec6",
+      "sourceVersion": "553a34600c57637054efdcb74f9978dfa375be8209e7a175878638830a6f84e2",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 8,
+      "guidePrintedLabel": "93",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_eb40caa0631a106998c054399a1567f6ed72784f",
+      "sourceIdSha256": "839a5ed101a2056f49892df69c48311f9fb9e8b264277b68f6ec2e361714a678",
+      "sourceVersion": "a35adac66602d33a83b4b3973d36f0be89e747286c4fa014367cb337c3a20c72",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 7,
+      "guidePrintedLabel": "92",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_3af7360e6461cd9040e54b3ad96842ae94467c01",
+      "sourceIdSha256": "16d86fddb2343c7f0fcc5b9494d970d7a1cd37fc64ebfe69247c3fc2ff00d63e",
+      "sourceVersion": "333c36b2b8659344ce97ca0123a9889dcc9a106bd8e0a908f219686086077cb6",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 10,
+      "guidePrintedLabel": "95",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_2a72dc672a7d24cb2370c2c84bd431ebc7eeb0f5",
+      "sourceIdSha256": "f24deb4c1c8bac1b13d573c2f4ee76965392e74e33d8fcc1b2f7430dab0c96d3",
+      "sourceVersion": "95c4d1cbf7c7680ab88d24fe90405d2b0d0433eafb10d6a5d9e862a00cb0c8b9",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        7
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 14,
+      "guidePrintedLabel": "99",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_73d8e47773a1e3a258ab31a14ca6fd93e7be4b51",
+      "sourceIdSha256": "9f2b99b034c24a39ccfee14446d797d21dbfbf96a5236a0d322d46a5a6575028",
+      "sourceVersion": "ece31c70186d862aab92101abf377b60144a173af282cde81f69ad36f8220103",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        7
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 14,
+      "guidePrintedLabel": "99",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_2d4abbdc4ab3ba99af5ac6e646be164765c45707",
+      "sourceIdSha256": "0e4c37cadd10529e8af77dd0710e6516c007be950f736ec30d2b3ac1a473378c",
+      "sourceVersion": "bfe13cfbc2335d485a93473f645fdc58656befc0ea1e816d920b3ae81d4eae8c",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        7
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 14,
+      "guidePrintedLabel": "99",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_f41df2bee54cd4b3c77e4c9ad23212451bfe2e3d",
+      "sourceIdSha256": "17127a5e7ca5be60f3aed3d5b2f38abf8dcb195918cddf3dcff73b882a022854",
+      "sourceVersion": "6d0f4ca218bff95c6b5eaac59fa19a0e19af715af5836c91ed6d8410356c723c",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        7
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 14,
+      "guidePrintedLabel": "99",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_a907dfb15b2b713196fc377e4a2443f89d253037",
+      "sourceIdSha256": "f2e452c6dbd92556d1d1c340f56cf8c89c48949ccdac7909991fcd9f00b0c765",
+      "sourceVersion": "42bb34df1c9ea81808aa2b1b8139bbed6dfa61c32f7df533e9e17faf87e2a7d0",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        7
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 14,
+      "guidePrintedLabel": "99",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_36035ae19dbe4bf3824f1c0199c801d59112a33b",
+      "sourceIdSha256": "4531463c73d7902f8307137a35ec8483fc55a022bd99a156cdcc9fc322946491",
+      "sourceVersion": "b8884e15bc2c31b031c0cf084c777f92071b7b4604035d962965b6c4c6d2217f",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        7
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 14,
+      "guidePrintedLabel": "99",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_779200ee77218184b5d385d9836af215d878b597",
+      "sourceIdSha256": "cc1c588cb73ee27a16d6044acc4016d5e1c9853aa5378bf65176a36d585db20d",
+      "sourceVersion": "fe4287a13eedb4ecf7e3f16b12e355c2457976815d3530ca27f47622ceb3eac7",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        7
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 14,
+      "guidePrintedLabel": "99",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_b4303d7d0caeaf28172436cd1e38be14d632af35",
+      "sourceIdSha256": "c40eb215924b3f3d37a840fb9c9c39024096ab4c44f705a9d6c7e56730ced9b8",
+      "sourceVersion": "4336937bc003b52d51df703483c74bc3fb9b7362f0bb6b1aaa24869e19f6dc6e",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        7
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 14,
+      "guidePrintedLabel": "99",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_7420d99a7aa7feae1a9f26bc941981a428451f39",
+      "sourceIdSha256": "f4e320d69a6287ad75837fc99891d8aeaab50745e0985d98408a867a615aded0",
+      "sourceVersion": "6cb822ce3f6dd095f8c79a2a7d6b992c1dd06567f4faa910a89deccaa3d112d3",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        7
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 14,
+      "guidePrintedLabel": "99",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_9c903d2239243aa57a09d844f79685408e9e6c90",
+      "sourceIdSha256": "47ae26c204748fcb31832e511272ac8959b1542c8d4e68c71c3e4e039b702dd8",
+      "sourceVersion": "83195190c4cb8b8b54b49a0905a58a0912fb9d9a40cb534d5fc5cde6c9a4321d",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        7
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 13,
+      "guidePrintedLabel": "98",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_6bdd980db3ff861042396550a5f22b3a572d32c6",
+      "sourceIdSha256": "bc40a5e65cfe57fbaefdc2d977543466f26c27a428df23eb97308cf4406526b3",
+      "sourceVersion": "8c6441971b18bbaf44b2fcf28ee6b6e9d2050d5ed28e68df012669b5fd632bda",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        7
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 14,
+      "guidePrintedLabel": "99",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_93ca5bd57a44a4dc631b4d3985615ff5cd951058",
+      "sourceIdSha256": "ad42e10ffb69a9d1ef589c22e1996edcf766c7a005fbd1ddd0c3a333326b1f7d",
+      "sourceVersion": "eb19b82128c1d4f5a9e98e5b17011cb01c5e5bbd74551a7c0a3c9fe159b569df",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        7
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 14,
+      "guidePrintedLabel": "99",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_aaa1da56a48c467db9200d29a0f0b6b69cf04088",
+      "sourceIdSha256": "bed05432cf4559d1d6c25709d8813a97771842c8a651cb9af4fc1fe86e804c4a",
+      "sourceVersion": "1dbc98b979e2e05843d7ce7586edea2a8219f97af2eadf004c1b7e07d62c37ec",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        8
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 19,
+      "guidePrintedLabel": "104",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_b365b0701c3a5bebbf66f9d406f372772c9aca4d",
+      "sourceIdSha256": "0fcd79230f1ab7dc54e599bfd513d5944af8d2611075430de0740a0a6b1f1859",
+      "sourceVersion": "6b9fda8f799dbfad6a5d81c8a316d61f983a64eb7b6cf6dcab6a9591e7727623",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        8
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 24,
+      "guidePrintedLabel": "109",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_e80d1185ad661bd2e55fb278a8deb1e456cea831",
+      "sourceIdSha256": "4f671b6d65862b025d0862312ff224ad85eb0a749338f0830d8c30fd2fec2b0d",
+      "sourceVersion": "73b0da94893a14c594f4174b487b3cc27d13cb2c6cd2971f6d2bc7b22b510bf7",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        8
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 23,
+      "guidePrintedLabel": "108",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_2c8435d8eecaa1802ef1e4015c4e1ab8324a799e",
+      "sourceIdSha256": "d6df2f00f7be7790db0b714971965586b2649272a357e374256ef97b61f27d77",
+      "sourceVersion": "b122f21ef582d9e08e2bde2a4e863e49b8575b41309fc81f665bf5c170afc461",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        8
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 23,
+      "guidePrintedLabel": "108",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_76fef88d065595ca2db44e717130ce67cdfe3de4",
+      "sourceIdSha256": "565edb6604803ae920fca44b4b945f18673458448dd3988604ce944b05f06a83",
+      "sourceVersion": "9de0e6258aa6058a1eb19b8513ba6faf95dc9fb5ef2cfbff4f5e7367b0e508ec",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        8
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 21,
+      "guidePrintedLabel": "106",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_45cb4e4e0388b3d3b9233d991729639e14813e5c",
+      "sourceIdSha256": "ed6959d7dec8f37662a4c08add286e212b8634a5f194a1ff99df1ae39f34899f",
+      "sourceVersion": "fd4266e30d79b39e5b693b6beed6e6ee05a8229bcf2a5cccd56c61bdb3f3410d",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        8
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 24,
+      "guidePrintedLabel": "109",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_8deb0ba650a661b756ab4330a0b5b901101e5a5f",
+      "sourceIdSha256": "f39bf5ec06eb24080b0f0b28039d040a59d5488410b643a31a964cee5c7f9b1d",
+      "sourceVersion": "7175919734861ad446273bd925207d9463cb33e0653a28feea580b419942d254",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        8
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 2,
+      "guidePrintedLabel": "87",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_b98f79b0d852ed730eb2d168f2174d5d4826b4d6",
+      "sourceIdSha256": "a6753f1a18f2f3a6d3d26b38cf759686756322b26535824e29dc18b57b525db0",
+      "sourceVersion": "b6e7af5a296ef84750f71db8ac405d1155fa407a72d8e27440e1afaa7b1376d9",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        8
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 23,
+      "guidePrintedLabel": "108",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_0b636f45e54c678960d8e775b13eb841c31df306",
+      "sourceIdSha256": "626e27d07b7456d2b341417949e5d7a5801cd8a7422375f51f74e45a06c912ec",
+      "sourceVersion": "2c2ac89c22c1c41f51b05a194a13251dd372ac148b0cda051b4f1c1088279ad0",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        8
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 24,
+      "guidePrintedLabel": "109",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_cf8b9a895b5c1771a315a2444a9e2cc31d40c935",
+      "sourceIdSha256": "5bb837e497922082edda015f8542a5e2fa2360d6d27ae348ad7d83be3dabd838",
+      "sourceVersion": "039700c309da304f9ccf8263b5854c01d2798b42d93d1450e5cadee0b79ef9dc",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        8
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 24,
+      "guidePrintedLabel": "109",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_0c40f77ceab0ba9519e242d675fe8abaf743108f",
+      "sourceIdSha256": "5c3302beb92e868ac06dca6f140c0acc9461069d1c7a7a0e4c73fd13d5d4b68c",
+      "sourceVersion": "c566ccd2008592c4c115d0c7e1b6c0418581f30f8e4d16f601c1b0fb9faec894",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        8
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 19,
+      "guidePrintedLabel": "104",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_4eb9c42854ad7a9c80bba4f5128a3c8a21edb77f",
+      "sourceIdSha256": "78fb1a2b937fd22842f2185c11dce4560460387250885414882d3092a2f1616e",
+      "sourceVersion": "778cf38b00b03bde0c4f3e5d39c5527f369b70b3d3f3e8099c7ca1e8e27e79d9",
+      "courseId": "115-1-g9-publisher-third-hanlin-science",
+      "unitIds": [
+        8
+      ],
+      "guidePdfSha256": "37727ce668e9c37938f522b89d7f3d40b19b16845f7566c426c9b19b9271127d",
+      "guidePage": 19,
+      "guidePrintedLabel": "104",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_d7e0ed9271e1faea40cbeee196c471ea3160a220",
+      "sourceIdSha256": "8630e056261c8c5b870df06f80a798712afef880aecc54941b1ebf826a024811",
+      "sourceVersion": "cb0ae81205a0b991a9712423d475437210fea7c240537c9850fff775ddc1f7b0",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 31,
+      "guidePrintedLabel": "294",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_b03d18a019ea57e50cf987664838051afc22f065",
+      "sourceIdSha256": "6b6482b25cbcc2d5145a419064ed6aedd96e3aaa97cc7481e86476ed5993108a",
+      "sourceVersion": "dfd60e9b22d288efd94272f45042f1e0b5669e0a6aa3af5198b8ae994cab0762",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 2,
+      "guidePrintedLabel": "265",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_c2a4e7a2ac2f3fbd535ac5a4a24267797b876a18",
+      "sourceIdSha256": "8facca429462adb8c7cf1e09a7bb296013d0b3476975dc35a60a46427a80d84d",
+      "sourceVersion": "d0509aa2910d13a6ffccd3aa016d7b37ce040a4567916e1f0a7f4f7b48bd0340",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 2,
+      "guidePrintedLabel": "265",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_4bc83393b440ab729e62cefe9a160d091d455575",
+      "sourceIdSha256": "255c0a2e81b3f5a1922b9e4b665dfcbd2b5351619a1a7f7b5444b4bb5eebe8fd",
+      "sourceVersion": "0852525c85787dff533aea2d9d285bf05fa69f86af7b94105dc476cf64cc81a6",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 9,
+      "guidePrintedLabel": "296",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_ee2262c5c5887584a167f104d99112afe1431722",
+      "sourceIdSha256": "71a2fcbbf602ff8472f873d38280ef12dde5c2ebb14434b72421d4424ba0ba77",
+      "sourceVersion": "da6d805861d24043d6a4c0d9c83f24d6281dd59075202e5e06e19c0e9a7122cc",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 31,
+      "guidePrintedLabel": "294",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_ff79286fc584a9876541ece641600b738945b2aa",
+      "sourceIdSha256": "603ad61874b4231ef5412864e4e5a816e5a3505e1182ba5874615626fcd3eb79",
+      "sourceVersion": "3e21688e61e736c79fed9310ea0c871ba6789f6e0fe9ae321b02076435b17c7c",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 1,
+      "guidePrintedLabel": "264",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_5828794aaac0e38023037f9aa3cfe8c9ce524b49",
+      "sourceIdSha256": "cd92b535d4bf6407272120fe5119735fe50656204c849cc5f2de3aa79c8e92b6",
+      "sourceVersion": "29f39865c7e8f7d99fd1f6824c7a9b650e7952aa08c6f3a29942d605bc335241",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 20,
+      "guidePrintedLabel": "283",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_b56fe30506c312c5a90dbca70eb00533ce19697c",
+      "sourceIdSha256": "8c024eb61ca127737ea23af228b6879b9c3ca1b6fbe4f7aca08078bf7a9e891b",
+      "sourceVersion": "95b24f68df5a4292821856e3a30256349b73789cfde78ee0aa0ec28f7e0ab32b",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 31,
+      "guidePrintedLabel": "294",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_17e37ee8eeb4b2326c19c7ac543e2b9d5fee27bc",
+      "sourceIdSha256": "3f6bcfe709a0bf95466d83c68aed124cc9f7769deb412ce13c5c4e5532a04641",
+      "sourceVersion": "6b2c075f468ab4e74d4ab3324e9019f30670f61233b099c5407dcb835e6ef273",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 29,
+      "guidePrintedLabel": "292",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_4d5f8cc1053356bd1cd378f96750269baeef9a4b",
+      "sourceIdSha256": "da19dde791f879c6f4597f5e56178f26f29b330c3204469afb3eab9a39b5803f",
+      "sourceVersion": "265ad01266562d18738ae9472ac7cc46dc510eef58393ef6d1bb0f9b7ca18d55",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 31,
+      "guidePrintedLabel": "294",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_03d8bfe93fddc1ab5f9e7a729d2c3bdada43ca7b",
+      "sourceIdSha256": "f0239e280510a0c0486c7a5f58f71c235a2d3df5c6cfe89ed7a1645cce1f902e",
+      "sourceVersion": "1d40c9673c64ca299f05082ea1c0e42ff7a23c0b5da574537f24bce444a09290",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 31,
+      "guidePrintedLabel": "294",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_f4ced929038bfb101001465e300973fc49de2191",
+      "sourceIdSha256": "32cfd4d32b06d35497b22bf2377f7a41239e582f460d309d5be5c309d6cde897",
+      "sourceVersion": "f63ff4e342f9f93a84836ead37b11717487204a8c2879902abbcf4a4849e4645",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 31,
+      "guidePrintedLabel": "294",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_396eadea46dd26fdcf082da79ec7d151879fc2a7",
+      "sourceIdSha256": "6f1a6fe2eb18ef8ed756fcac793b78eb83f8e13419c31c339af6665c2394d36f",
+      "sourceVersion": "a8cc3955deeb5ce5a756d4686f9be5e6f9062ab7afe7235399ba1374c66c5817",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 13,
+      "guidePrintedLabel": "302",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_53be72e7989e87766a181c59fd11f115d33db5fd",
+      "sourceIdSha256": "6269a39337d09fefefcadb9c86151b2ffd93e3b5afd90d72b5f8a80d8eaf7ae4",
+      "sourceVersion": "bfbf3a3aa6118af519bb28a1e8098c6bc83a989ab8a5398d901f5d57a91e8b09",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 31,
+      "guidePrintedLabel": "294",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_c7c2f2cda73be167dbf6918c55c7ec9a230461c9",
+      "sourceIdSha256": "53a189fd6fb30b502ffc3ae43f98bf3eb8f3b20ea93d16ef7565fbc4dcc335b7",
+      "sourceVersion": "c661d6d2f2a63965a9278263b6045dabac173a166ddb29e34de57da2d46d207d",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "ca586efb66746927c9c6749ebbab32a613608ba2e829ad5618635daa3e667d0f",
+      "guidePage": 40,
+      "guidePrintedLabel": "251",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_d3134985f5bf9e22d93031a975816bdac40d3d5a",
+      "sourceIdSha256": "6ee9c93c1a2f8f6780c6ea1ae83d54529c5c2bc30ed50882bdcee2a63dbb98ea",
+      "sourceVersion": "434fc97eb6c6d1624681b1e57e259b5e30b1948cf2f205eadf905e5bcbfed1cd",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 9,
+      "guidePrintedLabel": "296",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_cc6b991e044bd628e90fd407d1443cd1faccd4f5",
+      "sourceIdSha256": "deeed056f69e01cc7bc070d1e175610ed849fe38761251c99a3dc693d54a7b07",
+      "sourceVersion": "0424a12d34a435ebeecfcd81b58d1cfc378cc8c88e82cf3931a188b18db8551f",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 31,
+      "guidePrintedLabel": "294",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_13ade4f5a9bcfd0c216793320a1790c7b666d152",
+      "sourceIdSha256": "a00cda086833625448dad31ae263902377cfddc422e22c8bcd466378e3cf357b",
+      "sourceVersion": "ffb855d865f697ee99a094ab8972744c9fcbea7fb9c07277772b228d1fc19e7c",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 30,
+      "guidePrintedLabel": "293",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_2b9bdbc54f404b416ac12544b29b50456415e913",
+      "sourceIdSha256": "a4c6fdcd39c1ccb5cd3a5a33ad31e32107f68bb39753ce859398c81f36340278",
+      "sourceVersion": "b1c56e43a40f67c8bf0a299c2a333f8b5a1df8d2a05e679a3c4c68195f393b0d",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 2,
+      "guidePrintedLabel": "265",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_c04d09239436ff211b007925e8354b0f7c583b80",
+      "sourceIdSha256": "1b91adc42d74f01d1a2ab84e66557cf564ed371728fba2e604d42e543d9cd5ae",
+      "sourceVersion": "68b58f72ac0e2304d772b76e2a5c8f5f977c0664d35834ff6b24539521737053",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 30,
+      "guidePrintedLabel": "293",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_eb65db913d94cc876e49ea1a4030cb57bc8fd53a",
+      "sourceIdSha256": "3c9b743ef672e42aebca9e3cfaf60786fe72c99b1297fc18da8e3556aee5c9a3",
+      "sourceVersion": "77e3f96f725094fefdbcb6d44ba4151aa28b2a9048d096bc7dc51f27dde0ae17",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 1,
+      "guidePrintedLabel": "264",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_4b5631bdc660d93e2b7ed9c851e5618973b140df",
+      "sourceIdSha256": "6243e9b0419ce3af500a5593e70eade7a61434da58f86834f2fe3f51c1bd4f57",
+      "sourceVersion": "9e60fe251467217aea86ae0e3ff7cf25a0219d60d3abe5cc212a46c20e4bebc1",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 1,
+      "guidePrintedLabel": "264",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_7e6cfe0669c70258fa7b538af1b21ac98da7bd72",
+      "sourceIdSha256": "913828e14d9be964b46bbdb28ccf19fda98713bac7fabf6ce6f41b220d066bbf",
+      "sourceVersion": "7c4897e61a4e3fa28576f4afb86c8dabc6842fc9d9aca05d502bdfff84d5c45d",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 20,
+      "guidePrintedLabel": "283",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_602c3e8849e3c766bdfb24cdb7f32231856e0aeb",
+      "sourceIdSha256": "1f69b5fed8873e1c7f296ee04d8126fb5f5cda46421ac5f576ac48ceffca7d2a",
+      "sourceVersion": "679e488ed85bd94edfee7f1f7320acc54cb42091b8fc13f3fc9d920045d821ae",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 9,
+      "guidePrintedLabel": "296",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_5de2a48b489276a9a39d934c03da2f8ad094230a",
+      "sourceIdSha256": "4678a01f4dcdf640923ae7257f24927ec31b745b01ec76d39a36b3c5c7b483cf",
+      "sourceVersion": "f05991cf602e02b090a608bdfee323a134bcbc94b0a05cd1c29213804e7d1ca7",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 29,
+      "guidePrintedLabel": "292",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_745e1eb62cad3cbfe99fc0fca9c4e743e11cb8b0",
+      "sourceIdSha256": "865d12bdb975d83456557cfc4cc4942d1422009a81624653e6355decee001819",
+      "sourceVersion": "49310239f53703e9db8052601c9e3dd3b249e8e1287de3b791dfa8104442b101",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 31,
+      "guidePrintedLabel": "294",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_dddd7a632e1190bdbc9800ca273e6ce96bba94b9",
+      "sourceIdSha256": "53163ad9d73ccd042c19894be1463107131c9dd8d24087ccbd553883b30ff844",
+      "sourceVersion": "b830cb526b68653e125789e2080d65effb9f288e73c159a8eccbe209ead82dcc",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 3,
+      "guidePrintedLabel": "3",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_21cb29c254cae672529b8a654cbac04aa6858986",
+      "sourceIdSha256": "057fd3b21c5640fa0c1d5c44611b4fa2ad6a50b776c8dde92fa4ce7eb8b89461",
+      "sourceVersion": "54cc2fc4670526008f6338f24056705e5f8d419a9f6e1aac8d1d49a9f8ce0a95",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "ca586efb66746927c9c6749ebbab32a613608ba2e829ad5618635daa3e667d0f",
+      "guidePage": 22,
+      "guidePrintedLabel": "261",
+      "method": "vertical_order_existing_threshold"
+    },
+    {
+      "questionId": "g9pub_782b9054ef5fed980488626887906bd72f1fccb1",
+      "sourceIdSha256": "72a2df384a8bd36c1514dee5a05da935b727b3962f14eedc6821c64b78b6df98",
+      "sourceVersion": "22a22ef5060b9473b30298eef2c604ac9f5e5f2b72a412ed4fcc71232b9dcd03",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "ca586efb66746927c9c6749ebbab32a613608ba2e829ad5618635daa3e667d0f",
+      "guidePage": 38,
+      "guidePrintedLabel": "3",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_cf34fcd5c062b732b89e80af075d138b1eef133c",
+      "sourceIdSha256": "a534233251df3582af44b96a12daaa8242a24c7d8f183a1fba34e8b95ab5f5ff",
+      "sourceVersion": "678d8d18c36ba3dd378ae8bdef2edec0e9bd8c25fd17919233a90e3e74382d4a",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "ca586efb66746927c9c6749ebbab32a613608ba2e829ad5618635daa3e667d0f",
+      "guidePage": 40,
+      "guidePrintedLabel": "251",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_cdf5260b651917cf079b05d590e0e0be48b3058c",
+      "sourceIdSha256": "7b7fe50ab9dd4a88baf93b664f390ce2f1440275d0bd0b6e5c1973d709ce94f4",
+      "sourceVersion": "8b5a8b33a70a3ef33163731388d308010db9410578232c45afb5286c0bcaa247",
+      "courseId": "115-1-g9-publisher-third-kang-geography",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "7d02f0a050fb3831b544b0db67688695b72d0657cc6a0a9250e84ccf036a6bed",
+      "guidePage": 31,
+      "guidePrintedLabel": "294",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_c4d4c420f69e0e0b2ab55c6560bff4593f2897e1",
+      "sourceIdSha256": "df327f5c97e5a91b80db4a5d3af6bf3e2c1e7102efb67a48602100f80b740835",
+      "sourceVersion": "366597d7902b0e0bc9dae70fafd15ad3ece49c2999a094171012e6a8f483cc67",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 21,
+      "guidePrintedLabel": "1",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_3cf3ae136de4e8eaa27f128a0b318cdc24ad026f",
+      "sourceIdSha256": "38346c4c385994abab7f0fe0313c30cee1827e575069819621c4db19a80e40fe",
+      "sourceVersion": "f4395613d61e735e5475799249175931c2328a24a72beaf3019c419280528968",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 7,
+      "guidePrintedLabel": "246",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_3250c9639c6aad2bc9674236ec7c578e46c08dde",
+      "sourceIdSha256": "f0e0f54762ace5b38bc75b0fb6307878af406d54810b70d72b5e3dd995c6eff8",
+      "sourceVersion": "f7dcdcde50d191637efed1b8d397402424adeb3b17f6302c20db5ee7afc97bd1",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 28,
+      "guidePrintedLabel": "267",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_5e482972420aa91fece5cc46f8c43b71d723641d",
+      "sourceIdSha256": "86c99334e1f3c9822798df47c36cb50ee3fe9599441efed7b2eb89026f427eb8",
+      "sourceVersion": "ab69884533393defc3789592b08cdb67a7d086e513d5ad1ca279accb319af4c3",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 17,
+      "guidePrintedLabel": "3",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_c64b1da2ca99c0e51ae07837554cecb17303cecd",
+      "sourceIdSha256": "75559b0f20e7b7d753cb5f4ce243384d0d3329b834e473184ad5065989708e14",
+      "sourceVersion": "93f14a0cac2d7511bee58a48663874b6fe01280616173f4ec546c0881e07ad0c",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 26,
+      "guidePrintedLabel": "319",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_f1d69bb7eff1d4014f6a16ef8794de167c035faf",
+      "sourceIdSha256": "ffb4050307999ecfb1031839f5192bcc8fac45106a12122db65d1141ce6a36db",
+      "sourceVersion": "4bc803ec69af221ed93f824d9bcff40ec6b3ed5c715b0110a26beedc723abcfe",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 4,
+      "guidePrintedLabel": "297",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_aa945282b7a8846634533b02e37a7ea646b554ac",
+      "sourceIdSha256": "14ed5bb6444c03e67b0d0929635ac8136d9374d7ba7a8ad692132568e59ffa6d",
+      "sourceVersion": "0210da19323fbf0b4058559b42657eb916b65e0b962d1a30d85eaf83e1ce575c",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 3,
+      "guidePrintedLabel": "242",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_738fcf8a2ecd572d2768cf2c5350d9fc8802d0b3",
+      "sourceIdSha256": "46bf8dc11aa7566daaa9595f9e0af92cd94506bac776d1fa7de92055ac79e8b4",
+      "sourceVersion": "85cf26bf4e2431d988633e9cfbd352a53835a14aabcd1cd534fc99e1a829ca54",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 22,
+      "guidePrintedLabel": "315",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_fe399601872965edde67d667ce026e2858246e4b",
+      "sourceIdSha256": "df4b37f532ff1682b73298fa0ba3c599ab65c6c2961cf335f5d06c0487a0f393",
+      "sourceVersion": "7932bc10237638b887beb3be6be143ea009618cd1ef24c9eeac87c90cad655ce",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 15,
+      "guidePrintedLabel": "41",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_7311ffe5a81a20e78771f4ea6ac01ea1f6e1b233",
+      "sourceIdSha256": "43d2b0c37b4523d2f6c38de1621e37684a803d9d60dbf9381a691f918c45e126",
+      "sourceVersion": "192a3a9a8a1be00ab39f62b9ff2115a080a322908a0b7b41ba1a259df27e1b6e",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 23,
+      "guidePrintedLabel": "1",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_7b8e6e487f74318c81bb10b8dc89d14519aab8b6",
+      "sourceIdSha256": "2f8e997df1f49f6ab7a3705bddfa53d7fddc971ce85ba86fa0781107f9597044",
+      "sourceVersion": "cce430ea8be3fd5df015e3d40b9b5c5d25d3fb7393c80b057f6354d99f1f7b6b",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 28,
+      "guidePrintedLabel": "267",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_21b1d4a42ce0d99c50e89daf88f420c47a738ada",
+      "sourceIdSha256": "fbaa5e30102a481a3f9264aabd6c4c0721831f985e6439320c24e1542cef40ad",
+      "sourceVersion": "4728af3085895ad7a08e599d24e3d78e685a0eeb16f0f1f7184385258a76f04e",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 23,
+      "guidePrintedLabel": "1",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_030e2cd846cabb22cd712eeacf256725b1e28e53",
+      "sourceIdSha256": "59d543a2e8753311f2e182e89138aee8f8f1536accd0c71a0dc554e285448001",
+      "sourceVersion": "63f339fd7f9c56805918cc5925778ca295019dddd91debe4061f5648e97cbfa7",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 13,
+      "guidePrintedLabel": "46",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_ae1f75332ee237f017be1516794331c32053832e",
+      "sourceIdSha256": "5de3abdd237b6d6c5eac5adf5865780288237fa6ae47faea9aa0c709ee309e9d",
+      "sourceVersion": "d18c1c55844ec2c9f5ec1f85569fbb156bee0a09f78733ea44c7053b1c7c25db",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 21,
+      "guidePrintedLabel": "1",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_831845f656da5b5fff8ce393b4cbf4a8f5dfb502",
+      "sourceIdSha256": "11d46306d57d6650f1be29940227fa20ff0e93c40d8abb44e9b501bdbde61c9b",
+      "sourceVersion": "1e7d6069faddcc0db12aeb08415889a5b643029b084af4b0c3abc7ea624dac15",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 17,
+      "guidePrintedLabel": "256",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_52842d0cc23979ffff8d0936e6a8299a0d7a6059",
+      "sourceIdSha256": "d6f04dbc1e8c3d2573730677a298eacbb592395fffcebfe228714cf39450a661",
+      "sourceVersion": "d7fafd709c41c3d1da47ddad700c860c18b6978dc63bca0bbd550ae5cc7df831",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 36,
+      "guidePrintedLabel": "275",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_34e2db879845d1ff93aba824699bb18f7fc4f062",
+      "sourceIdSha256": "ec2f04dbf1f57deb0fd521e7ae636e9fdb003c30f700583d4391f6323f934adb",
+      "sourceVersion": "bac17a9db44c20bfd47583f5c34c42e97c85a976b0714b96433240725a2f777f",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 15,
+      "guidePrintedLabel": "41",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_d4ef3bbf17eabefbc2879f4e3d8f363bd40b7b1d",
+      "sourceIdSha256": "3ab69eddafa9b1eda2949215fd6fc804f19aaa0b3a0d38f99028263599c4bd19",
+      "sourceVersion": "7d3b4c1aa5dd7328234977cb6023c71bc1d2390650e8f140a47de0b2ba6296d8",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 28,
+      "guidePrintedLabel": "267",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_d40930940d0e4d96d6f0827ac39419befedb7e5e",
+      "sourceIdSha256": "dfd9802d2f68eb0356c2e5562f3be9c93d4439f3a80dec462bba5d88bb5846ce",
+      "sourceVersion": "0718bdd02a366568561f55403cc2af2a2cfc8eda0701711f2d53a1f48c9b1a9f",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 3,
+      "guidePrintedLabel": "296",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_803db5f77df242b6c23fb87c57188f3a9664ac6b",
+      "sourceIdSha256": "e8ab936cd8e48f8bc1c69b4171905297eceb10620d524b96612929413f71d781",
+      "sourceVersion": "f733bb4db34d64176776b9cc6a556bbf36ecf226dee61eef217af741049fd72f",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 13,
+      "guidePrintedLabel": "46",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_bba70e706d1a27512473aa9e9f046957c076d9da",
+      "sourceIdSha256": "5f99e869db37858db3535eb78c1b543464fc77cb78b6abcc001d1dfd5837ab84",
+      "sourceVersion": "fca91f12b04e4dfe36563de039022d1fd2ccfcd80e48e3f5cf7534f75aeda5dd",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 2,
+      "guidePrintedLabel": "241",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_8a3976e36f60cffbf4de8e9b73366f1c8e67e14b",
+      "sourceIdSha256": "72f9d3f9bc60c8a9e89d987a70859c1904b449ec55996b37452bd0e25ab1c81f",
+      "sourceVersion": "0689327a3b120f3ea66d7bfa27112f4db50892ffc2e56e3490163bd968174936",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 40,
+      "guidePrintedLabel": "279",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_5bce8b0bfbc6feea6a78fa23ee221ff65f8422a4",
+      "sourceIdSha256": "dc472e312911e82cddf3cfdb2d0dd74484f7e145309c576d58a2998f3586f7f8",
+      "sourceVersion": "9c2f17e89b68137717d00433b0eb066f382a312e9b213248d2abb338ed6c3a38",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 28,
+      "guidePrintedLabel": "321",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_a8a6a7c55126a9a08d69ab208ba25183bef9dc74",
+      "sourceIdSha256": "79b7cb61d3eb0fc8d0ecf8d0fa030e7d7dd35d9494e8fd9eb6429658487f5e84",
+      "sourceVersion": "2da2ac6360fb0e8300392d8ca4b15dbb8f59c5eb3eb7c53237e696a93adb90ad",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 3,
+      "guidePrintedLabel": "296",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_3b093e8a9495dc72031cd3ffbc812a2e9cfca5ef",
+      "sourceIdSha256": "dc0fbcebb8914970464a61f3e7831462dfadd2629955a4b85688be156b76b36d",
+      "sourceVersion": "05b032e2f05b6c96f1421b16599c03af71793b9b57d37571245dbb92c1745b08",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 26,
+      "guidePrintedLabel": "319",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_4a15bf7b9f5aacf50cb0d0ca9a067bd0b04f1a5e",
+      "sourceIdSha256": "09ecaee33788e18359e08ebe500212b99710fb7d5a33424b8e394e53180fe541",
+      "sourceVersion": "987454f2e2c078333a34c1cad033ff2f18f2f92c97e0993dbd579fbf0e406baf",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 3,
+      "guidePrintedLabel": "242",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_a77d617c0d44a39fc6cb204c672510dc8352753a",
+      "sourceIdSha256": "3e29448d793153ae9f12e3e217355975fae9cd091b8cd9a6ccb8a723372c4748",
+      "sourceVersion": "0f421076355bfd81ec14d0dd606d9a16f44fada094eb49150adbbb907a49cefe",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 17,
+      "guidePrintedLabel": "3",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_adf412c95e22f39574f4f528401b4c2194ba04e7",
+      "sourceIdSha256": "16082fcbd739f6fa6b94e55eeedf9a097f284255f268046cbd2a83d53aec7685",
+      "sourceVersion": "0ab01194cfd0286eb0942aa88a0d9bd1aa08726ac7af302a85c71124c78a5f6c",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 21,
+      "guidePrintedLabel": "1",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_d93411a74440b9770ad44455e98cee7221070b7e",
+      "sourceIdSha256": "8cf84095b6d6f63df0a561316f489e4c0d8165ce31cef65f22b12dbb6406e839",
+      "sourceVersion": "8f92a81b380c38b64135e7593b9f7ac159b708dfc8ba2288582046315cb7b69a",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 15,
+      "guidePrintedLabel": "41",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_75a7c3c2748e393ad35b8678d2fd3bec189f4792",
+      "sourceIdSha256": "7d6f782e3357130eddb6171ba6cf4f9f798bbc9093159fdafd2e7844313cddda",
+      "sourceVersion": "d9de9ad3eb087aa34a699c34a9373f7f54414af85a37cd98b9ec52db40f60f5c",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 15,
+      "guidePrintedLabel": "41",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_9ac29bf27fc1bbece2e5efd252af6815aa85e29d",
+      "sourceIdSha256": "4492abd56f661e8ed02d453765c3b0cfa8f51f2b62e5cb3ff09e7165cc47dc2b",
+      "sourceVersion": "79ae4ed05dfc28841d1bcfb3a3b01d6c37292a83fc186ea74165e214e3d887ff",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 17,
+      "guidePrintedLabel": "3",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_6b466c00f5c5638f276664c885685e797195dd36",
+      "sourceIdSha256": "09ae4389a1fd31621b99bf08a3cdf8640038dabd1c0bc9db142eeed087d79372",
+      "sourceVersion": "3dcec94b58b117ef9dec4b4b062446c17240c380433bc6ffbe18d02f9e759ca6",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 36,
+      "guidePrintedLabel": "275",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_a6fef4a8837d39c0a9edffb7b977e89fdd999ff7",
+      "sourceIdSha256": "8fe2b74b5d470c58e6bf4b70c77a5f91d4691f7cc938c7a0ba83cc621ce88122",
+      "sourceVersion": "6fa61af1626e14728629564817f5bf6b074baa38e5878d2cab8a96158e755b43",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 28,
+      "guidePrintedLabel": "267",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_b0d8456f0a9ab68e680e32cb7248613ceff06e17",
+      "sourceIdSha256": "7789ea8241131354400a25c8abe7ea42a370e3ba4a4fa33a462b925386a36011",
+      "sourceVersion": "c81dd54cd03342c247cda335338f90336622c94128ce7119d8f2ea2bfccea58f",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 26,
+      "guidePrintedLabel": "319",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_7b8c1f7530172f06f7be378a32c20f8a3a29d791",
+      "sourceIdSha256": "38387c7e2fd1d879d22d3174c98ff1d9def27fe341a1e16c508acb54a2a0aff8",
+      "sourceVersion": "a16a8ccfe71c3a3927fa463ea592888b92bd36fe08d78879d776aef521e926be",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 22,
+      "guidePrintedLabel": "315",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_9f1d91e3e8579add5afb88a80663ca6e11d67bbf",
+      "sourceIdSha256": "e170a0f2c4a893b5078650e18a189afdcc0caba6a7a3d86d0a93aee12b50a7ea",
+      "sourceVersion": "47e7c241816c38bda3e219620391b01b7128fad8f69f54cb852303b5d80d9f48",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 26,
+      "guidePrintedLabel": "319",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_e40ca3076b9041d27d96e43f2892a5291e6f2955",
+      "sourceIdSha256": "813f0d4d4c569ce3095d4a6c3e5fbb2eaf3cfb5e2b992f41352c5222cfd47a35",
+      "sourceVersion": "9bf2c48800568a4bce45e0c8be52263a3959f5124c417a1bad9ee0a45cec3e29",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 31,
+      "guidePrintedLabel": "270",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_2b44865d742e091fb39b4edac007b56702ba8f18",
+      "sourceIdSha256": "9801ca8270124e0034689426ced8c5a1dece31728999b295d5baf6af625cd72a",
+      "sourceVersion": "6b379fba1312cdf6247725bffb371b46ac8ba685f10898bf7e5669248a49476e",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 36,
+      "guidePrintedLabel": "275",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_1faeaaf5f1843f61900fef67fffdf4794c44224a",
+      "sourceIdSha256": "be091fe9802117854048a095970340959ee4a9eae3144309fe4bfbae79d77ddd",
+      "sourceVersion": "81b45cca26a3e932acda6b8bd3cafbd8d80047d76434658d9cb62e10dcef3570",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 17,
+      "guidePrintedLabel": "3",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_dc257314616d03d4d82e161616eb591ba70f6721",
+      "sourceIdSha256": "158353ba96a8b780dff173a0998c440a6d039447fc8dea1599b50d7c49d99715",
+      "sourceVersion": "d3d1cc2c4801dcbede5f36b94142e6a7a0cb680bdd94b86eebed3bd3900a1498",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 13,
+      "guidePrintedLabel": "46",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_b20dac3638d6c6c22848b49c1cab8fa9350ee125",
+      "sourceIdSha256": "364ed87268d0d623212899b4196cd15c5e50344a92995a336d998bc8c26a496d",
+      "sourceVersion": "bcffd9e32f984e1e578d5d1d7caa903a534236cca2298b6984030768d8ef69bb",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 40,
+      "guidePrintedLabel": "279",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_aa4d486388b07656e7cc3af5681e83e37ef249c6",
+      "sourceIdSha256": "7952cd70c6cff6109001ee6031c7e782ba26b1ec4ee12c7e1e0d4797ce60311e",
+      "sourceVersion": "7a00fb297e7edfa88dbd20f25b0b36028424b76bff821d656dbc65848e20e1d4",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 1,
+      "guidePrintedLabel": "294",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_0134d95314cc824b58c22837642fba45cbb07be3",
+      "sourceIdSha256": "1458c9f72f4be87552468c96b30cdc5da1b86a9fba0024665c1e2537792dc896",
+      "sourceVersion": "192e3097b006326a64f1009be02f64df8792e5cd8c7a13974282a8afcc066456",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 32,
+      "guidePrintedLabel": "325",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_9e0f872614b7ad7deede785065e1b8fbf31d1061",
+      "sourceIdSha256": "98374f555d93a70fde8b37f71cd1c9b305505e5a288e2aab8e9eb4bde6330e64",
+      "sourceVersion": "c93c82aec9eea14db369dab52fccbadb102f734c90b625cad45bf0412577fd78",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 1,
+      "guidePrintedLabel": "294",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_16bc932f3efc745b11edefab1da9e31ce0f106f0",
+      "sourceIdSha256": "1b97fd1317014a46f9837833efb5225b01de9bca10d2584a2c672e28ecd5673b",
+      "sourceVersion": "8b89c44bf69ce5df15975aac3bfc02466df41a8c25ff8c1021d89267bc858c8c",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 21,
+      "guidePrintedLabel": "1",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_15d73b1faeb165d9bda89f6bebc05058cdd980b2",
+      "sourceIdSha256": "8912b89e58489ac4178a532a88725a47cbebd9d5a84ceea5c9a480f8f7aca4bf",
+      "sourceVersion": "f8eda0ee2b4fcf3463a3adca7aaf88bdd575f91886a5e13880df9b6e6d40b8e2",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 40,
+      "guidePrintedLabel": "279",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_afe6437e42fafbfa651f876e51be5c1dccf84f60",
+      "sourceIdSha256": "cbeede8a24d21680c825df093e3d859799af85351f9b8cd0f4c2994c739b0ab2",
+      "sourceVersion": "c90ef22cd1cae26ba96ebac81c975e07906f521b1e97d1a31d8af8f4b7d4fcf8",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 28,
+      "guidePrintedLabel": "267",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_b622a3e33255801432cb14057f27251174065fef",
+      "sourceIdSha256": "6629d55b4da9a5e96d48e232a674351db09684db46bdddae2ad51b768ab5f086",
+      "sourceVersion": "052ad7bf08f4b2993f3fe2d9104e81cfcd29c24b74d2957054370d8f18600d12",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 17,
+      "guidePrintedLabel": "3",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_4cf43a3833de3c275a254d093fe86680b043506c",
+      "sourceIdSha256": "1bcbe266d3a5aaf547589d02c09e254a7373d95f58a86d24c36f80083036076b",
+      "sourceVersion": "370610cf0705c8d80534b066115b7e235da6f354a29c9b1a3ce1954f7b21beb4",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 22,
+      "guidePrintedLabel": "315",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_d00deac2e7f06ec50ab11088e342b37b538992dc",
+      "sourceIdSha256": "bb6c59a43aaf49aaf663c21ec3e52d4b766f1ee80848454bff28e879015c3b18",
+      "sourceVersion": "1d1b11fbe10b4acc6743e04c136451a8c7d0e46082e609778278d56aef9a261b",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 2,
+      "guidePrintedLabel": "241",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_0bbe81b7e15a87625e0a973befcfeb0336b7b2f4",
+      "sourceIdSha256": "d1265b2bcd3b124c4582c67e0c93d1ffb2479920b0987c4c54b132d43bb630d7",
+      "sourceVersion": "bcbf1947ab9cd611dae6507c8263da1f6809e24bd688b2a51ef758f3760613cc",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 4,
+      "guidePrintedLabel": "297",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_acf6c9d200d66ae4f5c8f2258f8bfcc384f76306",
+      "sourceIdSha256": "c05c3322930e2a93c0e02e5027a73a7136503d4e01cb581e588bd29318f41713",
+      "sourceVersion": "280bdc71b332fd74925055080a6373df173f25d7a107a06825f4519cd89445ea",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 13,
+      "guidePrintedLabel": "46",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_46f79a8ebd392d9e9166a364231f0090585d7afc",
+      "sourceIdSha256": "097ccb8af4db062c2aa108e7729f35ff3f780e56228818d513e2dd7840186267",
+      "sourceVersion": "521502d37c446089dcb0629937916441b97f001be2c6d21e9da60776354d4135",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 13,
+      "guidePrintedLabel": "46",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_e14356ec43d427001369cb1ef5c826c123efdcdb",
+      "sourceIdSha256": "178810e59c6800921d7736d60fbe160ed95f8fee67d448651756cdd02202652e",
+      "sourceVersion": "cb8949bfcb0eb16cab59bc49e95793c8a80ed83d158b3ec03bc4a1f24e86aba7",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 10,
+      "guidePrintedLabel": "249",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_0e84209479d747e77c447eb1fad09c6395cd7e39",
+      "sourceIdSha256": "9c55d702f49888b7f8a409c525e18178afc540784324b330d3ef63b01823838b",
+      "sourceVersion": "e9537ccc373f12d550c50b54ff20f2a64c0a089f8e365b23b3e6a17170548c37",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "31d32efae0e93d1bcbdd9823ede37e0f7cfc641e1b4c7305771705fc0e87ff7a",
+      "guidePage": 1,
+      "guidePrintedLabel": "294",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_248e77ac9305273668c96f7c146eb41fc9c859cb",
+      "sourceIdSha256": "a4705e7fb032879a5039966e3c6628c6542e9a2a0b29a3f00cad087ad522cb3e",
+      "sourceVersion": "436d4539690673db0d14a5915afd1a8b39c015bf3df4a060d2c874575b609e93",
+      "courseId": "115-1-g9-publisher-third-kang-history",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "6ff7481c593c6869a7117380011cc59e2a4d1ad84a5a590cdeb1815ba2754a0d",
+      "guidePage": 40,
+      "guidePrintedLabel": "279",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_c608708cffaea314ee6b23e6d84170069a6f55a8",
+      "sourceIdSha256": "c2e81315288e0d7401418fd7594ad5d9724b28de0e9fc5518ea578c4573e7fe6",
+      "sourceVersion": "3835de3bb34d18db2b4dfab7d2ab02bc3bdef91553c2b1c813cc4525e3bb8a04",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 33,
+      "guidePrintedLabel": "212",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_ea160feccb2779fb7418183eb76e66b51410eada",
+      "sourceIdSha256": "e253222e08dfc21e454caa80eae0992d75b5744983453f56a2e5b3c32f7d0596",
+      "sourceVersion": "db7750692f13e5d1ac38613e96c57b6fed18a902fc18698cd699b6fa74420548",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 19,
+      "guidePrintedLabel": "1",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_9e46b70c55ce4025fa0f52bea1ef213cf8c17ff6",
+      "sourceIdSha256": "a7c8d4c7e3c86e45b2f038e86834ecdb9447b3593a54325c2d09dc2218ae46b6",
+      "sourceVersion": "5a1fad24b0cdcf326ea156362005672f90af40ca53bf4ed59cb944e3da59c37c",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 34,
+      "guidePrintedLabel": "213",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_6af865aef9ab5c969bf0051d4b562707638db928",
+      "sourceIdSha256": "115004edb2c9a67442385e7a2fa85604f09bdf6f0128a35f0ead44476c753e39",
+      "sourceVersion": "7288e47feeec78e46bb1a77055eccfe556b20270e983d5b993c8de4e9288328c",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 7,
+      "guidePrintedLabel": "186",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_e8e79133fc1ae190f88d657f8fd389133cbc8567",
+      "sourceIdSha256": "c019af21909d0a0522e19286f581e5a1d5fa53735a844a3f782eb8676c05778e",
+      "sourceVersion": "a3574bae5d0cbbbc8c3b5cd982bee2f7174589fc55f43f035c8b3742b86f5f82",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 20,
+      "guidePrintedLabel": "216",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_fab62a1639611add3ea34868f55fa1f3757c150c",
+      "sourceIdSha256": "b59bb1e46306ba8dbd954730da596a8268d3a9ff8a060de58336cc913c6c1430",
+      "sourceVersion": "c49c7fe67480e70832bf7339af925322768481f3a30e748d32ee076c424a9383",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 19,
+      "guidePrintedLabel": "1",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_41d5c48a5e7cfd10f4137725b4ce27cfe0e02407",
+      "sourceIdSha256": "0e0e8bc6dbe231d58823a292bad7150bb41507fa01df96e15aec5e4b3ef39921",
+      "sourceVersion": "5fe914d4c9f0fa791fbfeb41c88cf01d02dc7545ddec983d727b5968697487d7",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 34,
+      "guidePrintedLabel": "213",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_626fa969225771d0cf0b37728ad78d2b98455d01",
+      "sourceIdSha256": "81d8bb01bf444779596efa6002d395cd02b62ffb8ffe85bdc27ddc9cff49a9c7",
+      "sourceVersion": "f17e28f07ab6077fdef5f238592aae24744edeaef1fc0f1269bb4ccf416bd834",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "86e2d0424d1d6a2cc8b2b83c1064b15c12f560b3ecb1d86fe55e63dd6e865d20",
+      "guidePage": 7,
+      "guidePrintedLabel": "224",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_37dfd48faacccf5c598ab929bb6bdf24c34e6b6f",
+      "sourceIdSha256": "925b6ceff8e57c089c5fb6c945d54c20592c3ed7d507c3070e32192829b41164",
+      "sourceVersion": "25abf72572c6b1ecf910bbd6a8503c23509d75afa4a519961074ced0ffdb6d08",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "86e2d0424d1d6a2cc8b2b83c1064b15c12f560b3ecb1d86fe55e63dd6e865d20",
+      "guidePage": 13,
+      "guidePrintedLabel": "6-1",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_f98cb26786c8b20414c691ddc47edb14838b28bf",
+      "sourceIdSha256": "56e6473a32f2480c5c858ab64bb2233b78c56f3761f8df434bd2aee3d0b7b450",
+      "sourceVersion": "846aa74f1292cea465fa32ec1695e4efbfdc1fccdf7213ad96416a64ecab28e5",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 7,
+      "guidePrintedLabel": "186",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_01975a465a92f4b35b1ffff35514486301429d6d",
+      "sourceIdSha256": "9be170bf2d97c4d80b9a0b300c715a8e05f8d4413a22a9e7785a2d40bbf736b2",
+      "sourceVersion": "a714bee15c617ef803c4adc8125858e771489a039c75509bbcfa2474f398a1bf",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        6
+      ],
+      "guidePdfSha256": "86e2d0424d1d6a2cc8b2b83c1064b15c12f560b3ecb1d86fe55e63dd6e865d20",
+      "guidePage": 7,
+      "guidePrintedLabel": "224",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_708cef4b8baebf6e6d2f4ac7257482d74b8dee1c",
+      "sourceIdSha256": "d301aab8f168f474e71d5c34828808da3e5a6022f8b71e8a331c83e63ef63a21",
+      "sourceVersion": "d5896593acb8a3c9afcddec7bbec83313e093a4b34a0c53cc425cf540bc3a229",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 33,
+      "guidePrintedLabel": "212",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_5d4c7f0ea043731852ce083b99e8b814974dc8f5",
+      "sourceIdSha256": "081c80e065312d41e1424615135acd95b06598e2b3f3e95f823d1f2af80b224c",
+      "sourceVersion": "7437eacdf7c84f395f148ed8ec4496b88540676214d4a0f5e43f905c64299ab6",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 34,
+      "guidePrintedLabel": "213",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_e916cf72a6d23d51a46ba11599b8c84618729dd9",
+      "sourceIdSha256": "4084a295c437562826ebdd117d08dd19d2aff36fa89935a900b38890f5f842e9",
+      "sourceVersion": "3a9adc7436b3cc12808bea19ed737b63c0494f1885cad0e9cf5b4eb4b7002dbc",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 7,
+      "guidePrintedLabel": "186",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_7c526396ac820c3408ec660ab57c4b41dbdbbec6",
+      "sourceIdSha256": "4b92d29f1306279ade1dca15770fb78b853837cb7c9e07f2dd947e4fbf991e43",
+      "sourceVersion": "c04c86939f07cfffe9671a6395102bcec2b2c05ee9858dfbb43e635367bd8705",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 33,
+      "guidePrintedLabel": "212",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_35bbdf5ea335387a634989f95515db9dd739a4d6",
+      "sourceIdSha256": "ca479fba5e36f98b2f973148221cd472987f092af809c2d3eaff659284d57f95",
+      "sourceVersion": "153ad724093dea4556ca43fd8b3f630341c1b404c89b89921b06652e17617fd9",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 34,
+      "guidePrintedLabel": "213",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_6f6c7ec0dc2ac1cd44fb0174085bd7b27757766b",
+      "sourceIdSha256": "445ae6cbfe092559694301de9013b26d2497ad5f9d47bde05db34ed737546439",
+      "sourceVersion": "49f73ab8686cc78ec152779af2c6e582f0a77da7334c6635e51955f26d94ab89",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 7,
+      "guidePrintedLabel": "186",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_245c4bd38a4c1dbce1d491f8d38c8ccdbf125281",
+      "sourceIdSha256": "8f273f6a83363d0bf7f8685559aed17fdbedf90604f052416d9f87c5766b3aac",
+      "sourceVersion": "95a6024c99492262f5f974541f77692546648494d57dbb9ec13337d061d1ccbb",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 19,
+      "guidePrintedLabel": "1",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_88f139fc851a05dbb6a47d37600d1654e5d68dc9",
+      "sourceIdSha256": "986f0e52cba75bc3b44c375abf52ff1ba86dce276f432fa65c03a9a36b2c8210",
+      "sourceVersion": "217b3bbf7807f8b39867a14406d854c25f423d087efe692ff65bb08ff2553322",
+      "courseId": "115-1-g9-publisher-third-kang-civics",
+      "unitIds": [
+        5
+      ],
+      "guidePdfSha256": "4e9dd7214957a592d45a17404ab24c62bf7477c32effaea08eccba815b37ee34",
+      "guidePage": 7,
+      "guidePrintedLabel": "186",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_dbc97a70241be33006a06b115353e77f46104e7f",
+      "sourceIdSha256": "7dce3346498755f18ddf5f38212799ca93ba990242158e5bdab3c23e4e565be4",
+      "sourceVersion": "452f6092dde928818feed12f2a9884ecce52cb3b84ef612ebc1719cff1a7cca1",
+      "courseId": "115-1-g9-publisher-third-hanlin-math",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "acb643daaf6ef1a8fe3086df34e22e16a83d8d980c216ead8b2ce43d34bac9b1",
+      "guidePage": 27,
+      "guidePrintedLabel": "252",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_cab03450cdc13dea0459d9356456c5c5642d5ccf",
+      "sourceIdSha256": "0bf0e128bfd5ceab5bebe6ce97608168d106036f06ed2bbfb2181db0a61e0393",
+      "sourceVersion": "1ee154ed5b6b366c3c031bcc76a3f88b3e3ea14f19f72250f2109c9af972745d",
+      "courseId": "115-1-g9-publisher-third-hanlin-math",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "acb643daaf6ef1a8fe3086df34e22e16a83d8d980c216ead8b2ce43d34bac9b1",
+      "guidePage": 28,
+      "guidePrintedLabel": "253",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_df3781df23fbe79563f668796b2e7ddd2e035eb8",
+      "sourceIdSha256": "59c1e628f17e860b8edf57397496ab8d2099ba879f980723e88510a60b98d4e2",
+      "sourceVersion": "3b08988b251633bb2ff26e384d9cc2d0b34cc41ce8f336f4101b6c7f824d8d24",
+      "courseId": "115-1-g9-publisher-third-hanlin-math",
+      "unitIds": [
+        1
+      ],
+      "guidePdfSha256": "acb643daaf6ef1a8fe3086df34e22e16a83d8d980c216ead8b2ce43d34bac9b1",
+      "guidePage": 27,
+      "guidePrintedLabel": "252",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_5570222ce83e73fec956c88d6a10f466d1463ab0",
+      "sourceIdSha256": "9fa8c489b900cecac64a7dbc85cade6289f503a8de47677cbbd3d4f76c1d59c7",
+      "sourceVersion": "2533322541385a0fb6bab462c34961297353bffbbd1ca83080e6522eec0a4a92",
+      "courseId": "115-1-g9-publisher-third-hanlin-math",
+      "unitIds": [
+        2
+      ],
+      "guidePdfSha256": "acb643daaf6ef1a8fe3086df34e22e16a83d8d980c216ead8b2ce43d34bac9b1",
+      "guidePage": 47,
+      "guidePrintedLabel": "272",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_13ceee9a0bc0eed6637e0ad943baaaa23a4d3155",
+      "sourceIdSha256": "b0b7af01208f762e030e685ee3d5eab9c8f22ebe292148a1d3d24b3f9fcd5bb8",
+      "sourceVersion": "4429aa9bfbe071526dcd66cdad127c6f5a7427c1f86c1b079888dd5b4cc52d49",
+      "courseId": "115-1-g9-publisher-third-hanlin-math",
+      "unitIds": [
+        2
+      ],
+      "guidePdfSha256": "acb643daaf6ef1a8fe3086df34e22e16a83d8d980c216ead8b2ce43d34bac9b1",
+      "guidePage": 60,
+      "guidePrintedLabel": "285",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_c30fd0aea11949b13b30140bced01a389b6ad503",
+      "sourceIdSha256": "1e9731d6c9caedb498796abbde0cbe9eea0233fdb1b81da6af0ec30ae89297e0",
+      "sourceVersion": "5afa3fe8a009ba8831dec90f7840fde5f0a83cf326ebb4c37eade10fdb1977ef",
+      "courseId": "115-1-g9-publisher-third-hanlin-math",
+      "unitIds": [
+        2
+      ],
+      "guidePdfSha256": "acb643daaf6ef1a8fe3086df34e22e16a83d8d980c216ead8b2ce43d34bac9b1",
+      "guidePage": 60,
+      "guidePrintedLabel": "285",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_29f0a38ad7dbbe17a3252218358ab12e3a5c5ef3",
+      "sourceIdSha256": "daeaf4414134c45f45a5439ad60a68bc8ec1826b5e98a55e30c14616383d4b7c",
+      "sourceVersion": "e9b82943bf2310d28006f4ab1b339d00adbf00e2ea6e65e61cc78b7e0a731da4",
+      "courseId": "115-1-g9-publisher-third-hanlin-math",
+      "unitIds": [
+        2
+      ],
+      "guidePdfSha256": "acb643daaf6ef1a8fe3086df34e22e16a83d8d980c216ead8b2ce43d34bac9b1",
+      "guidePage": 58,
+      "guidePrintedLabel": "283",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_ae0f5fd55b3695f5bfdd4b33b679d4215997f23a",
+      "sourceIdSha256": "e19428ee33cb2b1e0d2b1291d1b76f13b4f3b51b1e917e3aadf8bedc60e0915e",
+      "sourceVersion": "9c6f13a7f0c6f96fc012798de84a38c977ce0ea9a2f3ac5c13b8c9a9992cbb3f",
+      "courseId": "115-1-g9-publisher-third-hanlin-math",
+      "unitIds": [
+        2
+      ],
+      "guidePdfSha256": "acb643daaf6ef1a8fe3086df34e22e16a83d8d980c216ead8b2ce43d34bac9b1",
+      "guidePage": 65,
+      "guidePrintedLabel": "290",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_f180275ae026719e1ff64dce7f9e3c7ecefe7ac4",
+      "sourceIdSha256": "1e3b3483fbff8f1cad6815545bb1f7f4d9e389b324ce4fad6abb550498a5c4d5",
+      "sourceVersion": "3b77a1968d08312dc9448403e0a3bdd5665fe0d3f41481168311deda63c6a838",
+      "courseId": "115-1-g9-publisher-third-hanlin-math",
+      "unitIds": [
+        2
+      ],
+      "guidePdfSha256": "acb643daaf6ef1a8fe3086df34e22e16a83d8d980c216ead8b2ce43d34bac9b1",
+      "guidePage": 58,
+      "guidePrintedLabel": "283",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_129f2f7d096bd835475cbab272e020f55c35db4d",
+      "sourceIdSha256": "0355033d84486765cd4455af3c2943f1bd384a1fd68b3c360de01f7e77ad1769",
+      "sourceVersion": "98a91e04ef1b952950273de300c21b3eeac700de84b28746b9b7e9e11aa7b9c3",
+      "courseId": "115-1-g9-publisher-third-hanlin-math",
+      "unitIds": [
+        2
+      ],
+      "guidePdfSha256": "acb643daaf6ef1a8fe3086df34e22e16a83d8d980c216ead8b2ce43d34bac9b1",
+      "guidePage": 38,
+      "guidePrintedLabel": "263",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_d19b651a22d13c66a748226010cdbbaad0f99ee4",
+      "sourceIdSha256": "7d6a3d06d4493b4a4a41399ae8a1bd99cc9fd8109c10be0300481a0e93e3669f",
+      "sourceVersion": "ef3061d4badb802e9c3ba18571133a298d4570d356b02d7ccb6a2badf3093e6a",
+      "courseId": "115-1-g9-publisher-third-hanlin-math",
+      "unitIds": [
+        2
+      ],
+      "guidePdfSha256": "acb643daaf6ef1a8fe3086df34e22e16a83d8d980c216ead8b2ce43d34bac9b1",
+      "guidePage": 8,
+      "guidePrintedLabel": "233",
+      "method": "publisher_knowledge_exact_paragraph"
+    },
+    {
+      "questionId": "g9pub_d9fa4efe3661346d9c6090648edc73cff95d343b",
+      "sourceIdSha256": "9f3cbbd733d5f1b2dddef6971d03192a8a1f0f66d255daeeeb375f7fe4048435",
+      "sourceVersion": "c36b18f3c2d1ac102eb46635c300dd8c25f2ecbf6888296dadfe889ad58a8bc6",
+      "courseId": "115-1-g9-publisher-third-hanlin-math",
+      "unitIds": [
+        2
+      ],
+      "guidePdfSha256": "acb643daaf6ef1a8fe3086df34e22e16a83d8d980c216ead8b2ce43d34bac9b1",
+      "guidePage": 58,
+      "guidePrintedLabel": "283",
+      "method": "publisher_knowledge_exact_paragraph"
+    }
+  ],
+  "formalAcceptance": {
+    "samples": 6,
+    "openedReturnedSaved": 6,
+    "correctAndSaved": 6
+  },
+  "stagedReadback": {
+    "rows": 806,
+    "allMatched": true
+  },
+  "activationRehearsal": {
+    "passed": true,
+    "rolledBack": true
+  },
+  "fingerprintSets": {
+    "staged": {
+      "rows": 806,
+      "sha256": "7f5bf3e508dee3d6d4fb7f5f92318c9d89a16cfa86fea3980df162ab6f4ab268"
+    },
+    "released": {
+      "rows": 806,
+      "sha256": "23cf963c5bac34e96625a508b4ad03a63daf5217de607b902d7a7b1cd120fcb3"
+    },
+    "final": {
+      "rows": 806,
+      "sha256": "8dcb6f026cfd3d828ae121fdc621b6d36ce50f687f4b2a04d5436c46393d26ac"
+    }
+  },
+  "frozenInputs": {
+    "bundle.private.json": "457b2f0b903dfe00e71172d3dcb1f2d1319696e0d427fcd67e81297a18657923",
+    "expected-stage.private.json": "354b75d8a22ffe5fd6e748647c031194f2d2347dee969751efab12cdf8d4b598",
+    "activation-rehearsal.private.sql": "b7b8f6ced081ea0c1a185d66e002d5d9193ece3f79f77e3f707823e0a4f4ed3c",
+    "activate.private.sql": "1e3d49bade9d1b79cc69eb99734821a02416f3608469cc908138eaff1d674478",
+    "source-answer-proof.private.json": "e00eb791f598f8c026bb27d259fd21e3f113efc4f89000f38f7886a4365ec7d1",
+    "diagnosis.private.json": "e09c1dcef7e8ec4e8ee3ea71c88fde2a0ab430b20d5ac369061551418af500fd"
+  },
+  "receipt": "https://github.com/chianwu-hash/it-class-tcwu/pull/717#issuecomment-7483583702"
+}
