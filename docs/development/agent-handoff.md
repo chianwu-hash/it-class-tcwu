@@ -9,6 +9,8 @@
 
 ## 發布登記
 
+- 九年級三段789筆教冊例外後續：196題凍結且3%正式抽驗6題全過，原子啟用演練已回滾；合併main後啟用、逐題讀回與收尾完整回寫同一個 [PR #717固定收據](https://github.com/chianwu-hash/it-class-tcwu/pull/717#issuecomment-7483583702)。[本批總帳](quiz-g9-guide789-20261207.md)記錄198來源已補齊、同題沿用2筆、591來源保留例外；學生端程式及資料庫函式沿用。
+
 - 九上三段書商自組題庫、老師卷及自然教冊修正版：本批依使用者「收據與批次同 PR」指示，部署 `handoffRow`、正式識別、全量讀回與收尾狀態持續回寫於 [PR #716 固定收據](https://github.com/chianwu-hash/it-class-tcwu/pull/716#issuecomment-7482134644)。同批[凍結總帳](quiz-g9-publisher-third-20261207.md)及指紋清冊保持可追溯，不另開收據 PR；發布中與完成狀態以該收據及腳本發布鎖核實。
 
 | 狀態 | agent | 日期 | main來源 | 基準正式 | 變更 | 結果 |
