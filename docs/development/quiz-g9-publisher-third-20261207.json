@@ -32639,5 +32639,6 @@
   "verifiedAssets": 2749,
   "unsignedStatus": 401,
   "existingIndexAndSettingsPreserved": true
- }
+ },
+  "followupGuideExceptions": {"manifest": "quiz-g9-guide789-20261207.json", "inputSources": 789, "recoveredSources": 198, "newQuestions": 196, "duplicateSources": 2, "remainingSources": 591}
 }
