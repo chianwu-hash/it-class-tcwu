@@ -20,10 +20,11 @@ export function groupLibraryCards(container,papers,{useTitles=false}={}){
  for(const card of [...container.children]){
   if(!card.matches('.paper-card')||card.dataset.source!=='preset')continue;
   const p=byId.get(card.dataset.sessionId),c=p?.catalog||{};
-  const title=(useTitles&&p?.title)||c.unit||p?.title;
+  const third=c.practice_scope==='third'&&c.scope_status==='historical_reference';
+  const title=third?p.title.replace(/（\d+題）$/,''):(useTitles&&p?.title)||c.unit||p?.title;
   const key=JSON.stringify([c.subject,title,c.volume,c.publisher,card.dataset.practiceScope]);
   let group=groups.get(key);
-  if(!group){group=make('section',null,'home-unit-group');group.dataset.subject=c.subject||'';const h=make('h3',title);const header=make('header',null,'home-unit-heading');header.append(subjectMark(c.subject),make('span',c.subject||'單元練習','home-unit-subject'),h);group.append(header);container.insertBefore(group,card);groups.set(key,group);}
+  if(!group){group=make('section',null,'home-unit-group');group.dataset.subject=c.subject||'';const h=make('h3',title);const header=make('header',null,'home-unit-heading');header.append(subjectMark(c.subject),make('span',c.subject||'單元練習','home-unit-subject'),h);if(third)header.append(make('span','歷年參考','paper-scope-badge'));group.append(header);container.insertBefore(group,card);groups.set(key,group);}
   card.classList.add('home-paper-row');card.setAttribute('aria-label',`${c.subject||''} ${title} ${p.total}題`);group.append(card);
  }
  for(const group of groups.values()){

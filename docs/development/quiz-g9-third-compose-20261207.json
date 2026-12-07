@@ -137,5 +137,11 @@
   "status": "online",
   "teacher_sample": 16,
   "self_papers_verified": 5,
-  "post_release_readback": 290
+  "post_release_readback": 290,
+  "source_revision": {
+    "old": "g9third_01c1ab515470c6132791c1ee851c9ba2",
+    "new": "g9third_01c1ab515470c6132791c1ee851c9ba2_v2",
+    "source_version": "6ab7735900e803adabfab74e58cbee7c79ed7b32d57324019307a698065a95c6",
+    "teacher_versions_unchanged": true
+  }
 }
