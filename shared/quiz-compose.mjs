@@ -26,7 +26,7 @@ export function initComposer({request,context}){
   if(eligible.some(c=>c.id===old))courseSelect.value=old;
   const selected=keep&&old===courseSelect.value?new Set([...el('compose-units').querySelectorAll('input:checked')].map(n=>n.value)):new Set(),c=courses.find(c=>c.id===courseSelect.value),box=el('compose-units');
   box.replaceChildren(make('legend','選擇單元（可複選）'));let count=0;
-  for(const u of c?.units||[]){if(!matchesPracticeScope(unitPracticeScope(c,u),practiceScope))continue;const label=make('label'),input=make('input');input.type='checkbox';input.value=u.id;input.checked=selected.has(String(u.id));label.append(input,make('span',`${u.id}. ${u.title||grade3MathUnits[u.id-1]||'單元'}（${u.count}題）`));box.append(label);count++;}
+  for(const u of c?.units||[]){if(!matchesPracticeScope(unitPracticeScope(c,u),practiceScope))continue;const label=make('label'),input=make('input'),title=u.title||grade3MathUnits[u.id-1]||'單元';input.type='checkbox';input.value=u.id;input.checked=selected.has(String(u.id));label.append(input,make('span',`${/^115-1-g9-publisher-third-/.test(c.id)?title:u.id+'. '+title}（${u.count}題）`));box.append(label);count++;}
   if(!count)box.append(make('p','這個科目在所選範圍尚無已核定單元；可切換「全部」自行選擇。'));
  }
  function setPracticeScope(value){if(busy)return false;practiceScope=['before','after','third','all'].includes(value)?value:'after';pending=null;fillUnits(true);result.replaceChildren();settings.hidden=false;status.textContent='';return true;}

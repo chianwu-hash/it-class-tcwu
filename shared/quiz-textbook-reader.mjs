@@ -14,9 +14,10 @@ export function createTextbookReader({root,getContext,pages,resolvePage=page=>pa
   const byNumber=n=>allPages().find(p=>(!current?.bookId||p.bookId===current.bookId)&&p.printedPages.includes(Number(n)));
   const byId=id=>allPages().find(p=>p.bookId===current?.bookId&&p.id===id);
   const primaryPage=()=>current.primaryId?byId(current.primaryId):byNumber(current.primary);
+  const pageCaption=page=>textbookPageCaption({...page,section:page.section===page.bookTitle?'':page.section});
   const referenceCaption=context=>{
     const page=context.primaryId?allPages().find(p=>p.bookId===context.bookId&&p.id===context.primaryId):null;
-    return page?(page.bookTitle+'・'+textbookPageCaption(page)):(bookName()+'第'+context.primary+'頁');
+    return page?(page.bookTitle+'・'+pageCaption(page)):(bookName()+'第'+context.primary+'頁');
   };
   const memories=new Map(),lastPages=new Map(),nodes=new WeakSet();
   const imageCache=createPageImageCache();let cacheScope='',pageRequest=null;
@@ -36,7 +37,7 @@ export function createTextbookReader({root,getContext,pages,resolvePage=page=>pa
   async function show(page,retryLoad=false){
     if(!page||!current||disposed)return;
     remember();shown=page;lastPages.set(current.key,page.id);ready=false;open=true;const token=++generation;
-    title.textContent=bookName()+'・'+textbookPageCaption(page)+(page.printedPages.length>1?'・完整拉頁':'');
+    title.textContent=bookName()+'・'+pageCaption(page)+(page.printedPages.length>1?'・完整拉頁':'');
     const sequence=bookPages();prev.disabled=sequence.indexOf(page)===0;next.disabled=sequence.indexOf(page)===sequence.length-1;select.value=page.id;
     if(page.section)section.value=page.section;
     select.setAttribute('aria-label','目前'+textbookPageCaption(page)+'；選擇教材頁碼');
@@ -49,7 +50,7 @@ export function createTextbookReader({root,getContext,pages,resolvePage=page=>pa
       const imageKey=(current.mediaKey||current.key)+':'+page.url;
       if(pageRequest?.key!==imageKey||pageRequest.controller.signal.aborted){pageRequest?.controller.abort();pageRequest={key:imageKey,controller:new AbortController()};}
       const image=await imageCache.resolve(imageKey,src,{refresh:retryLoad,signal:pageRequest.controller.signal});if(token!==generation||disposed)return;
-      const loaded=await lightbox.open(image,bookName()+'・'+textbookPageCaption(page),options);if(token!==generation||disposed)return;
+      const loaded=await lightbox.open(image,bookName()+'・'+pageCaption(page),options);if(token!==generation||disposed)return;
       if(!loaded)throw Error('image_unavailable');ready=true;remember();status.textContent='首次以適合寬度的80%開啟；可放大、縮小及拖曳閱讀。';
     }catch{
       if(token!==generation||disposed)return;
@@ -87,7 +88,7 @@ export function createTextbookReader({root,getContext,pages,resolvePage=page=>pa
     if(nodes.has(found))continue;nodes.add(found);
     const begin=(page,trigger)=>{if(open&&current?.key!==context.key)close();current=context;article=found;start(page,trigger);};
     let host=found.querySelector('.quiz-explanation-panel');if(!host){host=make('aside',null,'quiz-explanation-panel');found.append(host);}
-    const feedback=found.querySelector('.answer-preview'),heading=host.querySelector(':scope>h3');if(heading)heading.textContent=feedback?'這題怎麼想？':'課本';
+    const feedback=found.querySelector('.answer-preview'),heading=host.querySelector(':scope>h3');if(heading)heading.textContent=feedback?'這題怎麼想？':context.primaryId?'教材':'課本';
     host.querySelector('.quiz-explanation-placeholder')?.remove();
     if(!feedback){const card=make('section',null,'qtb-card');card.append(make('strong',context.primaryId?'一起翻翻教材，找找線索吧！':'一起翻翻課本，找找線索吧！'),make('p',referenceCaption(context)),button(context.primaryId?'翻教材找線索':'翻課本找線索',e=>begin(undefined,e.currentTarget),'qtb-entry qtb-open'));host.append(card);}
     for(const field of context.fields||[]){const target=found.querySelector(field.selector);if(target){const page=field.pageId?allPages().find(p=>p.bookId===context.bookId&&p.id===field.pageId):allPages().find(p=>p.bookId===context.bookId&&p.printedPages.includes(field.page));const b=button(field.pageId?'看教材'+textbookPageCaption(page):'看課本第'+field.page+'頁',e=>begin(page,e.currentTarget),'qtb-field-entry');b.dataset.returnCaption=field.label;target.closest('.slot')?.append(b);}}
