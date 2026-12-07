@@ -1602,5 +1602,917 @@ export const reviewedPracticePapers=[
   "scope": "after",
   "basis": "historical_reference",
   "evidence": "docs/development/zhongzheng-grade9-20261102.md"
- }
+ },
+{
+ "id": "74b98461-2508-55aa-b7b4-0b3b4eb8bfd4",
+ "version_id": "cd33fdf0-16ac-5038-8d6b-7c270175b96c",
+ "title": "九上數學｜三段・3-1 推理證明（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "數學",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-math",
+  "unit": "第1單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "10a574ec-62de-5dc6-be23-710fc3ba9459",
+ "version_id": "074f260a-4661-5211-ac47-806510db2b0f",
+ "title": "九上數學｜三段・3-1 推理證明（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "數學",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-math",
+  "unit": "第1單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "415bd179-71fb-56c0-bfbe-149d8a3a296d",
+ "version_id": "e41187ab-b736-59c5-a0e2-a3a92bce1115",
+ "title": "九上數學｜三段・3-2 三角形的外心、內心與重心（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "數學",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-math",
+  "unit": "第2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "08d4df0d-6419-50fa-8fb6-0c5a0bba4d58",
+ "version_id": "239d5520-0786-5351-b35a-0c61285c6921",
+ "title": "九上數學｜三段・3-2 三角形的外心、內心與重心（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "數學",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-math",
+  "unit": "第2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "2556bc26-b2e1-5bf4-8e5c-355a0ad2f571",
+ "version_id": "f232dda2-dae0-5784-bd7a-e1517df7d541",
+ "title": "九上自然｜三段・3-4 簡單機械（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第1單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "df31fb93-c5b1-52d4-bae4-230c75aac783",
+ "version_id": "5b509837-5895-52be-a955-64d8ee28daa2",
+ "title": "九上自然｜三段・3-4 簡單機械（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第1單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "5aae59ed-604b-58c5-8858-db56cfba6924",
+ "version_id": "ca60118a-02c9-540e-958f-f1d08cc69e77",
+ "title": "九上自然｜三段・4-1 電荷與靜電現象（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "78bd8390-6ae8-53ce-b5ce-c366a92d008f",
+ "version_id": "e21cba59-79c0-599a-8b0f-34183361c61c",
+ "title": "九上自然｜三段・4-1 電荷與靜電現象（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "645f28e1-032e-5e1d-b002-ae4b9c240ebb",
+ "version_id": "d4564d9c-2da8-5c3a-b617-897c36c14aff",
+ "title": "九上自然｜三段・4-2 電流（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第3單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "74b82d77-fbf3-58bb-ba5c-30dd95c563fe",
+ "version_id": "361df84f-1392-5e83-a772-a8b4a78ff4f1",
+ "title": "九上自然｜三段・4-2 電流（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第3單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "693e9699-1603-5ff8-9211-41b0d44053c1",
+ "version_id": "c1c74590-e727-596a-9a8b-6b8c4af3f98f",
+ "title": "九上自然｜三段・4-3 電壓（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第4單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "ab2d93b3-0adf-5980-8a32-63e70e478e2a",
+ "version_id": "6f006f71-75c0-5ae5-bcbe-bbef1d876f95",
+ "title": "九上自然｜三段・4-3 電壓（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第4單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "36eb8b67-19d5-501d-be40-ed90f0f01491",
+ "version_id": "5533c4d9-5ccc-5814-854d-82e766527c31",
+ "title": "九上自然｜三段・4-4 歐姆定律與電阻（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第5單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "2399ee34-5b69-572a-ab59-eb443094611b",
+ "version_id": "69f3faf6-8a84-54e7-a76b-6e9e69d48ec5",
+ "title": "九上自然｜三段・4-4 歐姆定律與電阻（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第5單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "206dc22a-43cd-51bc-b1a3-aee0580a37aa",
+ "version_id": "9996ba27-d254-568c-96a2-a4c6f4feb003",
+ "title": "九上自然｜三段・7-1 宇宙與太陽系（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第6單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "562fa2fe-256d-5669-9d85-a45ad7247bdb",
+ "version_id": "09755267-229b-5949-8311-258d224d137f",
+ "title": "九上自然｜三段・7-1 宇宙與太陽系（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第6單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "f9570587-8317-5072-989f-a743285eefc2",
+ "version_id": "ae7f6aa7-443b-59f4-840b-9a936fcb792c",
+ "title": "九上自然｜三段・7-2 晝夜與四季（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第7單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "575551fa-f6ae-5736-987d-b415d3289ad9",
+ "version_id": "4aff19da-4421-5180-93c9-6dba75ba56f3",
+ "title": "九上自然｜三段・7-2 晝夜與四季（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第7單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "1e5066e2-9ff7-5e63-9e4c-daf63db5a936",
+ "version_id": "33b00880-aa21-5db4-9a8a-0d63c0447914",
+ "title": "九上自然｜三段・7-3 日地月的相對運動（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第8單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "7d5e038f-f90a-5363-ae1a-76fa23fef828",
+ "version_id": "93b3f962-af28-54fd-a847-4e3e1c783046",
+ "title": "九上自然｜三段・7-3 日地月的相對運動（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "自然",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-science",
+  "unit": "第8單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "f65e4f6d-3cdc-579a-9395-a44831faa470",
+ "version_id": "e9b1dda1-61a2-52e6-a9fd-5b9235048320",
+ "title": "九上國文｜三段・第7課 我們的饕餮時代（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "國文",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-chinese",
+  "unit": "第1單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "9af8c8c6-f5ee-53e1-ae7c-21348c78fc77",
+ "version_id": "58458d41-0afb-594d-80f6-00413f839c0a",
+ "title": "九上國文｜三段・第7課 我們的饕餮時代（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "國文",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-chinese",
+  "unit": "第1單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "0f7b171f-88b8-5f71-9f3a-8bafa927dd2a",
+ "version_id": "1cc6cf8a-c12b-51f1-ad34-531842d27680",
+ "title": "九上國文｜三段・第8課 生於憂患死於安樂（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "國文",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-chinese",
+  "unit": "第2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "e7d79772-18f0-5f58-8d10-4bf1357c5531",
+ "version_id": "73875756-02c8-5475-b14e-297523d4bc2b",
+ "title": "九上國文｜三段・第8課 生於憂患死於安樂（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "國文",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-chinese",
+  "unit": "第2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "a28338df-3961-5c84-a02e-eb7212de2305",
+ "version_id": "17ba0531-b3e9-54fe-a265-08c128fb8c31",
+ "title": "九上國文｜三段・第9課 射鵰英雄傳──智鬥書生（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "國文",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-chinese",
+  "unit": "第3單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "08e1c6fd-e4ff-5d5f-bca7-59d5937c4165",
+ "version_id": "26228d8d-4d86-5cdf-8c15-99af3fa2100f",
+ "title": "九上國文｜三段・第9課 射鵰英雄傳──智鬥書生（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "國文",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-chinese",
+  "unit": "第3單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "8904cc9e-75b1-5ee1-817b-bb5b2847e7ec",
+ "version_id": "f50e4b8f-be38-5a72-9ea1-6d6db2d2bb17",
+ "title": "九上國文｜三段・自學選文三 范鳳龍（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "國文",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-chinese",
+  "unit": "第4單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "9145fac4-721c-53c1-a599-f452ac429893",
+ "version_id": "0782ef38-e4f4-5a15-a3aa-86fe8de39c8a",
+ "title": "九上國文｜三段・自學選文三 范鳳龍（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "國文",
+  "publisher": "翰林",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-hanlin-chinese",
+  "unit": "第4單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "4b2992f8-7ddf-51cc-8c72-0ff456af2881",
+ "version_id": "08e614fc-c2a8-5d5c-9e12-49635484e320",
+ "title": "九上英語｜三段・Lesson 5 動物與間接問句（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "英語",
+  "publisher": "南一",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-nani-english",
+  "unit": "第5單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "09620b1c-6a4c-5f7d-8c27-6789296e0b15",
+ "version_id": "a6774d1d-123e-57cf-bedf-419891731ece",
+ "title": "九上英語｜三段・Lesson 5 動物與間接問句（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "英語",
+  "publisher": "南一",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-nani-english",
+  "unit": "第5單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "e947d8a2-242a-509e-b499-196dd18bce8c",
+ "version_id": "8759b3f3-10e9-530b-aec7-eeb85cda8ba2",
+ "title": "九上英語｜三段・Lesson 6 關係代名詞（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "英語",
+  "publisher": "南一",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-nani-english",
+  "unit": "第6單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "3c5e1ea0-185d-58fb-8db3-92e8f992e84d",
+ "version_id": "51d7612f-121c-578d-8696-1b778b995393",
+ "title": "九上英語｜三段・Lesson 6 關係代名詞（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "英語",
+  "publisher": "南一",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-nani-english",
+  "unit": "第6單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "8eac2f8b-6d77-53cc-878e-4dd4433652bf",
+ "version_id": "1f7802ca-a914-5a71-96e0-95a70fa7e42d",
+ "title": "九上英語｜三段・Review 3（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "英語",
+  "publisher": "南一",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-nani-english",
+  "unit": "第9單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "c88e6236-931f-511a-8681-638e390fe78a",
+ "version_id": "29f54cbc-c34a-511d-b548-1f4a9b62e8ce",
+ "title": "九上英語｜三段・Review 3（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "英語",
+  "publisher": "南一",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-nani-english",
+  "unit": "第9單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "a8cf50be-1fca-5a7b-bbe1-c14c2c88b7be",
+ "version_id": "e88a2ae4-cf50-51dd-899d-b0e2d33a6ebb",
+ "title": "九上地理｜三段・大洋洲（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "地理",
+  "publisher": "康軒",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-kang-geography",
+  "unit": "第5單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "932b473b-fe54-58eb-a429-19e5a7c6890f",
+ "version_id": "2f76e1c2-eac9-58ba-bf96-a1b8b6c830d8",
+ "title": "九上地理｜三段・大洋洲（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "地理",
+  "publisher": "康軒",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-kang-geography",
+  "unit": "第5單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "1b1414fa-c2d6-5b37-b1a1-b91ff1f6c345",
+ "version_id": "bb56322c-6dde-5e72-931e-9721cc49ed5c",
+ "title": "九上地理｜三段・兩極地區與全球氣候變遷（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "地理",
+  "publisher": "康軒",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-kang-geography",
+  "unit": "第6單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "12983bdd-449f-5c6e-9587-6fa622ddf9b1",
+ "version_id": "fdb5adcc-8dfb-5895-b689-f6c94e8761e0",
+ "title": "九上地理｜三段・兩極地區與全球氣候變遷（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "地理",
+  "publisher": "康軒",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-kang-geography",
+  "unit": "第6單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "a9d5d5e0-3017-5a20-a2c8-ff4fadec9fd3",
+ "version_id": "17cd4ed7-622a-58c9-ae5b-c73d68ab1fe0",
+ "title": "九上歷史｜三段・近代歐洲的變革（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "歷史",
+  "publisher": "康軒",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-kang-history",
+  "unit": "第5單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "3018e2f3-b15f-5f03-9120-38d59f2d1516",
+ "version_id": "f3d990ae-738a-5a50-aa03-9177d41ce27f",
+ "title": "九上歷史｜三段・近代歐洲的變革（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "歷史",
+  "publisher": "康軒",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-kang-history",
+  "unit": "第5單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "e5d9cb85-5fdb-545e-a2de-56e65ccdd418",
+ "version_id": "85bfd094-777f-5f2a-bd4b-609e200335d4",
+ "title": "九上歷史｜三段・美國與法國的民主革命（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "歷史",
+  "publisher": "康軒",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-kang-history",
+  "unit": "第6單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "2fbf1cce-b477-5dbc-a598-e0dc5228d5e5",
+ "version_id": "93748c3d-e9f1-5f76-bc9c-cc0858b9e819",
+ "title": "九上歷史｜三段・美國與法國的民主革命（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "歷史",
+  "publisher": "康軒",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-kang-history",
+  "unit": "第6單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "f527da56-32d3-5d69-8cb2-991048ef2033",
+ "version_id": "86bc535e-39e5-5eca-a463-1bcc49ad4fe8",
+ "title": "九上公民｜三段・貨幣與支付方式的演進（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "公民",
+  "publisher": "康軒",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-kang-civics",
+  "unit": "第5單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "e69691ad-2d6c-5e88-940b-404f465c2b2d",
+ "version_id": "cc91cf58-5c85-5623-84cb-434052e0efb8",
+ "title": "九上公民｜三段・貨幣與支付方式的演進（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "公民",
+  "publisher": "康軒",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-kang-civics",
+  "unit": "第5單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "2c2a6255-a7ec-5a73-8554-5317a94c08b2",
+ "version_id": "0e9fb91c-499f-540b-8e42-4d2eb69845aa",
+ "title": "九上公民｜三段・生活中的勞動參與（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "公民",
+  "publisher": "康軒",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-kang-civics",
+  "unit": "第6單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "ae6ada8d-fc2e-57da-baa0-68308b892ecc",
+ "version_id": "ce579754-1dfe-51c5-aa96-171c89a31365",
+ "title": "九上公民｜三段・生活中的勞動參與（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "school_stage": "junior_high",
+  "subject": "公民",
+  "publisher": "康軒",
+  "practice_scope": "third",
+  "scope_status": "historical_reference",
+  "course_id": "115-1-g9-publisher-third-kang-civics",
+  "unit": "第6單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "bff7f59d-7ee7-5119-859a-9a510253d5ba",
+ "version_id": "c2cfa2fe-a11f-5773-b660-12bbe9df7b8d",
+ "title": "九上自然｜三段・考古選練（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "subject": "自然",
+  "publisher": "中正國中考古選練",
+  "school_stage": "junior_high",
+  "scope_status": "historical_reference",
+  "practice_scope": "third",
+  "course_id": "115-1-g9-third-science",
+  "unit": "第1、2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+},
+{
+ "id": "646875e2-170b-5526-afc2-7550830464e2",
+ "version_id": "9086de67-8367-5f6b-a124-19e308739cbd",
+ "title": "九上自然｜三段・考古選練（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "subject": "自然",
+  "publisher": "中正國中考古選練",
+  "school_stage": "junior_high",
+  "scope_status": "historical_reference",
+  "practice_scope": "third",
+  "course_id": "115-1-g9-third-science",
+  "unit": "第1、2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-publisher-third-20261207.md"
+}
 ];

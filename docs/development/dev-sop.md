@@ -369,7 +369,7 @@ const classCardAuth = initClassCardAuth({ courseId: "grade3-115-1", mode: "requi
 3. **開始（取得發布鎖）**：`node automation/release-from-main.mjs start --agent <名稱> --changed <預期修改檔,…> --added <新檔,…> --removed <刪除檔,…>`。基準是正式網址 `it-class-tcwu.vercel.app` 實際指向的部署（不是 `targets.production`，後者可能是建置失敗的部署）。鎖存在 repo 共用 git 目錄的 `release-lock.json`，所有 worktree 都看得到；被別人持有時停止並問使用者，不得刪除別人的鎖。
 4. **部署候選版**：`node automation/release-from-main.mjs deploy --agent <名稱>`。只建立候選版（`--prod --skip-domain`，不 promote），並自動比對完整檔案樹；不符就標為 rejected。2026-11-05 起 `vercel.json` 的 `git.deploymentEnabled` 同時設 `"**": false` 和 `"main": false`：所有 Git 分支的自動預覽／正式部署都關閉，包含 `codex/...` 等帶斜線分支，避免 PR 反覆觸發教材來源阻擋及失敗通知。新分支仍必須從最新 main 建立，以承接此設定；不要推送仍保有舊設定的歷史分支。這不影響 PR 或本 CLI 發布腳本，不需要為這項 Git 設定切換正式網站。不得重開 Git 自動部署，也不能停用發布前檢查來消除通知。
 5. **promote**：`node automation/release-from-main.mjs promote --agent <名稱>`。promote 前會再確認正式版與 `origin/main` 沒變、比對仍通過；promote 後確認正式網址已指向候選版，釋放鎖並寫入 `release-history.ndjson`。只差換行的檔（`core.autocrlf=true` 造成）會列為 `eolOnly`，不算失敗；內容不同就會擋下。正式版有 11 個混合換行檔已在 `.gitattributes` 標 `-text`。
-6. **收尾**：把 promote 輸出的 `handoffRow` 經 PR 加到 [agent-handoff.md](agent-handoff.md) 頂部的發布紀錄，並讀回關鍵頁面；確認收據已進 main、發布鎖已釋放後，必須完成下節的證據封存與工作目錄清理。放棄或失敗用 `abort --agent <名稱>` 釋放自己的鎖，保留未完成工作及排錯證據。回滾目標是紀錄中的基準部署，不必永久保留整份發布 checkout。
+6. **收尾**：把 promote 輸出的 `handoffRow` 經 PR 加到 [agent-handoff.md](agent-handoff.md) 頂部的發布紀錄，並讀回關鍵頁面。使用者指定「收據與批次同 PR」時，發布前先在原功能 PR 建立固定收據評論，將其連結隨同批總帳及交接頂部進 main；開始發布時在收據標記「發布中」，promote 後於同一評論回寫完整 `handoffRow`、正式部署識別、逐題讀回及收尾結果，不另開只有收據的 PR。已進 main 的固定連結與完整回寫收據視為發布登記完成。確認上述登記完成、發布鎖已釋放後，必須完成下節的證據封存與工作目錄清理。放棄或失敗用 `abort --agent <名稱>` 釋放自己的鎖，保留未完成工作及排錯證據。回滾目標是紀錄中的基準部署，不必永久保留整份發布 checkout。
 7. **資料庫函式**：函式變更寫成 `supabase/` 下的新 SQL 檔，並依下列可復原原則執行；套用後立刻執行 `node automation/db-schema-snapshot.mjs` 與 `node automation/db-snapshot-check.mjs --live`，兩者通過再把 `supabase/production-snapshot/` commit 進 `main`。重新安裝時最後套用 `supabase/production-snapshot/functions.sql`。**不可單獨重跑 `supabase/quiz-order-fix.sql`**，它會蓋掉 `quiz_action` 的學習包裝層。詳見 [快照說明](../../supabase/production-snapshot/README.md)。
 8. **工具備註**：本機 Vercel CLI 設定在 `%APPDATA%\xdg.data\com.vercel.cli`，呼叫時加 `--global-config` 指向該資料夾；在 Git Bash 呼叫 `vercel api /v9/...` 要先設 `MSYS_NO_PATHCONV=1`，否則路徑會被改寫成 Windows 路徑，CLI 會改走登入流程。
 
@@ -385,7 +385,7 @@ const classCardAuth = initClassCardAuth({ courseId: "grade3-115-1", mode: "requi
 
 ### 1. 確認完成與清理範圍
 
-- 正式驗證已通過、發布收據 PR 已進 `main`、發布鎖已釋放，才可清理發布工作目錄。驗證未通過或仍需排錯時保留，不能為回收空間把工作標成完成。
+- 正式驗證已通過、發布收據或上述同批固定連結已進 `main` 且收據完整回寫、發布鎖已釋放，才可清理發布工作目錄。驗證未通過或仍需排錯時保留，不能為回收空間把工作標成完成。
 - 先 `git fetch origin`，以 `git worktree list --porcelain` 逐一列出本次工作目錄的**完整絕對路徑**、HEAD、分支、PR 與用途；記錄清理前各磁碟可用位元組。從最新 `origin/main` 建新工作目錄與只從乾淨 main 發布的規則不變。
 - 主工作區、共用 Git 目錄、其他對話的目錄、共用依賴與教材來源不在清理範圍。不按日期、名稱前綴或整個父資料夾批次刪除；巢狀 worktree 也必須逐一確認登記與精確路徑，不得誤刪其主工作區。
 - 每個候選都要確認：HEAD 已包含於最新 `origin/main`、沒有未提交修改或未追蹤檔案、未被鎖定、沒有未合併成果；**忽略檔案另行盤點，`git status` 乾淨不代表沒有私有證據**。

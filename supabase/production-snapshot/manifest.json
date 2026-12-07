@@ -1,6 +1,6 @@
 {
  "project": "upxgyusodibaqcrocdzj",
- "exportedAt": "2026-11-29T00:16:46.602Z",
+ "exportedAt": "2026-12-07T11:53:01.382Z",
  "counts": {
   "functions": 182,
   "tables": 113,
@@ -394,7 +394,7 @@
    "acl": "{postgres=X/postgres,service_role=X/postgres}"
   },
   "quiz_bind_composed_study()": {
-   "md5": "76fc3552b43d5989c17c8832938a3833",
+   "md5": "937e2cf5ce7b8ae8e37155e763761afe",
    "securityDefiner": true,
    "acl": "{postgres=X/postgres,service_role=X/postgres}"
   },
@@ -784,12 +784,12 @@
    "acl": "{postgres=X/postgres,authenticated=X/postgres,service_role=X/postgres}"
   },
   "quiz_valid_content(jsonb)": {
-   "md5": "e75d9e82d4604ea5593c8fd14d283e66",
+   "md5": "9820ce0c51aa08a951f002cfa2b2296e",
    "securityDefiner": false,
    "acl": "{postgres=X/postgres,service_role=X/postgres}"
   },
   "quiz_valid_runs(jsonb,jsonb)": {
-   "md5": "a78d9484bdc3daa06e21066f5eca69c2",
+   "md5": "24b07bbba89f423e3e51872d8c2be8b1",
    "securityDefiner": false,
    "acl": "{postgres=X/postgres,service_role=X/postgres}"
   },
@@ -919,5 +919,5 @@
    "acl": "{postgres=X/postgres,service_role=X/postgres,anon=X/postgres,authenticated=X/postgres}"
   }
  },
- "fileSha256": "0786d70d0a484aa7a3ee3e2c1d5c1a71e951131390739b28bbf5904d2901a2c3"
+ "fileSha256": "6cdf35c705426d3e5c294572a13293fedab1d06f5c0d44f7fd5f0d7110f3785f"
 }

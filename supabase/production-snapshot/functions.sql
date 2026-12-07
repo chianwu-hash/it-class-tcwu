@@ -3374,23 +3374,26 @@ revoke all on function public.quiz_assign_paper_name() from public, anon, authen
 grant execute on function public.quiz_assign_paper_name() to postgres;
 grant execute on function public.quiz_assign_paper_name() to service_role;
 
--- quiz_bind_composed_study()  md5=76fc3552b43d5989c17c8832938a3833
+-- quiz_bind_composed_study()  md5=937e2cf5ce7b8ae8e37155e763761afe
 CREATE OR REPLACE FUNCTION public.quiz_bind_composed_study()
  RETURNS trigger
  LANGUAGE plpgsql
  SECURITY DEFINER
  SET search_path TO ''
 AS $function$
-declare v uuid;d jsonb;pkg uuid;item record;items integer:=0;
+declare
+ v uuid; d jsonb; pkg uuid;
+ sources public.quiz_pool_study_sources[];
+ item public.quiz_pool_study_sources;
+ use_ids boolean; book uuid; primary_id text; ref_ids text[];
+ notes jsonb; counts jsonb;
 begin
  select s.version_id,x.document into v,d from public.quiz_sessions s
  join public.quiz_versions x on x.id=s.version_id
  where s.id=new.session_id and s.owner_id=new.user_id and s.access_mode='self';
- -- Never attach new material to an earlier attempt or an already pinned version.
  if v is null or exists(select 1 from public.quiz_attempts where session_id=new.session_id)
   or exists(select 1 from public.quiz_study_packages where kind='normal' and version_id=v) then return new;end if;
- for item in
-  select src.* from jsonb_array_elements(d->'blocks') block,
+ select array_agg(src) into sources from jsonb_array_elements(d->'blocks') block,
    lateral jsonb_array_elements(block->'questions') q
   join public.quiz_pool_study_sources src on src.question_id=q->>'id' and src.question=q and src.enabled
   join public.quiz_question_pool pool on pool.question_id=src.question_id and pool.usable and pool.question=q
@@ -3399,21 +3402,75 @@ begin
   left join public.quiz_textbooks book on book.id=src.book_id and book.enabled and book.grade=course.grade
   where d->'catalog'->>'course_id'=src.course_id
    and (src.book_id is null or book.id is not null)
-   and not exists(select 1 from unnest(src.reference_pages) page_number
-    where not exists(select 1 from public.quiz_textbook_pages page
-     where page.book_id=src.book_id and page_number=any(page.printed_pages)))
- loop
-  if pkg is null then
-   pkg:=gen_random_uuid();
-   insert into public.quiz_study_packages(id,kind,version_id,approved,enabled,provenance)
-   values(pkg,'normal',v,true,false,jsonb_build_object('method','approved_pool_source_exact_jsonb_match','schema',1));
+   and (
+    (src.primary_page_id is null and cardinality(src.reference_page_ids)=0
+     and not exists(select 1 from unnest(src.reference_pages) page_number
+      where not exists(select 1 from public.quiz_textbook_pages page
+       where page.book_id=src.book_id and page_number=any(page.printed_pages))))
+    or
+    (src.book_id is not null and src.primary_page_id is not null
+     and src.primary_page_id=any(src.reference_page_ids)
+     and not exists(select 1 from unnest(src.reference_page_ids) page_id
+      where not exists(select 1 from public.quiz_textbook_pages page
+       where page.book_id=src.book_id and page.id=page_id)))
+   );
+ if sources is null then return new;end if;
+ select bool_or(s.primary_page_id is not null) into use_ids from unnest(sources) s;
+ if use_ids then
+  select coalesce(jsonb_object_agg(b.book_id::text,(select count(*) from public.quiz_textbook_pages p where p.book_id=b.book_id)),'{}')
+   into counts from (select distinct x.book_id from unnest(sources) x where x.book_id is not null) b;
+ end if;
+ pkg:=gen_random_uuid();
+ insert into public.quiz_study_packages(id,kind,version_id,approved,enabled,provenance)
+ values(pkg,'normal',v,true,false,jsonb_build_object('method','approved_pool_source_exact_jsonb_match','schema',case when use_ids then 2 else 1 end)||case when use_ids then jsonb_build_object('readerContract','whole-book-v2','bookPageCounts',counts) else '{}'::jsonb end);
+ for item in select * from unnest(sources) loop
+  book:=item.book_id; primary_id:=item.primary_page_id; ref_ids:=item.reference_page_ids;
+  notes:=item.teacher_notes||jsonb_build_object('source_provenance',item.provenance);
+  if use_ids and book is not null and primary_id is null then
+   -- Resolve old numeric references only when each one identifies a unique page.
+   if exists(select 1 from unnest(item.reference_pages) n where
+     (select count(*) from public.quiz_textbook_pages p where p.book_id=book and n=any(p.printed_pages))<>1) then
+    book:=null;
+    notes:=notes||jsonb_build_object('book_match_status','no_reliable_match','unmatched_explanation','教冊頁碼有重複，尚未核定唯一原頁。');
+   else
+    select p.id into primary_id from public.quiz_textbook_pages p
+     where p.book_id=book and item.primary_page=any(p.printed_pages);
+    select array_agg(p.id order by p.sequence,p.id) into ref_ids from public.quiz_textbook_pages p
+     where p.book_id=book and p.printed_pages&&item.reference_pages;
+   end if;
   end if;
-  insert into public.quiz_study_items(package_id,question_id,book_id,primary_page,reference_pages,student_explanation,origin,teacher_notes)
-   values(pkg,item.question_id,item.book_id,item.primary_page,item.reference_pages,item.student_explanation,'ai',
-    item.teacher_notes||jsonb_build_object('source_provenance',item.provenance));
-  items:=items+1;
+  if use_ids and book is not null and (
+   exists(select 1 from public.quiz_textbooks t where t.id=book and length(btrim(t.title)) not between 1 and 160)
+   or exists(select 1 from public.quiz_textbook_pages p where p.book_id=book
+    and (p.provenance#>>'{reader,contract}' is distinct from 'whole-book-v2'
+     or coalesce(p.provenance#>>'{reader,ordinal}','')!~'^[1-9][0-9]{0,7}$'
+     or coalesce(length(btrim(p.provenance#>>'{reader,label}')),0) not between 1 and 160
+     or coalesce(length(btrim(p.provenance#>>'{reader,section}')),0) not between 1 and 160))
+   or (select count(distinct p.provenance#>>'{reader,ordinal}') from public.quiz_textbook_pages p where p.book_id=book)
+     <>(counts->>book::text)::integer
+   or (select min(case when p.provenance#>>'{reader,ordinal}' ~ '^[1-9][0-9]{0,7}$'
+     then (p.provenance#>>'{reader,ordinal}')::integer end) from public.quiz_textbook_pages p where p.book_id=book)<>1
+   or (select max(case when p.provenance#>>'{reader,ordinal}' ~ '^[1-9][0-9]{0,7}$'
+     then (p.provenance#>>'{reader,ordinal}')::integer end) from public.quiz_textbook_pages p where p.book_id=book)
+      <>(counts->>book::text)::integer
+  ) then
+   if item.primary_page_id is not null then raise exception 'guide_reader_metadata_missing';end if;
+   book:=null;
+   notes:=notes||jsonb_build_object('book_match_status','no_reliable_match','unmatched_explanation','舊教材尚未建立整冊原頁索引。');
+  end if;
+  insert into public.quiz_study_items(package_id,question_id,book_id,primary_page,reference_pages,
+   student_explanation,origin,teacher_notes,primary_page_id,reference_page_ids)
+  values(pkg,item.question_id,book,
+   case when not use_ids then item.primary_page end,
+   case when not use_ids then item.reference_pages else '{}'::integer[] end,
+   item.student_explanation,
+   case when item.primary_page_id is not null and item.teacher_notes->>'explanation_origin' in ('publisher','official')
+    then item.teacher_notes->>'explanation_origin' else 'ai' end,
+   notes,
+   case when use_ids and book is not null then primary_id end,
+   case when use_ids and book is not null then ref_ids else '{}'::text[] end);
  end loop;
- if items>0 then update public.quiz_study_packages set enabled=true where id=pkg;end if;
+ update public.quiz_study_packages set enabled=true where id=pkg;
  return new;
 end$function$;
 revoke all on function public.quiz_bind_composed_study() from public, anon, authenticated, service_role;
@@ -6106,7 +6163,7 @@ grant execute on function public.quiz_textbook_media_access(text,uuid,uuid,text)
 grant execute on function public.quiz_textbook_media_access(text,uuid,uuid,text) to authenticated;
 grant execute on function public.quiz_textbook_media_access(text,uuid,uuid,text) to service_role;
 
--- quiz_valid_content(jsonb)  md5=e75d9e82d4604ea5593c8fd14d283e66
+-- quiz_valid_content(jsonb)  md5=9820ce0c51aa08a951f002cfa2b2296e
 CREATE OR REPLACE FUNCTION public.quiz_valid_content(c jsonb)
  RETURNS boolean
  LANGUAGE plpgsql
@@ -6118,7 +6175,7 @@ begin
  if jsonb_typeof(c) is distinct from 'object' or jsonb_typeof(c->'text') is distinct from 'string'
   or length(c->>'text')>20000 or jsonb_typeof(c->'media') is distinct from 'array' then return false; end if;
  if exists(select 1 from jsonb_object_keys(c) x where x not in ('text','media','layout')) then return false; end if;
- if jsonb_array_length(c->'media')>8 then return false; end if;
+ if jsonb_array_length(c->'media')>(case when c ? 'layout' then 32 else 8 end) then return false; end if;
  for m in select value from jsonb_array_elements(c->'media') loop
   if m->>'kind' is null or m->>'kind' not in ('image','audio') or jsonb_typeof(m->'url') is distinct from 'string'
    or (m->>'url') !~ '^https://[^[:space:]<>]+$' or length(m->>'url')>2000
@@ -6149,6 +6206,13 @@ begin
    else return false; end if;
   end loop;
   if total_text>20000 then return false; end if;
+  if jsonb_array_length(c->'media')>8 then
+   for m in select value from jsonb_array_elements(c->'media') with ordinality a(value,n) loop
+    if m->>'kind'<>'image' then return false;end if;
+   end loop;
+   if exists(select 1 from jsonb_array_elements(c->'media') with ordinality a(value,n)
+    where not exists(select 1 from jsonb_path_query(c->'layout','$.** ? (@.type == "image")') r where r->>'media_index'=(a.n-1)::text)) then return false;end if;
+  end if;
  end if;
  return true;
 end $function$;
@@ -6156,7 +6220,7 @@ revoke all on function public.quiz_valid_content(jsonb) from public, anon, authe
 grant execute on function public.quiz_valid_content(jsonb) to postgres;
 grant execute on function public.quiz_valid_content(jsonb) to service_role;
 
--- quiz_valid_runs(jsonb,jsonb)  md5=a78d9484bdc3daa06e21066f5eca69c2
+-- quiz_valid_runs(jsonb,jsonb)  md5=24b07bbba89f423e3e51872d8c2be8b1
 CREATE OR REPLACE FUNCTION public.quiz_valid_runs(runs jsonb, media jsonb)
  RETURNS boolean
  LANGUAGE plpgsql
@@ -6173,7 +6237,7 @@ begin
    if jsonb_typeof(r->'text') is distinct from 'string' or length(r->>'text')>20000
     or exists(select 1 from jsonb_object_keys(r) k where k not in ('type','text')) then return false; end if;
   elsif r->>'type'='image' then
-   if jsonb_typeof(r->'media_index') is distinct from 'number' or (r->>'media_index') !~ '^[0-7]$'
+   if jsonb_typeof(r->'media_index') is distinct from 'number' or (r->>'media_index') !~ '^([0-9]|[12][0-9]|3[01])$'
     or jsonb_typeof(r->'width') is distinct from 'number'
     or exists(select 1 from jsonb_object_keys(r) k where k not in ('type','media_index','width')) then return false; end if;
    idx:=(r->>'media_index')::integer; w:=(r->>'width')::numeric;
