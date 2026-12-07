@@ -2631,5 +2631,13 @@
     "source-answer-proof.private.json": "e00eb791f598f8c026bb27d259fd21e3f113efc4f89000f38f7886a4365ec7d1",
     "diagnosis.private.json": "e09c1dcef7e8ec4e8ee3ea71c88fde2a0ab430b20d5ac369061551418af500fd"
   },
-  "receipt": "https://github.com/chianwu-hash/it-class-tcwu/pull/717#issuecomment-7483583702"
+  "receipt": "https://github.com/chianwu-hash/it-class-tcwu/pull/717#issuecomment-7483583702",
+  "followupChapterOnly": {
+    "batch": "g9-chapter591-20261207",
+    "acceptedSources": 589,
+    "newQuestions": 588,
+    "withinBatchDuplicateSources": 1,
+    "remainingExceptions": 2,
+    "ledger": "quiz-g9-chapter591-20261207.md"
+  }
 }
