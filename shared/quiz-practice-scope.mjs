@@ -56,6 +56,20 @@ export function practiceScopeOptions(grade,{past=false}={}){
 ];}
 export function scopeRule(c={}){
  const courseId=c.course_id||c.id;
+ const publisherThird={
+  '115-1-g9-publisher-third-hanlin-math':['翰林','數學',[1,2]],
+  '115-1-g9-publisher-third-hanlin-science':['翰林','自然',[1,2,3,4,5,6,7,8]],
+  '115-1-g9-publisher-third-hanlin-chinese':['翰林','國文',[1,2,3,4]],
+  '115-1-g9-publisher-third-nani-english':['南一','英語',[5,6,9]],
+  '115-1-g9-publisher-third-kang-geography':['康軒','地理',[5,6]],
+  '115-1-g9-publisher-third-kang-history':['康軒','歷史',[5,6]],
+  '115-1-g9-publisher-third-kang-civics':['康軒','公民',[5,6]],
+ }[courseId];
+ if(publisherThird){
+  const [publisher,subject,third]=publisherThird;
+  if(c.grade!==undefined&&Number(c.grade)!==9||c.school_year!==undefined&&String(c.school_year)!=='115'||c.volume!==undefined&&c.volume!=='9年級上學期'||c.publisher!==undefined&&c.publisher!==publisher||c.subject!==undefined&&c.subject!==subject)return null;
+  return {before:[],after:[],third};
+ }
  if(/^115-1-g9-third-(chinese|english|math|science|social)$/.test(courseId||'')){
   if(c.grade!==undefined&&Number(c.grade)!==9||c.school_year!==undefined&&String(c.school_year)!=='115'||c.volume!==undefined&&c.volume!=='9年級上學期'||c.publisher!==undefined&&c.publisher!=='中正國中考古選練'||c.subject!==undefined&&c.subject!==({chinese:'國文',english:'英語',math:'數學',science:'自然',social:'社會'})[courseId.split('-').at(-1)])return null;
   return {before:[],after:[],third:[1,2]};

@@ -2,7 +2,7 @@ import test from 'node:test';import assert from 'node:assert/strict';
 import {reviewedPracticePapers} from '../../shared/quiz-practice-scope-reviewed.mjs';
 import{paperPracticeScope,paperPracticeScopeBasis,unitPracticeScope,matchesPracticeScope,practiceScopeOptions,practiceScopeBadge}from'../../shared/quiz-practice-scope.mjs';
 test('已核固定教師卷依版本及來源分類，換版或相似名稱不套用',()=>{
- assert.equal(reviewedPracticePapers.length,97);
+ assert.equal(reviewedPracticePapers.length,145);
  for(const p of reviewedPracticePapers){const original=structuredClone(p);assert.equal(paperPracticeScope(p),p.scope);assert.deepEqual(p,original);}
  const p=reviewedPracticePapers.find(p=>p.catalog.subject==='英語'&&p.catalog.volume.startsWith('6')&&!p.title.includes('期中'));
  assert.ok(p);
@@ -193,7 +193,7 @@ test('九年級三段選練獨立分類，二段原課程保持原範圍',()=>{
 
 test('三段老師卷及自組卷都明示歷年參考',()=>{
  const third=reviewedPracticePapers.filter(p=>p.scope==='third');
- assert.equal(third.length,8);
+ assert.equal(third.length,56);
  for(const paper of third){
   assert.equal(paperPracticeScopeBasis(JSON.parse(JSON.stringify(paper))),'historical_reference');
   assert.equal(paperPracticeScopeBasis({...paper,generated:true}),'historical_reference');

@@ -6615,9 +6615,29 @@
      "name": "enabled",
      "not_null": true,
      "type": "boolean"
+    },
+    {
+     "default": null,
+     "generated": "",
+     "identity": "",
+     "name": "primary_page_id",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "default": "'{}'::text[]",
+     "generated": "",
+     "identity": "",
+     "name": "reference_page_ids",
+     "not_null": true,
+     "type": "text[]"
     }
    ],
    "constraints": [
+    {
+     "def": "CHECK ((((primary_page_id IS NULL) AND (cardinality(reference_page_ids) = 0)) OR ((book_id IS NOT NULL) AND (primary_page_id IS NOT NULL) AND (primary_page_id ~ '^[a-zA-Z0-9_-]{1,100}$'::text) AND ((cardinality(reference_page_ids) >= 1) AND (cardinality(reference_page_ids) <= 100)) AND (primary_page_id = ANY (reference_page_ids)) AND (array_position(reference_page_ids, NULL::text) IS NULL) AND (NOT (''::text = ANY (reference_page_ids))))))",
+     "name": "quiz_pool_study_page_ids_check"
+    },
     {
      "def": "FOREIGN KEY (book_id) REFERENCES quiz_textbooks(id)",
      "name": "quiz_pool_study_sources_book_id_fkey"
