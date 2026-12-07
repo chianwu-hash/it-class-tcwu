@@ -7,7 +7,7 @@ function reviewedPaper(p){
  if(!fixed||p.generated||!c||p.version_id!==fixed.version_id||p.title!==fixed.title)return null;
  return Object.entries(fixed.catalog).every(([key,value])=>c[key]===value)?fixed:null;
 }
-export const paperPracticeScopeBasis=p=>reviewedPaper(p)?.basis||(p.generated&&reviewedCourseRule(p.catalog)?.grade===9?'historical_reference':null);
+export const paperPracticeScopeBasis=p=>reviewedPaper(p)?.basis||(p.generated&&(reviewedCourseRule(p.catalog)?.grade===9||scopeRule(p.catalog)?.third)?'historical_reference':null);
 
 // Presentation only: never grants access, enables a paper, or rewrites history.
 // Boundaries below come from the approved 115-1 textbook analysis receipts.
@@ -57,7 +57,7 @@ export function practiceScopeOptions(grade,{past=false}={}){
 export function scopeRule(c={}){
  const courseId=c.course_id||c.id;
  if(/^115-1-g9-third-(chinese|english|math|science|social)$/.test(courseId||'')){
-  if(c.grade!==undefined&&Number(c.grade)!==9||c.school_year!==undefined&&String(c.school_year)!=='115')return null;
+  if(c.grade!==undefined&&Number(c.grade)!==9||c.school_year!==undefined&&String(c.school_year)!=='115'||c.volume!==undefined&&c.volume!=='9年級上學期'||c.publisher!==undefined&&c.publisher!=='中正國中考古選練'||c.subject!==undefined&&c.subject!==({chinese:'國文',english:'英語',math:'數學',science:'自然',social:'社會'})[courseId.split('-').at(-1)])return null;
   return {before:[],after:[],third:[1,2]};
  }
  const six={

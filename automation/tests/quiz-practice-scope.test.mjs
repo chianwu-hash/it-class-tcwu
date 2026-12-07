@@ -2,7 +2,7 @@ import test from 'node:test';import assert from 'node:assert/strict';
 import {reviewedPracticePapers} from '../../shared/quiz-practice-scope-reviewed.mjs';
 import{paperPracticeScope,paperPracticeScopeBasis,unitPracticeScope,matchesPracticeScope,practiceScopeOptions,practiceScopeBadge}from'../../shared/quiz-practice-scope.mjs';
 test('已核固定教師卷依版本及來源分類，換版或相似名稱不套用',()=>{
- assert.equal(reviewedPracticePapers.length,89);
+ assert.equal(reviewedPracticePapers.length,97);
  for(const p of reviewedPracticePapers){const original=structuredClone(p);assert.equal(paperPracticeScope(p),p.scope);assert.deepEqual(p,original);}
  const p=reviewedPracticePapers.find(p=>p.catalog.subject==='英語'&&p.catalog.volume.startsWith('6')&&!p.title.includes('期中'));
  assert.ok(p);
@@ -12,7 +12,7 @@ test('已核固定教師卷依版本及來源分類，換版或相似名稱不�
  assert.equal(paperPracticeScope({catalog:{school_year:'115',volume:'9年級上學期',scope_status:'historical_reference',source_scope:'113、114上第二次段考參考'}}),'unknown');
 });
 test('四年級依書商期中來源、九年級依歷年第二次段考，來源與換版隔離',()=>{
- const four=reviewedPracticePapers.filter(p=>p.catalog.volume==='4年級上學期'),nine=reviewedPracticePapers.filter(p=>p.catalog.volume==='9年級上學期');
+ const four=reviewedPracticePapers.filter(p=>p.catalog.volume==='4年級上學期'),nine=reviewedPracticePapers.filter(p=>p.catalog.volume==='9年級上學期'&&p.scope==='after');
  assert.equal(four.length,23);assert.equal(nine.length,30);
  for(const p of [...four,...nine]){
   const is4=p.catalog.volume.startsWith('4');
@@ -189,4 +189,13 @@ test('九年級三段選練獨立分類，二段原課程保持原範圍',()=>{
  assert.equal(unitPracticeScope({...catalog,school_year:'114'},{id:1}),'unknown');
  assert.equal(paperPracticeScope({generated:true,catalog,unit_ids:[1,2]}),'third');
  assert.equal(matchesPracticeScope('after','third'),false);
+});
+
+test('三段老師卷及自組卷都明示歷年參考',()=>{
+ const third=reviewedPracticePapers.filter(p=>p.scope==='third');
+ assert.equal(third.length,8);
+ for(const paper of third){
+  assert.equal(paperPracticeScopeBasis(paper),'historical_reference');
+  assert.equal(paperPracticeScopeBasis({...paper,generated:true}),'historical_reference');
+ }
 });
