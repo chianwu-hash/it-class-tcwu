@@ -18,7 +18,7 @@ export function validateDocument(doc) {
   const id = x => typeof x === 'string' && /^[a-zA-Z0-9_-]{1,80}$/.test(x);
   const fail = text => { throw new Error(`題庫格式錯誤：${text}`); };
   const checkContent = c => {
-    if (!object(c) || typeof c.text !== 'string' || c.text.length > 20000 || !Array.isArray(c.media) || c.media.length > 8
+    if (!object(c) || typeof c.text !== 'string' || c.text.length > 20000 || !Array.isArray(c.media) || c.media.length > (c.layout ? 32 : 8)
       || Object.keys(c).some(k => !['text', 'media', 'layout'].includes(k))) fail('文字與媒體內容不完整。');
     for (const m of c.media) {
       if (!object(m) || !['image', 'audio'].includes(m.kind) || typeof m.url !== 'string' || !/^https:\/\/[^\s<>]+$/.test(m.url)
@@ -57,6 +57,10 @@ export function validateDocument(doc) {
         } else fail('不支援此圖文區塊。');
       }
       if (totalText > 20000) fail('圖文文字過長。');
+      if(c.media.length>8){
+        const used=new Set(c.layout.flatMap(p=>p.type==='paragraph'?p.runs:p.rows.flat(2)).filter(r=>r.type==='image').map(r=>r.media_index));
+        if(c.media.some((m,i)=>m.kind!=='image'||!used.has(i)))fail('超過八張的圖片需逐一對應圖文位置。');
+      }
     }
   };
   if (!object(doc) || doc.schema !== 1 || typeof doc.title !== 'string' || !doc.title.trim() || doc.title.length > 200
