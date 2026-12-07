@@ -1,0 +1,138 @@
+{
+  "batch": "g9-third-compose-20261207",
+  "bundle_sha256": "d8d937321b431a4294aa27f13f5253ea5917ba29e6bbe068236c37944169b2d8",
+  "sources": [
+    {
+      "paper": "zhongzheng-113-1-g9-exam3-science",
+      "version": "721dc89b-c23b-5398-abe4-5b5543d5c33e",
+      "sha": "2e3b7d95a35b6ea56d36f87d3ceb595e748c8138def512a5fedbab23f1797af3"
+    },
+    {
+      "paper": "zhongzheng-114-1-g9-exam3-science",
+      "version": "bffe9b93-7262-5197-9208-aec490e48e64",
+      "sha": "cc06b0969a25a2b104490ae07a9e8ff4ffe5cc965d40fdbac8df66696ab56365"
+    },
+    {
+      "paper": "zhongzheng-113-1-g9-exam3-math",
+      "version": "d1b37261-a335-53cb-af06-8f3edf19c7fd",
+      "sha": "e1dd50989bf7052129bb8af0c79dc80e32c5aff04f88492d941942605f12606a"
+    },
+    {
+      "paper": "zhongzheng-114-1-g9-exam3-math",
+      "version": "78df4161-9305-5299-852e-569447a36374",
+      "sha": "222ccc7a17aed0fba10ec813fc21a29d4d9f68e4e2b7e0931ba47fb11559bb4e"
+    },
+    {
+      "paper": "zhongzheng-113-1-g9-exam3-social",
+      "version": "3cce4901-8f18-51cb-8042-de0fd0af3c3d",
+      "sha": "e42560308d05eb4add677e6f0b1cc92cc67eaa742a9acea4feb53d73866e181b"
+    },
+    {
+      "paper": "zhongzheng-114-1-g9-exam3-social",
+      "version": "1756adf8-a184-52fb-9541-750c884da669",
+      "sha": "5321cde7f3515ada9496e34cc6362a8f999ee7c89732e3e605587c64512a8f52"
+    },
+    {
+      "paper": "zhongzheng-113-1-g9-exam3-english",
+      "version": "ae5651ce-e3c1-58ca-b813-3bace479da3c",
+      "sha": "0d5826521966e6ade30632110463986ad06adc73ddb252bf0633eb342e423e21"
+    },
+    {
+      "paper": "zhongzheng-114-1-g9-exam3-english",
+      "version": "b4ca8459-72ad-543e-bed0-c9a5ce9945e5",
+      "sha": "0675b405b44bab45c09807c5b16a14baeceef88e0d0caaf174a3b3136e36ed0f"
+    },
+    {
+      "paper": "zhongzheng-113-1-g9-exam3-chinese",
+      "version": "0d47c289-bc05-5cd5-b09f-5a55efd38dc6",
+      "sha": "1b4947dc0bfd1dcf3405893802c4c968f7dd1c5f9fb3f6d3af7a3020b1935d78"
+    },
+    {
+      "paper": "zhongzheng-114-1-g9-exam3-chinese",
+      "version": "44ad8190-d791-555d-8a2e-4fa6f169ee57",
+      "sha": "3e3ac771c410e0ee8ad5cc03e8ef000812e48cda5bdfa45e7c0afd6cc98bfffd"
+    }
+  ],
+  "courses": [
+    {
+      "id": "115-1-g9-third-science",
+      "count": 74
+    },
+    {
+      "id": "115-1-g9-third-math",
+      "count": 15
+    },
+    {
+      "id": "115-1-g9-third-social",
+      "count": 91
+    },
+    {
+      "id": "115-1-g9-third-english",
+      "count": 92
+    },
+    {
+      "id": "115-1-g9-third-chinese",
+      "count": 18
+    }
+  ],
+  "teachers": [
+    {
+      "bank": "fcd12068-9619-58fe-85fa-d9b2af0499d8",
+      "version": "07ca34f3-a7c8-5ef9-b87a-16f4fe112389",
+      "session": "405ef7e9-4089-56e4-8ed9-5574763726c0",
+      "package": "fbe5e683-6998-5757-a52b-c54b019292b7",
+      "count": 10
+    },
+    {
+      "bank": "6b9bd460-8722-553c-aa0b-a2db4b372a3a",
+      "version": "53268294-097a-5f3d-a5e1-0505e8f5b55d",
+      "session": "c8673d9a-fb32-52be-8bf0-9b587940af39",
+      "package": "9c9bea2e-1e66-517b-93c5-fc956e085b0c",
+      "count": 20
+    },
+    {
+      "bank": "04ff2dee-8664-52f7-a107-15d17e630fba",
+      "version": "136b664f-faa3-5afd-aaab-d7cc22460b13",
+      "session": "7265db06-8c13-57f7-9d1c-28e682eaafdc",
+      "package": "5dbc9429-f7ef-50ed-8fac-d66a8531b7a3",
+      "count": 10
+    },
+    {
+      "bank": "c407be0c-795f-5a96-86f3-268326b6f6ea",
+      "version": "22de317d-c25b-51f1-9c7b-2b74b634e958",
+      "session": "4dee1323-04f4-54aa-90c9-cd5b9d3afbbe",
+      "package": "694166fb-6953-5e20-b578-0392f4fc1ddf",
+      "count": 10
+    },
+    {
+      "bank": "d5433a64-63c0-54a5-934e-2de0faf30096",
+      "version": "8debfbc2-6cb5-5892-9593-ecf43c3d8978",
+      "session": "9f8cd0ee-1e62-560e-b0cd-5f9c85523263",
+      "package": "dbbb6a6a-0668-5f33-a9d0-e27a0af1d5cb",
+      "count": 20
+    },
+    {
+      "bank": "de36dfe0-c3ad-58a7-9797-4d3150e9c3b0",
+      "version": "0dc7aa97-c2c4-5513-89d7-1ff0d877cd5f",
+      "session": "02fd2af2-0c8e-56dc-9453-1427c2fb694b",
+      "package": "16b1b0f7-d4c7-5652-9627-2194a55c53a6",
+      "count": 10
+    },
+    {
+      "bank": "80479958-8461-59dc-9cca-30844a389844",
+      "version": "3e1bd22a-36c9-53b8-a287-10d93f25be03",
+      "session": "53868c19-5a20-5468-a272-cf8c54ee6c03",
+      "package": "064a82a1-fa22-53e2-93d6-4da30dcd899d",
+      "count": 20
+    },
+    {
+      "bank": "57b1b6a3-e95e-5092-9b00-e47fa2564939",
+      "version": "2af2d627-fb29-5528-805c-8002754abe07",
+      "session": "20fabf21-bdc6-5bd3-86b9-1257211dc82d",
+      "package": "ee94e4eb-7dfa-5837-ab7b-7ed72a928cac",
+      "count": 10
+    }
+  ],
+  "exceptions": 145,
+  "status": "awaiting_formal_acceptance"
+}

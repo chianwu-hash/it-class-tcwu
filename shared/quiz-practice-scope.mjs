@@ -23,7 +23,7 @@ const rules={
  '115-1-hanlin-g3-science':{before:[1,2],after:[3,4]},
  '115-1-kang-g3-ch':{before:[1,2,3,4,5,6],after:[7,8,9,10,11,12]},
 };
-const explicit=value=>['before','after','mixed'].includes(value)?value:null;
+const explicit=value=>['before','after','third','mixed'].includes(value)?value:null;
 // These boundaries come from reviewed textbook mappings and release receipts.
 const reviewedCourses={
  '115-1-hanlin-g4-english':[4,'翰林','英語',[1,2],[3,4,5]],
@@ -47,7 +47,7 @@ function reviewedCourseRule(c={}){
  return {grade,before:grade===4?units:[],after:grade===9?units:laterUnits};
 }
 export function practiceScopeOptions(grade,{past=false}={}){
- if(Number(grade)===9&&past)return [
+ if(Number(grade)===9)return [
   ['third','第3次段考'],['after','第2次段考'],['before','第1次段考'],['all','全部'],
  ];
  return [
@@ -56,6 +56,10 @@ export function practiceScopeOptions(grade,{past=false}={}){
 ];}
 export function scopeRule(c={}){
  const courseId=c.course_id||c.id;
+ if(/^115-1-g9-third-(chinese|english|math|science|social)$/.test(courseId||'')){
+  if(c.grade!==undefined&&Number(c.grade)!==9||c.school_year!==undefined&&String(c.school_year)!=='115')return null;
+  return {before:[],after:[],third:[1,2]};
+ }
  const six={
   '115-1-nani-g6-social':{publisher:'南一',subject:'社會'},
   '115-1-nani-g6-science':{publisher:'南一',subject:'自然'},
@@ -87,7 +91,7 @@ export function scopeRule(c={}){
 export function unitPracticeScope(course,unit){
  if(explicit(unit.practice_scope))return unit.practice_scope;
  const rule=scopeRule(course)||reviewedCourseRule(course);if(!rule)return 'unknown';const n=Number(unit.id);
- return rule.before.includes(n)?'before':rule.after.includes(n)?'after':'unknown';
+ return rule.third?.includes(n)?'third':rule.before.includes(n)?'before':rule.after.includes(n)?'after':'unknown';
 }
 function catalogUnitIds(c){
  // The caller has already resolved the course. Parse every listed unit before falling back to named lessons.

@@ -146,7 +146,7 @@
       "/shared/partner-pilot/app.mjs?v=e9869e0a6a7cf4e8"
     ],
     "library": [
-      "/shared/quiz-library.mjs?v=b5c5bc2173a3ab4c",
+      "/shared/quiz-library.mjs?v=5ca1a31ff5029c44",
       "/shared/quiz-partner-pilot-entry.mjs?v=e22113f03e636d5c"
     ]
   },
@@ -234,8 +234,8 @@
     "/shared/quiz-choice.mjs": "/shared/quiz-choice.mjs?v=39785fce47759454",
     "/shared/quiz-circle-coloring.mjs": "/shared/quiz-circle-coloring.mjs?v=a7c0bc95e8618658",
     "/shared/quiz-comparison-reviewed-sources.mjs": "/shared/quiz-comparison-reviewed-sources.mjs?v=b420effb7d4d0c66",
-    "/shared/quiz-compose.mjs": "/shared/quiz-compose.mjs?v=4d50200f6b0d4243",
-    "/shared/quiz-compose.mjs?v=20261029-batch4": "/shared/quiz-compose.mjs?v=4d50200f6b0d4243",
+    "/shared/quiz-compose.mjs": "/shared/quiz-compose.mjs?v=29d78d1aaf7410ce",
+    "/shared/quiz-compose.mjs?v=20261029-batch4": "/shared/quiz-compose.mjs?v=29d78d1aaf7410ce",
     "/shared/quiz-composition-example-guides.mjs": "/shared/quiz-composition-example-guides.mjs?v=3056cafc7841949d",
     "/shared/quiz-content-slices.mjs": "/shared/quiz-content-slices.mjs?v=ff243c4cabf47995",
     "/shared/quiz-correction-presentation.mjs": "/shared/quiz-correction-presentation.mjs?v=80ff776b0456bb7a",
@@ -265,7 +265,7 @@
     "/shared/quiz-input-keyboard.mjs": "/shared/quiz-input-keyboard.mjs?v=05c4ae6c51b7171e",
     "/shared/quiz-leaf-celebration.mjs": "/shared/quiz-leaf-celebration.mjs?v=cc1b034d980fb775",
     "/shared/quiz-library-home.mjs": "/shared/quiz-library-home.mjs?v=16a9f23fd2802023",
-    "/shared/quiz-library.mjs": "/shared/quiz-library.mjs?v=b5c5bc2173a3ab4c",
+    "/shared/quiz-library.mjs": "/shared/quiz-library.mjs?v=5ca1a31ff5029c44",
     "/shared/quiz-matching-model.mjs": "/shared/quiz-matching-model.mjs?v=a2a7332502e336eb",
     "/shared/quiz-matching-past-sources.mjs": "/shared/quiz-matching-past-sources.mjs?v=8652e9befd53ae2d",
     "/shared/quiz-matching-past.mjs": "/shared/quiz-matching-past.mjs?v=e3c1d2853a00ecfb",
@@ -319,7 +319,7 @@
     "/shared/quiz-phonetic-word-examples.mjs": "/shared/quiz-phonetic-word-examples.mjs?v=1038d2e10c24186e",
     "/shared/quiz-phonetic-word-review.mjs": "/shared/quiz-phonetic-word-review.mjs?v=128b59d169948d56",
     "/shared/quiz-practice-scope-reviewed.mjs": "/shared/quiz-practice-scope-reviewed.mjs?v=def49ab97e8bd8ea",
-    "/shared/quiz-practice-scope.mjs": "/shared/quiz-practice-scope.mjs?v=8718e541673f38aa",
+    "/shared/quiz-practice-scope.mjs": "/shared/quiz-practice-scope.mjs?v=ba35f0ba9798492d",
     "/shared/quiz-practice.js": "/shared/quiz-practice.js?v=77518ebb5499461d",
     "/shared/quiz-presentation-signature.mjs": "/shared/quiz-presentation-signature.mjs?v=2b3855f67c0daeb2",
     "/shared/quiz-publisher-textbook-reader.mjs": "/shared/quiz-publisher-textbook-reader.mjs?v=61a610de80457f94",
