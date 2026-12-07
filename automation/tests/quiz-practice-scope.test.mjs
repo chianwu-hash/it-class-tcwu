@@ -195,7 +195,7 @@ test('三段老師卷及自組卷都明示歷年參考',()=>{
  const third=reviewedPracticePapers.filter(p=>p.scope==='third');
  assert.equal(third.length,8);
  for(const paper of third){
-  assert.equal(paperPracticeScopeBasis(paper),'historical_reference');
+  assert.equal(paperPracticeScopeBasis(JSON.parse(JSON.stringify(paper))),'historical_reference');
   assert.equal(paperPracticeScopeBasis({...paper,generated:true}),'historical_reference');
  }
 });

@@ -5,7 +5,7 @@ const reviewed=new Map(reviewedPracticePapers.map(p=>[p.id,p]));
 function reviewedPaper(p){
  const fixed=reviewed.get(p.id),c=p.catalog;
  if(!fixed||p.generated||!c||p.version_id!==fixed.version_id||p.title!==fixed.title)return null;
- return Object.entries(fixed.catalog).every(([key,value])=>c[key]===value)?fixed:null;
+ return Object.entries(fixed.catalog).every(([key,value])=>JSON.stringify(c[key])===JSON.stringify(value))?fixed:null;
 }
 export const paperPracticeScopeBasis=p=>reviewedPaper(p)?.basis||(p.generated&&(reviewedCourseRule(p.catalog)?.grade===9||scopeRule(p.catalog)?.third)?'historical_reference':null);
 
