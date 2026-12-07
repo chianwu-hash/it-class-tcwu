@@ -1,5 +1,189 @@
 // Fixed-version presentation evidence; no question text, answers or student data.
 export const reviewedPracticePapers=[
+{
+ "id": "405ef7e9-4089-56e4-8ed9-5574763726c0",
+ "version_id": "07ca34f3-a7c8-5ef9-b87a-16f4fe112389",
+ "title": "九上自然｜三段考古選練（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "subject": "自然",
+  "publisher": "中正國中考古選練",
+  "school_stage": "junior_high",
+  "scope_status": "historical_reference",
+  "practice_scope": "third",
+  "units": {
+   "1": "113 上三段考古題選練",
+   "2": "114 上三段考古題選練"
+  },
+  "course_id": "115-1-g9-third-science",
+  "unit": "第1、2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-third-compose-20261207.md"
+},
+{
+ "id": "c8673d9a-fb32-52be-8bf0-9b587940af39",
+ "version_id": "53268294-097a-5f3d-a5e1-0505e8f5b55d",
+ "title": "九上自然｜三段考古選練（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "subject": "自然",
+  "publisher": "中正國中考古選練",
+  "school_stage": "junior_high",
+  "scope_status": "historical_reference",
+  "practice_scope": "third",
+  "units": {
+   "1": "113 上三段考古題選練",
+   "2": "114 上三段考古題選練"
+  },
+  "course_id": "115-1-g9-third-science",
+  "unit": "第1、2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-third-compose-20261207.md"
+},
+{
+ "id": "7265db06-8c13-57f7-9d1c-28e682eaafdc",
+ "version_id": "136b664f-faa3-5afd-aaab-d7cc22460b13",
+ "title": "九上數學｜三段考古選練（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "subject": "數學",
+  "publisher": "中正國中考古選練",
+  "school_stage": "junior_high",
+  "scope_status": "historical_reference",
+  "practice_scope": "third",
+  "units": {
+   "1": "113 上三段考古題選練",
+   "2": "114 上三段考古題選練"
+  },
+  "course_id": "115-1-g9-third-math",
+  "unit": "第1、2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-third-compose-20261207.md"
+},
+{
+ "id": "4dee1323-04f4-54aa-90c9-cd5b9d3afbbe",
+ "version_id": "22de317d-c25b-51f1-9c7b-2b74b634e958",
+ "title": "九上社會｜三段考古選練（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "subject": "社會",
+  "publisher": "中正國中考古選練",
+  "school_stage": "junior_high",
+  "scope_status": "historical_reference",
+  "practice_scope": "third",
+  "units": {
+   "1": "113 上三段考古題選練",
+   "2": "114 上三段考古題選練"
+  },
+  "course_id": "115-1-g9-third-social",
+  "unit": "第1、2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-third-compose-20261207.md"
+},
+{
+ "id": "9f8cd0ee-1e62-560e-b0cd-5f9c85523263",
+ "version_id": "8debfbc2-6cb5-5892-9593-ecf43c3d8978",
+ "title": "九上社會｜三段考古選練（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "subject": "社會",
+  "publisher": "中正國中考古選練",
+  "school_stage": "junior_high",
+  "scope_status": "historical_reference",
+  "practice_scope": "third",
+  "units": {
+   "1": "113 上三段考古題選練",
+   "2": "114 上三段考古題選練"
+  },
+  "course_id": "115-1-g9-third-social",
+  "unit": "第1、2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-third-compose-20261207.md"
+},
+{
+ "id": "02fd2af2-0c8e-56dc-9453-1427c2fb694b",
+ "version_id": "0dc7aa97-c2c4-5513-89d7-1ff0d877cd5f",
+ "title": "九上英語｜三段考古選練（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "subject": "英語",
+  "publisher": "中正國中考古選練",
+  "school_stage": "junior_high",
+  "scope_status": "historical_reference",
+  "practice_scope": "third",
+  "units": {
+   "1": "113 上三段考古題選練",
+   "2": "114 上三段考古題選練"
+  },
+  "course_id": "115-1-g9-third-english",
+  "unit": "第1、2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-third-compose-20261207.md"
+},
+{
+ "id": "53868c19-5a20-5468-a272-cf8c54ee6c03",
+ "version_id": "3e1bd22a-36c9-53b8-a287-10d93f25be03",
+ "title": "九上英語｜三段考古選練（20題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "subject": "英語",
+  "publisher": "中正國中考古選練",
+  "school_stage": "junior_high",
+  "scope_status": "historical_reference",
+  "practice_scope": "third",
+  "units": {
+   "1": "113 上三段考古題選練",
+   "2": "114 上三段考古題選練"
+  },
+  "course_id": "115-1-g9-third-english",
+  "unit": "第1、2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-third-compose-20261207.md"
+},
+{
+ "id": "20fabf21-bdc6-5bd3-86b9-1257211dc82d",
+ "version_id": "2af2d627-fb29-5528-805c-8002754abe07",
+ "title": "九上國文｜三段考古選練（10題）",
+ "catalog": {
+  "school_year": "115",
+  "volume": "9年級上學期",
+  "subject": "國文",
+  "publisher": "中正國中考古選練",
+  "school_stage": "junior_high",
+  "scope_status": "historical_reference",
+  "practice_scope": "third",
+  "units": {
+   "1": "113 上三段考古題選練",
+   "2": "114 上三段考古題選練"
+  },
+  "course_id": "115-1-g9-third-chinese",
+  "unit": "第1、2單元"
+ },
+ "scope": "third",
+ "basis": "historical_reference",
+ "evidence": "docs/development/quiz-g9-third-compose-20261207.md"
+},
  {
   "id": "0002018a-3d7a-3651-ce13-1696cea497eb",
   "version_id": "a7102d9e-6573-5691-a345-05ed13d891e2",

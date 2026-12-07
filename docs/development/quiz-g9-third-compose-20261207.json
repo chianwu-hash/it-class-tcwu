@@ -134,5 +134,8 @@
     }
   ],
   "exceptions": 145,
-  "status": "awaiting_formal_acceptance"
+  "status": "online",
+  "teacher_sample": 16,
+  "self_papers_verified": 5,
+  "post_release_readback": 290
 }
