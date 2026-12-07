@@ -7915,5 +7915,6 @@
     "tokenUsageNote": "監督器未提供完整 token 使用量，不以字數或估算冒充實測。",
     "browserRequestCount": null,
     "browserRequestNote": "未開 Network 域；只記實際成功的送答與資料交易，不推估網站內部請求。"
-  }
+  },
+  "receipt": "https://github.com/chianwu-hash/it-class-tcwu/pull/718#issuecomment-7485804338"
 }
