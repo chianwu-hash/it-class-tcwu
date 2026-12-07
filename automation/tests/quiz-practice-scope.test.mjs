@@ -49,7 +49,7 @@ test('考次收納不更改原學年度、開放狀態或整份卷，九年級�
  assert.equal(paperPracticeScope(p,{past:true}),'after');assert.deepEqual(p,original);
  assert.equal(paperPracticeScope({catalog:{exam:1}},{past:true}),'before');
  assert.equal(paperPracticeScope({catalog:{exam:3}},{past:true}),'unknown');
- assert.match(practiceScopeOptions(9)[0][1],/第2次段考/);assert.match(practiceScopeBadge('after',{past:true}),/依原卷範圍/);
+ assert.match(practiceScopeOptions(9)[0][1],/第3次段考/);assert.match(practiceScopeBadge('after',{past:true}),/依原卷範圍/);
 });
 
 test('三年級翰林英語及康軒社會的期末單元由正式課程 ID 對應',()=>{
@@ -177,6 +177,16 @@ test('九年級考古卷按段考次別篩選，第三次段考不混入前兩�
   for(const scope of scopes)assert.equal(matchesPracticeScope(classification,scope),scope==='all'||scope===expected);
  }
  assert.equal(practiceScopeBadge('third',{past:true,grade:9}),'第3次段考卷');
- assert.equal(practiceScopeOptions(9).some(([scope])=>scope==='third'),false);
+ assert.equal(practiceScopeOptions(9).some(([scope])=>scope==='third'),true);
  assert.equal(paperPracticeScope({grade:4,catalog:{exam:3}},{past:true}),'unknown');
+});
+
+test('九年級三段選練獨立分類，二段原課程保持原範圍',()=>{
+ const catalog={course_id:'115-1-g9-third-science',school_year:'115',grade:9,volume:'9年級上學期'};
+ assert.equal(unitPracticeScope(catalog,{id:1}),'third');
+ assert.equal(unitPracticeScope(catalog,{id:2}),'third');
+ assert.equal(unitPracticeScope(catalog,{id:3}),'unknown');
+ assert.equal(unitPracticeScope({...catalog,school_year:'114'},{id:1}),'unknown');
+ assert.equal(paperPracticeScope({generated:true,catalog,unit_ids:[1,2]}),'third');
+ assert.equal(matchesPracticeScope('after','third'),false);
 });

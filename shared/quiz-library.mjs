@@ -17,7 +17,7 @@ let currentSession = null, generation = 0, papers = [], busy = false, studentVie
 const el = id => document.getElementById(id);
 const pageGrade = quizPageGrade(location.pathname);
 const pageCourse = workshopCourse(pageGrade);
-let practiceScope='after';
+let practiceScope=pageGrade===9?'third':'after';
 el('grade-filter').value = String(pageGrade);
 const localContext = localPoolContext();
 const request = await createQuizRequest({ getSession: () => currentSession, local: Boolean(localContext), localStudent: localContext?.student });
@@ -252,7 +252,7 @@ function handleSession(session, {force=false}={}) {
   showLock(session?.user?'正在確認學生資格，請稍候…':'請使用名冊中的學生帳號登入後開始練習。');
   reloadAfter=false;focusPaperId=null;
   generation++; busy = false; papers = []; pastPapers=[];pastCatalogError=false;el('cloud-papers').replaceChildren(); el('cloud-status').textContent = '';
-  practiceScope='after';pastScope='all';
+  practiceScope=pageGrade===9?'third':'after';pastScope='all';
   studentView=false;el('my-papers').replaceChildren();clearPastPapers();ownSection.hidden=true;ownSection.dataset.enabled='false';continueBox.hidden=true;continueBox.replaceChildren();activeView=same?activeView:viewFromHash();el('subject-filter').value='';applyView();
   wrongQuestions.reset();
   composer?.reset();
