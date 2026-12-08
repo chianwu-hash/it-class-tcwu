@@ -1,0 +1,645 @@
+@import url('./week11.css?v=20261110');
+@import url('./week11-infographic.css?v=20261111');
+
+/* 第 15 週專屬樣式：針對國小三年級優化視覺層級、一步一卡與操作圖解 */
+.card-amber { --border: #fde68a; --light: #fffbeb; --deep: #92400e; }
+
+.section-links {
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.section-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 999px;
+    background: #0284c7;
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 900;
+    flex-shrink: 0;
+}
+
+/* 本週主線進度小幫手（純當堂視覺勾選，不寫入正式進度） */
+.mission-tracker {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 0 0 22px;
+    padding: 16px 20px;
+    border-radius: 20px;
+    border: 2px solid #bae6fd;
+    background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 100%);
+    box-shadow: 0 6px 18px rgba(14, 116, 144, 0.08);
+}
+
+.mission-tracker-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.mission-tracker-title {
+    font-size: 1.1rem;
+    font-weight: 900;
+    color: #0c4a6e;
+}
+
+.mission-tracker-count {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: #e0f2fe;
+    color: #0369a1;
+    font-size: 0.95rem;
+    font-weight: 900;
+}
+
+.mission-tracker-count.all-done {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.mission-tracker-bar {
+    flex: 1 1 200px;
+    max-width: 320px;
+    height: 14px;
+    border-radius: 999px;
+    background: #e2e8f0;
+    overflow: hidden;
+}
+
+.mission-tracker-fill {
+    width: 0%;
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #0ea5e9, #10b981);
+    transition: width 0.25s ease;
+}
+
+.mission-tracker-note {
+    width: 100%;
+    margin: 0;
+    font-size: 0.9rem;
+    color: #475569;
+}
+
+/* 任務引導前言 */
+.card .mission-lead {
+    margin: 0 0 18px;
+    padding: 12px 16px;
+    border-radius: 14px;
+    background: var(--light, #f0f9ff);
+    border: 2px dashed var(--border, #bae6fd);
+    color: #1e293b;
+    font-size: 1.08rem;
+    font-weight: 700;
+    line-height: 1.65;
+}
+
+/* 一步一卡：徹底取代會把子元素橫排擠碎的舊 .steps 樣式 */
+.step-cards {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 18px;
+}
+
+.step-card {
+    display: block;
+    padding: 20px 22px;
+    border-radius: 20px;
+    border: 2px solid var(--border, #bae6fd);
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.step-card.is-done {
+    border-color: #86efac;
+    background: #f0fdf4;
+}
+
+.step-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.step-card-title-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.step-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 38px;
+    height: 38px;
+    padding: 0 10px;
+    border-radius: 12px;
+    background: var(--deep, #0369a1);
+    color: #ffffff;
+    font-size: 1.05rem;
+    font-weight: 900;
+    flex-shrink: 0;
+}
+
+.step-card.is-done .step-badge {
+    background: #15803d;
+}
+
+.step-card h3 {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 900;
+    color: #0f172a;
+    line-height: 1.35;
+}
+
+.step-check-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 40px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 2px solid #cbd5e1;
+    background: #f8fafc;
+    color: #334155;
+    font-size: 0.95rem;
+    font-weight: 800;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.step-check-btn:hover {
+    border-color: #16a34a;
+    background: #f0fdf4;
+    color: #166534;
+}
+
+.step-check-btn[aria-pressed="true"] {
+    border-color: #16a34a;
+    background: #16a34a;
+    color: #ffffff;
+}
+
+.step-card-body {
+    display: grid;
+    gap: 14px;
+    font-size: 1.12rem;
+    line-height: 1.75;
+    color: #1e293b;
+}
+
+.step-card-body p {
+    margin: 0;
+}
+
+/* 操作路徑徽章列（例如：按右鍵 -> 新增 -> 資料夾） */
+.action-path {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: #f8fafc;
+    border: 1.5px solid #e2e8f0;
+}
+
+.action-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 10px;
+    background: #ffffff;
+    border: 2px solid #93c5fd;
+    color: #0c4a6e;
+    font-size: 1rem;
+    font-weight: 900;
+    box-shadow: 0 2px 0 #dbeafe;
+}
+
+.action-chip.chip-teal {
+    border-color: #5eead4;
+    color: #115e59;
+    box-shadow: 0 2px 0 #ccfbf1;
+}
+
+.action-chip.chip-amber {
+    border-color: #fcd34d;
+    color: #92400e;
+    box-shadow: 0 2px 0 #fef3c7;
+}
+
+.action-chip.chip-strong {
+    background: #fef9c3;
+    border-color: #eab308;
+    color: #713f12;
+}
+
+.path-arrow {
+    color: #64748b;
+    font-weight: 900;
+    font-size: 1rem;
+}
+
+/* 三張月曆桌布下載卡 */
+.wallpaper-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.wallpaper-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    padding: 16px 14px;
+    border-radius: 18px;
+    border: 2px solid #bae6fd;
+    background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%);
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.wallpaper-card.is-clicked {
+    border-color: #86efac;
+    background: linear-gradient(180deg, #f0fdf4 0%, #ffffff 100%);
+}
+
+.wallpaper-month {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 4px 14px;
+    border-radius: 999px;
+    background: #e0f2fe;
+    color: #0369a1;
+    font-size: 1.15rem;
+    font-weight: 900;
+}
+
+.wallpaper-card.is-clicked .wallpaper-month {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.wallpaper-card .action {
+    width: 100%;
+    justify-content: center;
+    margin: 0;
+    font-size: 1.05rem;
+    padding: 10px 14px;
+}
+
+.wallpaper-status {
+    min-height: 22px;
+    font-size: 0.9rem;
+    font-weight: 800;
+    color: #64748b;
+}
+
+.wallpaper-card.is-clicked .wallpaper-status {
+    color: #15803d;
+}
+
+.step-card-body .secondary-source {
+    margin: 0;
+    font-size: 0.96rem;
+    color: #475569;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: #f8fafc;
+}
+
+/* 迷你 Windows 視覺示意圖卡（幫助三年級看懂畫面變化） */
+.visual-demo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 16px;
+    border-radius: 16px;
+    border: 2px solid #e2e8f0;
+    background: #f8fafc;
+}
+
+.demo-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    min-width: 130px;
+    padding: 12px 16px;
+    border-radius: 14px;
+    background: #ffffff;
+    border: 2px solid #cbd5e1;
+    text-align: center;
+}
+
+.demo-box.highlight {
+    border-color: #0ea5e9;
+    background: #f0f9ff;
+    box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.14);
+}
+
+.demo-box.done-box {
+    border-color: #10b981;
+    background: #ecfdf5;
+}
+
+.demo-icon {
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.demo-icon.folder-yellow { color: #f59e0b; }
+.demo-icon.img-blue { color: #0284c7; }
+.demo-icon.cloud-green { color: #16a34a; }
+
+.demo-name {
+    font-size: 1rem;
+    font-weight: 900;
+    color: #0f172a;
+}
+
+.demo-name.selected-name {
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: #dbeafe;
+    color: #1d4ed8;
+    border: 1.5px solid #60a5fa;
+}
+
+.demo-sub {
+    font-size: 0.85rem;
+    color: #64748b;
+    font-weight: 700;
+}
+
+.demo-arrow {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    color: #ea580c;
+    font-weight: 900;
+    font-size: 0.92rem;
+}
+
+.demo-arrow i {
+    font-size: 1.4rem;
+}
+
+/* 三張改名成果展示 */
+.rename-result-title {
+    width: 100%;
+    text-align: center;
+    font-weight: 900;
+    color: #0f766e;
+}
+
+.rename-result-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.file-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border-radius: 12px;
+    background: #ffffff;
+    border: 2px solid #5eead4;
+    font-size: 1.05rem;
+    font-weight: 900;
+    color: #0f172a;
+}
+
+.file-pill i {
+    color: #0d9488;
+}
+
+.file-pill i.folder-yellow {
+    color: #f59e0b;
+}
+
+/* 雙視窗並排拖曳示意（任務三） */
+.split-window-demo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    border-radius: 16px;
+    border: 2px solid #fde68a;
+    background: #fffdf5;
+}
+
+.mini-window {
+    border-radius: 14px;
+    border: 2px solid #cbd5e1;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.mini-window-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: #f1f5f9;
+    border-bottom: 1.5px solid #e2e8f0;
+    font-size: 0.92rem;
+    font-weight: 900;
+    color: #334155;
+}
+
+.mini-window-body {
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+}
+
+.drop-zone-box {
+    width: 100%;
+    padding: 14px 10px;
+    border-radius: 12px;
+    border: 2px dashed #38bdf8;
+    background: #f0f9ff;
+    color: #0369a1;
+    font-weight: 900;
+    font-size: 0.98rem;
+}
+
+/* 提醒框與替代方法 */
+.kid-tip {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 2px solid #fcd34d;
+    background: #fffbeb;
+    color: #78350f;
+    font-size: 1.02rem;
+    line-height: 1.65;
+}
+
+.kid-tip i {
+    font-size: 1.25rem;
+    color: #d97706;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.alt-method {
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: #f0fdfa;
+    border: 1.5px solid #99f6e4;
+    font-size: 1rem;
+    color: #134e4a;
+}
+
+.alt-method strong {
+    color: #0f766e;
+}
+
+/* 課本頁碼清爽標籤（不干擾學生閱讀） */
+.step-meta {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 2px;
+}
+
+.book-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: #f1f5f9;
+    color: #64748b;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/* 快手任務三欄排版 */
+.quick-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.quick-grid article {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 18px;
+    border-radius: 18px;
+    border: 2px solid var(--border, #bae6fd);
+    background: var(--light, #f0f9ff);
+}
+
+.quick-grid article h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 900;
+    color: #0c4a6e;
+}
+
+.quick-grid article p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.quick-actions {
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 6px;
+}
+
+.quick-actions .action {
+    margin: 0;
+}
+
+figure { margin: 12px 0; }
+figcaption { margin-top: 8px; color: #475569; font-size: 1rem; font-weight: 700; }
+
+.offline-preview { margin-top: 24px; }
+.offline-preview summary { cursor: pointer; font-weight: 900; }
+.offline-preview pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+@media (max-width: 820px) {
+    .wallpaper-grid,
+    .quick-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .split-window-demo {
+        grid-template-columns: 1fr;
+    }
+
+    .split-window-demo .demo-arrow i {
+        transform: rotate(90deg);
+    }
+}
+
+@media (max-width: 640px) {
+    .step-card {
+        padding: 16px;
+    }
+
+    .step-card h3 {
+        font-size: 1.16rem;
+    }
+
+    .step-card-body {
+        font-size: 1.04rem;
+    }
+
+    .step-check-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
