@@ -7,60 +7,361 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-  <link rel="stylesheet" href="week14.css?v=20261201">
+  <link rel="stylesheet" href="week15.css?v=20261208">
   <link rel="stylesheet" href="../../shared/image-lightbox.css?v=20261111">
 </head>
 <body>
   <a class="skip-link" href="#main">跳到本週任務</a>
-  <script src="navbar.js?v=20261203-week15"></script>
-  <header class="hero"><div class="page-width">
-    <span class="badge">三年級｜第 15 週</span>
-    <h1>幫桌布取個好找的名字</h1>
-    <p>把三張月曆桌布收進同一個資料夾。老師點一個月份，你找得到那張圖嗎？</p>
-    <i class="fa-solid fa-folder-open hero-icon" aria-hidden="true"></i>
-  </div></header>
+  <script src="navbar.js?v=20261208"></script>
+
+  <header class="hero">
+    <div class="page-width">
+      <span class="badge"><i class="fa-solid fa-star" aria-hidden="true"></i> 三年級｜第 15 週</span>
+      <h1>幫桌布取個好找的名字</h1>
+      <p>把三張月曆桌布收進同一個資料夾，用月份取名字。老師點一個月份，你能馬上找出來嗎？</p>
+      <i class="fa-solid fa-folder-open hero-icon" aria-hidden="true"></i>
+    </div>
+  </header>
+
   <main id="main" class="page-width">
     <nav class="section-links" aria-label="本週任務導覽">
-      <a href="#folder">新增資料夾</a><a href="#move">搬移與改名</a><a href="#cloud">加碼上傳</a><a href="#fast">快手任務</a>
+      <a href="#folder"><span class="nav-step-num" aria-hidden="true">1</span>準備資料夾</a>
+      <a href="#move"><span class="nav-step-num" aria-hidden="true">2</span>搬移與改名</a>
+      <a href="#cloud"><span class="nav-step-num" aria-hidden="true">3</span>加碼存雲端</a>
+      <a href="#fast"><span class="nav-step-num" aria-hidden="true">4</span>快手任務</a>
     </nav>
+
+    <div class="mission-tracker" role="region" aria-label="本週主線任務進度">
+      <div class="mission-tracker-info">
+        <span class="mission-tracker-title"><i class="fa-solid fa-flag-checkered" aria-hidden="true"></i> 主線任務進度</span>
+        <span id="mission-count" class="mission-tracker-count" role="status" aria-live="polite">已完成 0 / 6 步</span>
+      </div>
+      <div class="mission-tracker-bar" aria-hidden="true">
+        <div id="mission-fill" class="mission-tracker-fill"></div>
+      </div>
+      <p class="mission-tracker-note">每做完一步，可以按每步的「我做完了」做記號，幫自己記住做到哪裡！（僅供課堂對照，不會記錄成績）</p>
+    </div>
+
     <section class="card card-sky">
-      <div class="card-heading"><span class="icon" aria-hidden="true">▧</span><h2>本週操作圖卡</h2></div>
-      <div class="card-body"><figure><a class="infographic-link" href="https://res.cloudinary.com/dmqmjfqng/image/upload/v1796267488/it-class-tcwu/grade3/115-1/week15/week15-infographic.webp" data-image-lightbox aria-haspopup="dialog" aria-label="放大本週操作圖卡"><img src="https://res.cloudinary.com/dmqmjfqng/image/upload/v1796267488/it-class-tcwu/grade3/115-1/week15/week15-infographic.webp" width="1920" height="1080" alt="新增資料夾，拖入桌布並重新命名。加碼把同一張圖拖曳上傳到雲端。"></a><figcaption>點圖可以放大。這次請用圖片上的月份當檔名。</figcaption></figure></div>
-    </section>
-    <section id="folder" class="card card-sky">
-      <div class="card-heading"><span class="icon"><i class="fa-solid fa-folder-plus" aria-hidden="true"></i></span><h2>幫桌布準備一個資料夾</h2></div>
-      <div class="card-body"><ol class="steps">
-        <li><strong>下載三張月曆桌布。</strong>教室電腦已還原，請從<a class="text-link" href="https://www.dora-world.com.tw/download.php" target="_blank" rel="noopener noreferrer">哆啦A夢台灣官網桌布下載區</a>選 2026 年的電腦版，也可以逐一點下面三個按鈕。每個月份各存一張到「下載」。
-          <div class="download-row"><a class="action" href="https://www.dora-world.com.tw/download.php?file=upload/2026_12_02_1530491.jpg" target="_blank" rel="noopener noreferrer">下載 12 月桌布</a> <a class="action" href="https://www.dora-world.com.tw/download.php?file=upload/2026_10_30_1402271.jpg" target="_blank" rel="noopener noreferrer">下載 11 月桌布</a> <a class="action" href="https://www.dora-world.com.tw/download.php?file=upload/2026_09_30_1116371.jpg" target="_blank" rel="noopener noreferrer">下載 10 月桌布</a></div><p class="book-ref">電腦課本第 74–76 頁：辨認、開啟圖檔；第 83–84 頁：找檔案。瀏覽器下載為老師補充。</p></li>
-        <li>在「下載」的空白處按右鍵，選「新增」→「資料夾」。直接按 Enter，保留系統給的預設名稱。<p class="book-ref">第 81–82 頁：新增資料夾和子資料夾。</p></li>
-        <li>對剛新增的資料夾按右鍵，選「重新命名」，改成「桌布」，按 Enter。<p class="book-ref">第 89 頁示範檔案更名，資料夾也可以這樣改名。</p></li>
-      </ol></div>
-    </section>
-    <section id="move" class="card card-teal">
-      <div class="card-heading"><span class="icon"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span><h2>搬進圖片，再改檔名</h2></div>
-      <div class="card-body"><ol class="steps">
-        <li><strong>拖進資料夾。</strong>在「下載」中，把三張圖片一張一張搬進去：用滑鼠左鍵按住圖檔，拖到「桌布」資料夾圖示上，等資料夾反白再放開。也可以對圖片按「剪下」，打開資料夾再按「貼上」。<p class="book-ref">第 89 頁：拖曳搬移；第 88 頁：剪下搬移。</p></li>
-        <li><strong>依月份改名。</strong>打開「桌布」資料夾，點兩下第一張圖，看月曆上的月份，再關閉看圖視窗。對剛才那張圖按右鍵 →「重新命名」。例如圖上是 12 月，就在反白處輸入「12月」，按 Enter。另兩張也照圖上的月份改名，最後應有「12月」、「11月」、「10月」三個檔案。看得到 .jpg 等副檔名時，保留它；若跳出變更副檔名的提示，按「否」再請老師協助。<p class="book-ref">第 74 頁：主檔名與副檔名；第 89 頁：重新命名。</p></li>
-        <li><strong>從頭找一次。</strong>關掉看圖和檔案總管視窗，再打開檔案總管，走一遍「下載 → 桌布」。聽老師指定一個月份，依檔名打開那張圖，確認月曆月份相符。<p class="book-ref">第 76 頁：開啟檔案；第 83–84、94 頁：沿路徑找圖片。</p></li>
-      </ol></div>
-    </section>
-    <section id="cloud" class="card card-amber">
-      <div class="card-heading"><span class="icon"><i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i></span><h2>加碼｜把桌布存到雲端</h2></div>
-      <div class="card-body"><p class="lead">本機圖片找回來了嗎？已登入學校帳號的同學可以跟著做。</p><ol class="steps">
-        <li><a class="text-link" href="https://drive.google.com/drive/my-drive" target="_blank" rel="noopener noreferrer">開啟我的雲端硬碟</a>，點右上角頭像，確認是自己的學校帳號。<p class="book-ref">第 79 頁：認識雲端硬碟。Google 帳號與上傳操作為老師補充。</p></li>
-        <li>把兩個視窗並排。左邊用檔案總管打開「桌布」，右邊顯示「我的雲端硬碟」。<p class="book-ref">第 85–86 頁：排列視窗。</p></li>
-        <li>從三張中選一張，例如「12月」。按住左邊的圖檔，拖到右邊檔案清單的空白處，看到上傳提示再放開。也可以按「新增」→「檔案上傳」，選取同一張圖後按「開啟」。<p class="book-ref">第 89 頁：本機拖曳。拖到瀏覽器上傳是延伸操作。</p></li>
-        <li>等上傳完成，在雲端打開同名圖片，再回左邊確認原圖還在。使用共用電腦的同學，下課前記得登出。<p class="book-ref">第 95 頁：保存第二份檔案。課本用隨身碟，本週用雲端硬碟。</p></li>
-      </ol></div>
-    </section>
-    <section id="fast" class="card card-sky">
-      <div class="card-heading"><span class="icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></span><h2>快手任務｜完成本機檢核後選一項</h2></div>
-      <div class="card-body quick-grid">
-        <article><h3>中英打六關</h3><p>本週練〈狐狸的故事〉與 My School Bag，六關由短到長，從本週已保存的進度繼續。</p><p class="book-ref">第 106 頁：英文模式；第 119–122 頁：注音與選字。</p><a class="action" href="#typing">開始第 15 週六關</a></article>
-        <article><h3>中英打基礎</h3><p>想練選字或指法？選一項接著練。</p><p class="book-ref">第 119–122 頁：注音選字；第 102–103 頁：英打指法。</p><a class="action" href="zhuyin-foundation.html">中打基礎</a> <a class="action" href="typing-foundation.html">英打基礎</a></article>
-        <article><h3>考前練功坊</h3><p>選一科已教過的單元，練一題。答錯時看看解析，再想一次。</p><p class="book-ref">校本各科題庫，無對應電腦課本頁碼。</p><a class="action" href="quiz-library.html">前往考前練功坊</a></article>
+      <div class="card-heading"><span class="icon"><i class="fa-solid fa-map" aria-hidden="true"></i></span><h2>先看懂今天要做什麼</h2></div>
+      <div class="card-body">
+        <figure>
+          <a class="infographic-link" href="https://res.cloudinary.com/dmqmjfqng/image/upload/v1796267488/it-class-tcwu/grade3/115-1/week15/week15-infographic.webp" data-image-lightbox aria-haspopup="dialog" aria-label="放大本週操作圖卡">
+            <img src="https://res.cloudinary.com/dmqmjfqng/image/upload/v1796267488/it-class-tcwu/grade3/115-1/week15/week15-infographic.webp" width="1920" height="1080" alt="新增「桌布」資料夾，拖入三張桌布並依月份改名；加碼把整個「桌布」資料夾拖曳上傳到雲端。">
+          </a>
+          <figcaption>點圖片可以放大看清楚！今天要用圖片上的「月份」當檔名；加碼步驟請把整個「桌布」資料夾一起拖到雲端喔！</figcaption>
+        </figure>
       </div>
     </section>
+
+    <section id="folder" class="card card-sky">
+      <div class="card-heading"><span class="icon"><i class="fa-solid fa-folder-plus" aria-hidden="true"></i></span><h2>任務一｜幫桌布準備一個資料夾</h2></div>
+      <div class="card-body">
+        <p class="mission-lead">教室電腦重新開機後已還原，我們先重新下載三張桌布，再幫它們蓋一個新家！</p>
+        <ol class="step-cards">
+          <li class="step-card" data-main-step="1">
+            <div class="step-card-header">
+              <div class="step-card-title-group">
+                <span class="step-badge">步驟 1</span>
+                <h3>下載三張月曆桌布到「下載」</h3>
+              </div>
+              <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
+            </div>
+            <div class="step-card-body">
+              <p>請依序點下面三顆按鈕，把 12 月、11 月、10 月的桌布各存一張到「下載」資料夾。</p>
+              <div class="wallpaper-grid">
+                <div class="wallpaper-card" data-wallpaper-card>
+                  <span class="wallpaper-month"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 12 月</span>
+                  <a class="action" data-wallpaper-btn href="https://www.dora-world.com.tw/download.php?file=upload/2026_12_02_1530491.jpg" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-download" aria-hidden="true"></i> 下載 12 月桌布</a>
+                  <span class="wallpaper-status" data-wallpaper-status>還沒點過</span>
+                </div>
+                <div class="wallpaper-card" data-wallpaper-card>
+                  <span class="wallpaper-month"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 11 月</span>
+                  <a class="action" data-wallpaper-btn href="https://www.dora-world.com.tw/download.php?file=upload/2026_10_30_1402271.jpg" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-download" aria-hidden="true"></i> 下載 11 月桌布</a>
+                  <span class="wallpaper-status" data-wallpaper-status>還沒點過</span>
+                </div>
+                <div class="wallpaper-card" data-wallpaper-card>
+                  <span class="wallpaper-month"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 10 月</span>
+                  <a class="action" data-wallpaper-btn href="https://www.dora-world.com.tw/download.php?file=upload/2026_09_30_1116371.jpg" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-download" aria-hidden="true"></i> 下載 10 月桌布</a>
+                  <span class="wallpaper-status" data-wallpaper-status>還沒點過</span>
+                </div>
+              </div>
+              <p class="secondary-source"><i class="fa-solid fa-globe" aria-hidden="true"></i> 也可以到 <a class="text-link" href="https://www.dora-world.com.tw/download.php" target="_blank" rel="noopener noreferrer">哆啦A夢台灣官網桌布下載區</a>，自己選 2026 年的電腦版月曆下載。</p>
+              <div class="step-meta"><span class="book-chip"><i class="fa-solid fa-book-open" aria-hidden="true"></i> 課本 p.74–76、83–84</span></div>
+            </div>
+          </li>
+
+          <li class="step-card" data-main-step="2">
+            <div class="step-card-header">
+              <div class="step-card-title-group">
+                <span class="step-badge">步驟 2</span>
+                <h3>在「下載」裡新增一個資料夾</h3>
+              </div>
+              <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
+            </div>
+            <div class="step-card-body">
+              <p>打開檔案總管的「下載」，照著下面的順序點：</p>
+              <div class="action-path" role="group" aria-label="操作順序：在空白處按右鍵，選新增，選資料夾，直接按 Enter">
+                <span class="action-chip"><i class="fa-solid fa-computer-mouse" aria-hidden="true"></i> 空白處按右鍵</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip">新增</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip"><i class="fa-solid fa-folder" aria-hidden="true"></i> 資料夾</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip">直接按 <kbd>Enter</kbd></span>
+              </div>
+              <p>先保留系統給的預設名稱（新增資料夾），下一步我們再來幫它改名。</p>
+              <div class="step-meta"><span class="book-chip"><i class="fa-solid fa-book-open" aria-hidden="true"></i> 課本 p.81–82</span></div>
+            </div>
+          </li>
+
+          <li class="step-card" data-main-step="3">
+            <div class="step-card-header">
+              <div class="step-card-title-group">
+                <span class="step-badge">步驟 3</span>
+                <h3>把資料夾改名成「桌布」</h3>
+              </div>
+              <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
+            </div>
+            <div class="step-card-body">
+              <div class="action-path" role="group" aria-label="操作順序：對資料夾按右鍵，選重新命名，輸入桌布，按 Enter">
+                <span class="action-chip"><i class="fa-solid fa-folder" aria-hidden="true"></i> 對新資料夾按右鍵</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip">重新命名</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip chip-strong">輸入「桌布」</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip">按 <kbd>Enter</kbd></span>
+              </div>
+              <div class="visual-demo" role="img" aria-label="改名前後示意：新增資料夾變成桌布資料夾">
+                <div class="demo-box">
+                  <i class="fa-solid fa-folder demo-icon folder-yellow" aria-hidden="true"></i>
+                  <span class="demo-name">新增資料夾</span>
+                  <span class="demo-sub">原本的名稱</span>
+                </div>
+                <div class="demo-arrow">
+                  <i class="fa-solid fa-right-long" aria-hidden="true"></i>
+                  <span>重新命名</span>
+                </div>
+                <div class="demo-box done-box">
+                  <i class="fa-solid fa-folder-open demo-icon folder-yellow" aria-hidden="true"></i>
+                  <span class="demo-name selected-name">桌布</span>
+                  <span class="demo-sub">改名完成！</span>
+                </div>
+              </div>
+              <div class="step-meta"><span class="book-chip"><i class="fa-solid fa-book-open" aria-hidden="true"></i> 課本 p.89</span></div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="move" class="card card-teal">
+      <div class="card-heading"><span class="icon"><i class="fa-solid fa-arrow-right-arrow-left" aria-hidden="true"></i></span><h2>任務二｜搬進圖片，再改檔名</h2></div>
+      <div class="card-body">
+        <p class="mission-lead">把三張桌布都收進「桌布」資料夾，再用圖片上的月份當檔名，以後一眼就找得到！</p>
+        <ol class="step-cards">
+          <li class="step-card" data-main-step="4">
+            <div class="step-card-header">
+              <div class="step-card-title-group">
+                <span class="step-badge">步驟 4</span>
+                <h3>把三張圖片搬進「桌布」資料夾</h3>
+              </div>
+              <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
+            </div>
+            <div class="step-card-body">
+              <p>在「下載」裡，把三張桌布<strong>一張一張</strong>收進去：用滑鼠左鍵按住圖檔，拖到「桌布」資料夾上，<strong>等資料夾反白發亮再放開</strong>。</p>
+              <div class="visual-demo" role="img" aria-label="拖曳示意：把三張桌布圖檔拖進反白的桌布資料夾">
+                <div class="demo-box">
+                  <i class="fa-solid fa-image demo-icon img-blue" aria-hidden="true"></i>
+                  <span class="demo-name">3 張月曆圖片</span>
+                  <span class="demo-sub">滑鼠左鍵按住不放</span>
+                </div>
+                <div class="demo-arrow">
+                  <i class="fa-solid fa-right-long" aria-hidden="true"></i>
+                  <span>拖進去！</span>
+                </div>
+                <div class="demo-box highlight">
+                  <i class="fa-solid fa-folder demo-icon folder-yellow" aria-hidden="true"></i>
+                  <span class="demo-name">桌布</span>
+                  <span class="demo-sub">反白時放開滑鼠</span>
+                </div>
+              </div>
+              <div class="alt-method">
+                <strong>另一種方法也可以：</strong>對圖片按右鍵選「剪下」➜ 打開「桌布」資料夾 ➜ 在空白處按右鍵選「貼上」。
+              </div>
+              <div class="step-meta"><span class="book-chip"><i class="fa-solid fa-book-open" aria-hidden="true"></i> 課本 p.88–89</span></div>
+            </div>
+          </li>
+
+          <li class="step-card" data-main-step="5">
+            <div class="step-card-header">
+              <div class="step-card-title-group">
+                <span class="step-badge">步驟 5</span>
+                <h3>打開看月份，再幫圖片改檔名</h3>
+              </div>
+              <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
+            </div>
+            <div class="step-card-body">
+              <p>打開「桌布」資料夾，三張圖片都照這個節奏改名：</p>
+              <div class="action-path" role="group" aria-label="改名步驟：點兩下看月份，關掉圖片視窗，按右鍵重新命名，輸入圖上的月份，按 Enter">
+                <span class="action-chip chip-teal">① 點兩下看月份</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip chip-teal">② 關閉看圖視窗</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip chip-teal">③ 右鍵 → 重新命名</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip chip-strong">打圖上的月份（例如 12月）按 <kbd>Enter</kbd></span>
+              </div>
+              <div class="visual-demo" role="img" aria-label="改名完成後，桌布資料夾裡會有 12月、11月、10月 三個檔案">
+                <div class="rename-result-title">改名完成後，「桌布」資料夾裡會有這三個檔案：</div>
+                <div class="rename-result-row">
+                  <span class="file-pill"><i class="fa-solid fa-image" aria-hidden="true"></i> 12月</span>
+                  <span class="file-pill"><i class="fa-solid fa-image" aria-hidden="true"></i> 11月</span>
+                  <span class="file-pill"><i class="fa-solid fa-image" aria-hidden="true"></i> 10月</span>
+                </div>
+              </div>
+              <div class="kid-tip" role="note">
+                <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+                <div><strong>小心副檔名！</strong>改名時只修改反白的字。如果看得到 <code>.jpg</code>，請保留它不要刪掉；若跳出「變更副檔名」的提示，請按<strong>「否」</strong>再舉手請老師幫忙。</div>
+              </div>
+              <div class="step-meta"><span class="book-chip"><i class="fa-solid fa-book-open" aria-hidden="true"></i> 課本 p.74、89</span></div>
+            </div>
+          </li>
+
+          <li class="step-card" data-main-step="6">
+            <div class="step-card-header">
+              <div class="step-card-title-group">
+                <span class="step-badge">步驟 6</span>
+                <h3>關掉視窗，從頭找一次給老師看！</h3>
+              </div>
+              <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
+            </div>
+            <div class="step-card-body">
+              <p>先關掉看圖視窗和檔案總管，再自己走一遍路徑，聽老師指定一個月份，打開圖片核對看看！</p>
+              <div class="action-path" role="group" aria-label="從頭找圖路徑：關閉視窗，打開檔案總管，點下載，打開桌布，依月份打開圖片">
+                <span class="action-chip chip-teal"><i class="fa-solid fa-xmark" aria-hidden="true"></i> 關閉視窗</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip chip-teal"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> 打開檔案總管</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip chip-teal">下載</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip chip-teal">桌布</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip chip-strong"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> 打開老師點的月份</span>
+              </div>
+              <div class="step-meta"><span class="book-chip"><i class="fa-solid fa-book-open" aria-hidden="true"></i> 課本 p.76、83–84、94</span></div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="cloud" class="card card-amber">
+      <div class="card-heading"><span class="icon"><i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i></span><h2>任務三｜加碼：把「桌布」資料夾存到 Google 雲端</h2></div>
+      <div class="card-body">
+        <p class="mission-lead">本機的圖片都找回來了嗎？已經登入學校 Google 帳號的同學，可以把整個「桌布」資料夾一次備份到雲端！</p>
+        <ol class="step-cards">
+          <li class="step-card">
+            <div class="step-card-header">
+              <div class="step-card-title-group">
+                <span class="step-badge">加碼 1</span>
+                <h3>打開「我的雲端硬碟」，確認是自己的帳號</h3>
+              </div>
+            </div>
+            <div class="step-card-body">
+              <p>點下面的按鈕開啟雲端硬碟，再點右上角頭像，確認是<strong>自己的學校帳號</strong>。</p>
+              <div>
+                <a class="action" href="https://drive.google.com/drive/my-drive" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-google-drive" aria-hidden="true"></i> 開啟我的雲端硬碟</a>
+              </div>
+              <div class="step-meta"><span class="book-chip"><i class="fa-solid fa-book-open" aria-hidden="true"></i> 課本 p.79</span></div>
+            </div>
+          </li>
+
+          <li class="step-card">
+            <div class="step-card-header">
+              <div class="step-card-title-group">
+                <span class="step-badge">加碼 2</span>
+                <h3>兩個視窗並排，把整個「桌布」資料夾拖到雲端</h3>
+              </div>
+            </div>
+            <div class="step-card-body">
+              <p>左邊放檔案總管的「下載」（看得到「桌布」資料夾），右邊放瀏覽器的「我的雲端硬碟」。用滑鼠左鍵按住<strong>整個「桌布」資料夾</strong>，拖到右邊空白處，看到上傳提示再放開！</p>
+              <div class="split-window-demo" role="img" aria-label="雙視窗並排拖曳示意：從左邊下載資料夾把整個桌布資料夾拖到右邊我的雲端硬碟">
+                <div class="mini-window">
+                  <div class="mini-window-bar"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> 左邊：下載</div>
+                  <div class="mini-window-body">
+                    <span class="file-pill"><i class="fa-solid fa-folder folder-yellow" aria-hidden="true"></i> 桌布</span>
+                    <span class="demo-sub">按住整個資料夾往右拖</span>
+                  </div>
+                </div>
+                <div class="demo-arrow">
+                  <i class="fa-solid fa-right-long" aria-hidden="true"></i>
+                  <span>整包拖曳上傳</span>
+                </div>
+                <div class="mini-window">
+                  <div class="mini-window-bar"><i class="fa-solid fa-cloud" aria-hidden="true"></i> 右邊：我的雲端硬碟</div>
+                  <div class="mini-window-body">
+                    <div class="drop-zone-box">看到上傳提示就放開！</div>
+                  </div>
+                </div>
+              </div>
+              <div class="alt-method">
+                <strong>也可以用按鈕上傳：</strong>在雲端硬碟按「新增」➜「資料夾上傳」➜ 選「桌布」資料夾 ➜ 按「上傳」。
+              </div>
+              <div class="step-meta"><span class="book-chip"><i class="fa-solid fa-book-open" aria-hidden="true"></i> 課本 p.85–86、89</span></div>
+            </div>
+          </li>
+
+          <li class="step-card">
+            <div class="step-card-header">
+              <div class="step-card-title-group">
+                <span class="step-badge">加碼 3</span>
+                <h3>檢查兩邊都有「桌布」資料夾，下課記得登出</h3>
+              </div>
+            </div>
+            <div class="step-card-body">
+              <p>等上傳完成後，在雲端硬碟打開「桌布」資料夾，確認 12月、11月、10月 三張圖都在，再回左邊確認電腦裡的「桌布」資料夾也還在，讓老師看到就完成囉！</p>
+              <div class="kid-tip" role="note">
+                <i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i>
+                <div><strong>共用電腦提醒：</strong>下課前，請記得登出自己的 Google 帳號喔！</div>
+              </div>
+              <div class="step-meta"><span class="book-chip"><i class="fa-solid fa-book-open" aria-hidden="true"></i> 課本 p.95</span></div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="fast" class="card card-sky">
+      <div class="card-heading"><span class="icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></span><h2>快手任務｜完成本機檢核後選一項</h2></div>
+      <div class="card-body">
+        <div class="quick-grid">
+          <article>
+            <h3><i class="fa-solid fa-keyboard" aria-hidden="true"></i> 中英打六關</h3>
+            <p>本週練〈狐狸的故事〉與 My School Bag，六關由短到長，從本週已保存的進度繼續。</p>
+            <div class="step-meta"><span class="book-chip">課本 p.106、119–122</span></div>
+            <div class="quick-actions"><a class="action" href="#typing">開始第 15 週六關</a></div>
+          </article>
+          <article>
+            <h3><i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i> 中英打基礎</h3>
+            <p>想練習注音選字或英文指法？選一項從自己的進度接著練。</p>
+            <div class="step-meta"><span class="book-chip">課本 p.102–103、119–122</span></div>
+            <div class="quick-actions">
+              <a class="action" href="zhuyin-foundation.html">中打基礎</a>
+              <a class="action" href="typing-foundation.html">英打基礎</a>
+            </div>
+          </article>
+          <article>
+            <h3><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i> 考前練功坊</h3>
+            <p>選一科已教過的單元練一題，答錯時看看解析再想一次。</p>
+            <div class="step-meta"><span class="book-chip">校本各科題庫</span></div>
+            <div class="quick-actions"><a class="action" href="quiz-library.html">前往考前練功坊</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
   <!-- WEEK15_TYPING -->
     <section id="typing" class="card card-amber">
       <div class="card-heading"><span class="icon"><i class="fa-solid fa-keyboard" aria-hidden="true"></i></span><h2>快手中英打｜狐狸的故事 × My School Bag</h2></div>
@@ -120,7 +421,56 @@ It's white. It's cool!</pre></details>
       </div></section>
     <!-- /WEEK15_TYPING -->
   </main>
+
   <footer class="page-width page-footer"><a class="text-link" href="index.html">回三年級任務地圖</a></footer>
+
+  <script>
+    /* 純當堂課視覺小幫手（不使用 localStorage，不影響正式進度） */
+    (() => {
+      const stepCards = Array.from(document.querySelectorAll('[data-main-step]'));
+      const countEl = document.getElementById('mission-count');
+      const fillEl = document.getElementById('mission-fill');
+      const total = stepCards.length;
+
+      function updateMissionTracker() {
+        const done = stepCards.filter((card) => card.classList.contains('is-done')).length;
+        if (countEl) {
+          countEl.textContent = done === total
+            ? `太棒了！主線 ${total} / ${total} 步全部完成！`
+            : `已完成 ${done} / ${total} 步`;
+          countEl.classList.toggle('all-done', done === total);
+        }
+        if (fillEl) {
+          fillEl.style.width = `${Math.round((done / total) * 100)}%`;
+        }
+      }
+
+      stepCards.forEach((card) => {
+        const btn = card.querySelector('.step-check-btn');
+        if (!btn) return;
+        btn.addEventListener('click', () => {
+          const nextDone = !card.classList.contains('is-done');
+          card.classList.toggle('is-done', nextDone);
+          btn.setAttribute('aria-pressed', String(nextDone));
+          btn.innerHTML = nextDone
+            ? '<i class="fa-solid fa-circle-check" aria-hidden="true"></i> 已完成'
+            : '<i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了';
+          updateMissionTracker();
+        });
+      });
+
+      document.querySelectorAll('[data-wallpaper-card]').forEach((card) => {
+        const link = card.querySelector('[data-wallpaper-btn]');
+        const status = card.querySelector('[data-wallpaper-status]');
+        if (!link || !status) return;
+        link.addEventListener('click', () => {
+          card.classList.add('is-clicked');
+          status.textContent = '✓ 已點過下載';
+        });
+      });
+    })();
+  </script>
+
   <script type="module">
     import { initImageLightbox } from '../../shared/image-lightbox.js';
     initImageLightbox();
