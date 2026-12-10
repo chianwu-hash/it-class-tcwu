@@ -1,0 +1,5273 @@
+{
+  "schema": 1,
+  "batch": "g9-past112-third-20261210",
+  "announcement": "https://www.ccjhs.ntpc.edu.tw/p/406-1000-9814,r114.php?Lang=zh-tw",
+  "schoolYear": 112,
+  "semester": 1,
+  "grade": 9,
+  "exam": 3,
+  "sources": [
+    {
+      "name": "112-1學期第3次9年級國文段考試題.pdf",
+      "sha256": "1cc3e35c34c25f7616f624155660efe2db9ab6aa1ec57d25cbb5b32a808c2f26",
+      "bytes": 697417,
+      "pages": 4
+    },
+    {
+      "name": "112-1學期第3次9年級國文段考解答.pdf",
+      "sha256": "6aa53bcaffb1be0029c8c890d3096b955974d461eac0e276d37252dc9c6259b1",
+      "bytes": 92546,
+      "pages": 1
+    },
+    {
+      "name": "112 -1學期第3次9年級國文段考答案卷.pdf",
+      "sha256": "c5cdf5f9a2200a0aa6d6da703f2337e0257b5502d5feb1c55962d4d4dfbd085c",
+      "bytes": 136243,
+      "pages": 1
+    },
+    {
+      "name": "112-1學期第3次9年級英文段考試題.pdf",
+      "sha256": "d2262f19a3b3e7039bf7fd17f85c6b14c047b19081ddd57003d9ec6422da6d73",
+      "bytes": 565996,
+      "pages": 4
+    },
+    {
+      "name": "112-1學期第3次9年級英文段考解答.pdf",
+      "sha256": "f60b699d404c38a5ff28c68107413f233fe8d633f50ad83b0e14bd9dde2a444b",
+      "bytes": 97696,
+      "pages": 1
+    },
+    {
+      "name": "112-1學期第3次9年級英文段考聽力稿.pdf",
+      "sha256": "9f07e3772a851f7cb7aae96970fe228a29ed2817c7039499a507656f28dfbd06",
+      "bytes": 168283,
+      "pages": 2
+    },
+    {
+      "name": "112-1學期第3次9年級數學段考試題.pdf",
+      "sha256": "12ed8271787fe41cfe35b245a7967ad557857d6939fbfbfa431853df3f1fa191",
+      "bytes": 357539,
+      "pages": 3
+    },
+    {
+      "name": "112-1學期第3次9年級數學段考解答.pdf",
+      "sha256": "62f2db816ad1c3fb09de8e822cf0686c6089538f11e5d08f1290a1e315d1a61d",
+      "bytes": 132399,
+      "pages": 1
+    },
+    {
+      "name": "112-1學期第3次9年級數學段考答案卷.pdf",
+      "sha256": "849306fc7f8b3a118ae7d7ffc8d10abe6c1a305e0bf51cab32dd26d2bdc7139b",
+      "bytes": 64415,
+      "pages": 1
+    },
+    {
+      "name": "112-1學期第3次9年級自然段考試題.pdf",
+      "sha256": "ab7cbab03f3e5b30fe110d58d13459c255b09e1558e2387ac526e2bb5aaf45f1",
+      "bytes": 626869,
+      "pages": 3
+    },
+    {
+      "name": "112-1學期第3次9年級社會段考試題.pdf",
+      "sha256": "50fc1fb8f121a3ba5f99967b1d0678f8a424536b770b6a7e5b18f9c8e3b42bb8",
+      "bytes": 1146210,
+      "pages": 6
+    },
+    {
+      "name": "112-1學期第3次9年級社會段考解答.pdf",
+      "sha256": "a0885b71d31b12c5747aacc53af2b69b748ed4748a406d78a470d9715f721d37",
+      "bytes": 86801,
+      "pages": 1
+    },
+    {
+      "name": "112-1學期第3次9年級自然段考解答.pdf",
+      "sha256": "c7ddd62eaa7ef781c08949d9af3597a2dcf3a535397072661d14d4b4a85a63a1",
+      "bytes": 99965,
+      "pages": 1
+    }
+  ],
+  "frozenSha256": {
+    "bundle.private.json": "320d544c183c777b66a415014f2932ee601e92648a1ee192901673af58c1edeb",
+    "row-roots.private.json": "887c2175ed2d6cb5642c049d5f7c271680727732a43d33bff888f0cdcffa05b8",
+    "activate.private.sql": "8b38c4a04802e2acea66e2ea74ba742f1b5daa71c224cf2fb13442115bfaba2f",
+    "activation-rehearsal.private.sql": "cf4e667f557bc03e3e1210d29c04fece55551da69cf4ced663a87d0be1e55d8a",
+    "rollback-activation.private.sql": "358178e6291b9f5efc380af4ff954b051358464eadaba64b4a0351ee7067e6ad",
+    "formal-grading-proof.private.json": "e8cd166537ce780c1ffffba372f68c1a104ef7f50b386262132a78d6fb23791b",
+    "practice-proof.private.json": "ab632dfbe85f86790e60a0c9a3b44f66d7c55939733511c69fc567f8b3637919"
+  },
+  "papers": [
+    {
+      "paperId": "zhongzheng-112-1-g9-exam3-chinese",
+      "version": "eaca76ee-88fc-502a-8fdd-7c437289ffae",
+      "documentSha256": "72f05fa9210528acd2459247005248c8f4c34c5731ec0df5bd4882b47cf43acc",
+      "sourceSha256": "1cc3e35c34c25f7616f624155660efe2db9ab6aa1ec57d25cbb5b32a808c2f26",
+      "answerSha256": "6aa53bcaffb1be0029c8c890d3096b955974d461eac0e276d37252dc9c6259b1",
+      "fields": 58,
+      "points": 94,
+      "automatic": 77,
+      "units": [
+        {
+          "id": "char01",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "char01",
+              "field": "char01",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "國字注音1",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "char02",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "char02",
+              "field": "char02",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "國字注音2",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "char03",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "char03",
+              "field": "char03",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "國字注音3",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "char04",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "char04",
+              "field": "char04",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "國字注音4",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "char05",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "char05",
+              "field": "char05",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "國字注音5",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "char06",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "char06",
+              "field": "char06",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "國字注音6",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "char07",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "char07",
+              "field": "char07",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "國字注音7",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "char08",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "char08",
+              "field": "char08",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "國字注音8",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "char09",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "char09",
+              "field": "char09",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "國字注音9",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "char10",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "char10",
+              "field": "char10",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "國字注音10",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "char11",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "char11",
+              "field": "char11",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "國字注音11",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "char12",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "char12",
+              "field": "char12",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "國字注音12",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "char13",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "char13",
+              "field": "char13",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "國字注音13",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "gloss01",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "gloss01",
+              "field": "gloss01",
+              "kind": "manual",
+              "sourcePage": 1,
+              "sourceLabel": "注釋1",
+              "answerOrigin": "reference-only",
+              "answerSourcePage": null,
+              "points": 1,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "gloss02",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "gloss02",
+              "field": "gloss02",
+              "kind": "manual",
+              "sourcePage": 1,
+              "sourceLabel": "注釋2",
+              "answerOrigin": "reference-only",
+              "answerSourcePage": null,
+              "points": 1,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "gloss03",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "gloss03",
+              "field": "gloss03",
+              "kind": "manual",
+              "sourcePage": 1,
+              "sourceLabel": "注釋3",
+              "answerOrigin": "reference-only",
+              "answerSourcePage": null,
+              "points": 1,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "gloss04",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "gloss04",
+              "field": "gloss04",
+              "kind": "manual",
+              "sourcePage": 1,
+              "sourceLabel": "注釋4",
+              "answerOrigin": "reference-only",
+              "answerSourcePage": null,
+              "points": 1,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "gloss05",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "gloss05",
+              "field": "gloss05",
+              "kind": "manual",
+              "sourcePage": 1,
+              "sourceLabel": "注釋5",
+              "answerOrigin": "reference-only",
+              "answerSourcePage": null,
+              "points": 2,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "gloss06",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "gloss06",
+              "field": "gloss06",
+              "kind": "manual",
+              "sourcePage": 1,
+              "sourceLabel": "注釋6",
+              "answerOrigin": "reference-only",
+              "answerSourcePage": null,
+              "points": 2,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "gloss07",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "gloss07",
+              "field": "gloss07",
+              "kind": "manual",
+              "sourcePage": 1,
+              "sourceLabel": "注釋7",
+              "answerOrigin": "reference-only",
+              "answerSourcePage": null,
+              "points": 2,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "gloss08",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "gloss08",
+              "field": "gloss08",
+              "kind": "manual",
+              "sourcePage": 1,
+              "sourceLabel": "注釋8",
+              "answerOrigin": "reference-only",
+              "answerSourcePage": null,
+              "points": 2,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "recall-1",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "recall01",
+              "field": "recall01",
+              "kind": "manual",
+              "sourcePage": 1,
+              "sourceLabel": "默書1",
+              "answerOrigin": "reference-only",
+              "answerSourcePage": null,
+              "points": 1,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "recall02",
+              "field": "recall02",
+              "kind": "manual",
+              "sourcePage": 1,
+              "sourceLabel": "默書2",
+              "answerOrigin": "reference-only",
+              "answerSourcePage": null,
+              "points": 1,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "recall03",
+              "field": "recall03",
+              "kind": "manual",
+              "sourcePage": 1,
+              "sourceLabel": "默書3",
+              "answerOrigin": "reference-only",
+              "answerSourcePage": null,
+              "points": 1,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "recall-2",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "recall04",
+              "field": "recall04",
+              "kind": "manual",
+              "sourcePage": 1,
+              "sourceLabel": "默書4",
+              "answerOrigin": "reference-only",
+              "answerSourcePage": null,
+              "points": 1,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "recall05",
+              "field": "recall05",
+              "kind": "manual",
+              "sourcePage": 1,
+              "sourceLabel": "默書5",
+              "answerOrigin": "reference-only",
+              "answerSourcePage": null,
+              "points": 1,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q01",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q01",
+              "field": "q01",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 1,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q02",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q02",
+              "field": "q02",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 2,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q03",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q03",
+              "field": "q03",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 3,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q04",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q04",
+              "field": "q04",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 4,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q05",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q05",
+              "field": "q05",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 5,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q06",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q06",
+              "field": "q06",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 6,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q07",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q07",
+              "field": "q07",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 7,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q08",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q08",
+              "field": "q08",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 8,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q09",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q09",
+              "field": "q09",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 9,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q10",
+              "field": "q10",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 10,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q11",
+              "field": "q11",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 11,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q12",
+              "field": "q12",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 12,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q13",
+              "field": "q13",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 13,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q14",
+              "field": "q14",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 14,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q15",
+              "field": "q15",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 15,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": "chinese113-third-q04"
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q16",
+              "field": "q16",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 16,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q17",
+              "field": "q17",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 17,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q18",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q18",
+              "field": "q18",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 18,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q19",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q19",
+              "field": "q19",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 19,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q20",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q20",
+              "field": "q20",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 20,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q21",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q21",
+              "field": "q21",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 21,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q22",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q22",
+              "field": "q22",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 22,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "23",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q23",
+              "field": "q23",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 23,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "24-25",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q24",
+              "field": "q24",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 24,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "q25",
+              "field": "q25",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 25,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "26-27",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q26",
+              "field": "q26",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 26,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "q27",
+              "field": "q27",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 27,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "28",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q28",
+              "field": "q28",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 28,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "29",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q29",
+              "field": "q29",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 29,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "30",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            4
+          ],
+          "fields": [
+            {
+              "group": "q30",
+              "field": "q30",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 30,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "31-32",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            4
+          ],
+          "fields": [
+            {
+              "group": "q31",
+              "field": "q31",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 31,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "q32",
+              "field": "q32",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 32,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        }
+      ],
+      "formalOAuth": [
+        {
+          "group": "char11",
+          "viewport": "desktop",
+          "audioPlayed": false,
+          "readerOpened": false,
+          "flipped": false,
+          "responsePersisted": true
+        },
+        {
+          "group": "gloss01",
+          "viewport": "mobile",
+          "audioPlayed": false,
+          "readerOpened": false,
+          "flipped": false,
+          "responsePersisted": true
+        }
+      ],
+      "publisherBindings": [
+        {
+          "group": "q15",
+          "sourcePaper": "zhongzheng-113-1-g9-exam3-chinese",
+          "sourceConcept": "chinese113-third-q04",
+          "practiceVersion": "98522b8e-17d6-5f3b-9c2c-b9a3bc6bbfd0",
+          "reason": "同一引文與遠離追逐的山水心境。"
+        }
+      ]
+    },
+    {
+      "paperId": "zhongzheng-112-1-g9-exam3-english",
+      "version": "04ab35af-237a-5caa-98b8-ac64e41d5415",
+      "documentSha256": "03126a682c7235aaab35cfea3d4babb1ca595bef8cee2696edfba57000518446",
+      "sourceSha256": "d2262f19a3b3e7039bf7fd17f85c6b14c047b19081ddd57003d9ec6422da6d73",
+      "answerSha256": "f60b699d404c38a5ff28c68107413f233fe8d633f50ad83b0e14bd9dde2a444b",
+      "fields": 58,
+      "points": 100,
+      "automatic": 100,
+      "units": [
+        {
+          "id": "q01",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q01",
+              "field": "q01",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 1,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q02",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q02",
+              "field": "q02",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 2,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q03",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q03",
+              "field": "q03",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 3,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q04",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q04",
+              "field": "q04",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 4,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q05",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q05",
+              "field": "q05",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 5,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q06",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q06",
+              "field": "q06",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 6,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q07",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q07",
+              "field": "q07",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 7,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q08",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q08",
+              "field": "q08",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 8,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q09",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q09",
+              "field": "q09",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 9,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q10",
+              "field": "q10",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 10,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q11",
+              "field": "q11",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 11,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q12",
+              "field": "q12",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 12,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q13",
+              "field": "q13",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 13,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q14",
+              "field": "q14",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 14,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q15",
+              "field": "q15",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 15,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q16",
+              "field": "q16",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 16,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q17",
+              "field": "q17",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 17,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q18",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q18",
+              "field": "q18",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 18,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q19",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q19",
+              "field": "q19",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 19,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q20",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q20",
+              "field": "q20",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 20,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q21",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q21",
+              "field": "q21",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 21,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q22",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q22",
+              "field": "q22",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 22,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q23",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q23",
+              "field": "q23",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 23,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q24",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q24",
+              "field": "q24",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 24,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q25",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q25",
+              "field": "q25",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 25,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q26",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q26",
+              "field": "q26",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 26,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q27",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q27",
+              "field": "q27",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 27,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q28",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q28",
+              "field": "q28",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 28,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q29",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q29",
+              "field": "q29",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 29,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q30",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q30",
+              "field": "q30",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 30,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q31",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q31",
+              "field": "q31",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 31,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q32",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q32",
+              "field": "q32",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 32,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q33",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q33",
+              "field": "q33",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 33,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q34",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q34",
+              "field": "q34",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 34,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q35",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q35",
+              "field": "q35",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 35,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q36",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q36",
+              "field": "q36",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 36,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q37",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q37",
+              "field": "q37",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 37,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q38",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q38",
+              "field": "q38",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 38,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q39",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q39",
+              "field": "q39",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 39,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": "english114-third-q34"
+            }
+          ]
+        },
+        {
+          "id": "q40",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q40",
+              "field": "q40",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 40,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q41",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q41",
+              "field": "q41",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 41,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q42",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q42",
+              "field": "q42",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 42,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q43",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q43",
+              "field": "q43",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 43,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q44",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q44",
+              "field": "q44",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 44,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "45-47",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q45",
+              "field": "q45",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 45,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "q46",
+              "field": "q46",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 46,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "q47",
+              "field": "q47",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 47,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "48-51",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q48",
+              "field": "q48",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 48,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "q49",
+              "field": "q49",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 49,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "q50",
+              "field": "q50",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 50,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "q51",
+              "field": "q51",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 51,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "52-54",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            4
+          ],
+          "fields": [
+            {
+              "group": "q52",
+              "field": "q52",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 52,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            },
+            {
+              "group": "q53",
+              "field": "q53",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 53,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "q54",
+              "field": "q54",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 54,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "55-56",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            4
+          ],
+          "fields": [
+            {
+              "group": "q55",
+              "field": "q55",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 55,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "q56",
+              "field": "q56",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 56,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "57-58",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            4
+          ],
+          "fields": [
+            {
+              "group": "q57",
+              "field": "q57",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 57,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "q58",
+              "field": "q58",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 58,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        }
+      ],
+      "formalOAuth": [
+        {
+          "group": "q01",
+          "viewport": "desktop",
+          "audioPlayed": true,
+          "readerOpened": false,
+          "flipped": false,
+          "responsePersisted": true
+        },
+        {
+          "group": "q39",
+          "viewport": "mobile",
+          "audioPlayed": false,
+          "readerOpened": true,
+          "flipped": true,
+          "responsePersisted": true
+        }
+      ],
+      "publisherBindings": [
+        {
+          "group": "q39",
+          "sourcePaper": "zhongzheng-114-1-g9-exam3-english",
+          "sourceConcept": "english114-third-q34",
+          "practiceVersion": "e36373fa-c4c3-5025-91a5-8d2290be995a",
+          "reason": "間接問句以疑問詞接直述句語序。"
+        }
+      ]
+    },
+    {
+      "paperId": "zhongzheng-112-1-g9-exam3-math",
+      "version": "8cb408bb-da89-5387-9bae-aac4dd6799f2",
+      "documentSha256": "172268d4257de7c46d0e6318de9445345cd0ef29888ed32474b1b314ab8a62dc",
+      "sourceSha256": "12ed8271787fe41cfe35b245a7967ad557857d6939fbfbfa431853df3f1fa191",
+      "answerSha256": "62f2db816ad1c3fb09de8e822cf0686c6089538f11e5d08f1290a1e315d1a61d",
+      "fields": 31,
+      "points": 100,
+      "automatic": 100,
+      "units": [
+        {
+          "id": "q01",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q01",
+              "field": "q01",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": "1",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q02",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q02",
+              "field": "q02",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": "2",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q03",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q03",
+              "field": "q03",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": "3",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q04",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q04",
+              "field": "q04",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "4",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q05",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q05",
+              "field": "q05",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "5",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q06",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q06",
+              "field": "q06",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": "6",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q07",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q07",
+              "field": "q07",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "7",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q08",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q08",
+              "field": "q08",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "8",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q09",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q09",
+              "field": "q09",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "9",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q10",
+              "field": "q10",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "10",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q11",
+              "field": "q11",
+              "kind": "short",
+              "sourcePage": 1,
+              "sourceLabel": "11",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q12",
+              "field": "q12",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": "12",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q13",
+              "field": "q13",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": "13",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q14",
+              "field": "q14",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": "14",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": "math-114-third-q26"
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q15",
+              "field": "q15",
+              "kind": "short",
+              "sourcePage": 2,
+              "sourceLabel": "15",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q16",
+              "field": "q16",
+              "kind": "short",
+              "sourcePage": 2,
+              "sourceLabel": "16",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q17",
+              "field": "q17",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": "17",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q18",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q18",
+              "field": "q18",
+              "kind": "short",
+              "sourcePage": 2,
+              "sourceLabel": "18",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q19",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q19",
+              "field": "q19",
+              "kind": "short",
+              "sourcePage": 2,
+              "sourceLabel": "活用1",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q20",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q20",
+              "field": "q20",
+              "kind": "short",
+              "sourcePage": 2,
+              "sourceLabel": "活用2",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q21",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q21",
+              "field": "q21",
+              "kind": "short",
+              "sourcePage": 3,
+              "sourceLabel": "活用3",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q22",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q22",
+              "field": "q22",
+              "kind": "short",
+              "sourcePage": 3,
+              "sourceLabel": "活用4",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q23",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q23",
+              "field": "q23",
+              "kind": "short",
+              "sourcePage": 3,
+              "sourceLabel": "活用5",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 4,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "24-31",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q24",
+              "field": "q24",
+              "kind": "short",
+              "sourcePage": 3,
+              "sourceLabel": "證明1",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            },
+            {
+              "group": "q25",
+              "field": "q25",
+              "kind": "short",
+              "sourcePage": 3,
+              "sourceLabel": "證明2",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            },
+            {
+              "group": "q26",
+              "field": "q26",
+              "kind": "short",
+              "sourcePage": 3,
+              "sourceLabel": "證明3",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            },
+            {
+              "group": "q27",
+              "field": "q27",
+              "kind": "short",
+              "sourcePage": 3,
+              "sourceLabel": "證明4",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            },
+            {
+              "group": "q28",
+              "field": "q28",
+              "kind": "short",
+              "sourcePage": 3,
+              "sourceLabel": "證明5",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            },
+            {
+              "group": "q29",
+              "field": "q29",
+              "kind": "short",
+              "sourcePage": 3,
+              "sourceLabel": "證明6",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            },
+            {
+              "group": "q30",
+              "field": "q30",
+              "kind": "short",
+              "sourcePage": 3,
+              "sourceLabel": "證明7",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            },
+            {
+              "group": "q31",
+              "field": "q31",
+              "kind": "short",
+              "sourcePage": 3,
+              "sourceLabel": "證明8",
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 1,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        }
+      ],
+      "formalOAuth": [
+        {
+          "group": "q08",
+          "viewport": "desktop",
+          "audioPlayed": false,
+          "readerOpened": true,
+          "flipped": true,
+          "responsePersisted": true
+        },
+        {
+          "group": "q28",
+          "viewport": "mobile",
+          "audioPlayed": false,
+          "readerOpened": true,
+          "flipped": true,
+          "responsePersisted": true
+        }
+      ],
+      "publisherBindings": [
+        {
+          "group": "q14",
+          "sourcePaper": "zhongzheng-114-1-g9-exam3-math",
+          "sourceConcept": "math-114-third-q26",
+          "practiceVersion": "e2bc3968-d5c8-5eb8-818b-5fd44af430d3",
+          "reason": "直角頂點、斜邊中點與外心的同一性質。"
+        }
+      ]
+    },
+    {
+      "paperId": "zhongzheng-112-1-g9-exam3-science",
+      "version": "a3c62325-483d-5794-bba8-f18eaacc9741",
+      "documentSha256": "1b389ab0fbcc4c361d6e70b2048f0eafb5633eabc5ba5fc7d372bcd873fcb7c5",
+      "sourceSha256": "ab7cbab03f3e5b30fe110d58d13459c255b09e1558e2387ac526e2bb5aaf45f1",
+      "answerSha256": "c7ddd62eaa7ef781c08949d9af3597a2dcf3a535397072661d14d4b4a85a63a1",
+      "fields": 40,
+      "points": 100.0,
+      "automatic": 100.0,
+      "units": [
+        {
+          "id": "q01",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q01",
+              "field": "q01",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 1,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q02",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q02",
+              "field": "q02",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 2,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q03",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q03",
+              "field": "q03",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 3,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q04",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q04",
+              "field": "q04",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 4,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q05",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q05",
+              "field": "q05",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 5,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q06",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q06",
+              "field": "q06",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 6,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q07",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q07",
+              "field": "q07",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 7,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q08",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q08",
+              "field": "q08",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 8,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q09",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q09",
+              "field": "q09",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 9,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q10",
+              "field": "q10",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 10,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q11",
+              "field": "q11",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 11,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q12",
+              "field": "q12",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 12,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q13",
+              "field": "q13",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 13,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 2,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q14",
+              "field": "q14",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 14,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q15",
+              "field": "q15",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 15,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q16",
+              "field": "q16",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 16,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": "sci-114-third-q04"
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q17",
+              "field": "q17",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 17,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q18",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q18",
+              "field": "q18",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 18,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q19",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q19",
+              "field": "q19",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 19,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q20",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q20",
+              "field": "q20",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 20,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q21",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q21",
+              "field": "q21",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 21,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q22",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q22",
+              "field": "q22",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 22,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q23",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q23",
+              "field": "q23",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 23,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q24",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q24",
+              "field": "q24",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 24,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q25",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q25",
+              "field": "q25",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 25,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 2,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q26",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q26",
+              "field": "q26",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 26,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q27",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q27",
+              "field": "q27",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 27,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q28",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q28",
+              "field": "q28",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 28,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 2,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q29",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q29",
+              "field": "q29",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 29,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q30",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q30",
+              "field": "q30",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 30,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q31",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q31",
+              "field": "q31",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 31,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q32",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q32",
+              "field": "q32",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 32,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q33",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q33",
+              "field": "q33",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 33,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 2,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q34",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q34",
+              "field": "q34",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 34,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q35",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q35",
+              "field": "q35",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 35,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q36",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q36",
+              "field": "q36",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 36,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q37",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q37",
+              "field": "q37",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 37,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q38",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q38",
+              "field": "q38",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 38,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 2,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q39",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q39",
+              "field": "q39",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 39,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q40",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q40",
+              "field": "q40",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 40,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2.5,
+              "autoScored": true,
+              "studentPageCount": 2,
+              "publisherPractice": null
+            }
+          ]
+        }
+      ],
+      "formalOAuth": [
+        {
+          "group": "q05",
+          "viewport": "desktop",
+          "audioPlayed": false,
+          "readerOpened": true,
+          "flipped": true,
+          "responsePersisted": true
+        },
+        {
+          "group": "q26",
+          "viewport": "mobile",
+          "audioPlayed": false,
+          "readerOpened": true,
+          "flipped": true,
+          "responsePersisted": true
+        }
+      ],
+      "publisherBindings": [
+        {
+          "group": "q16",
+          "sourcePaper": "zhongzheng-114-1-g9-exam3-science",
+          "sourceConcept": "sci-114-third-q04",
+          "practiceVersion": "fd5fcf58-45f5-5e55-b721-6dff9e937d59",
+          "reason": "等質量物體的重力作功只與高度差有關。"
+        }
+      ]
+    },
+    {
+      "paperId": "zhongzheng-112-1-g9-exam3-social",
+      "version": "1593510d-d6c0-5557-b953-0f50d7172b14",
+      "documentSha256": "4ff79ce1cf98e2090e779503250db41e61052f3a79583e2d24412d95f8dc45ba",
+      "sourceSha256": "50fc1fb8f121a3ba5f99967b1d0678f8a424536b770b6a7e5b18f9c8e3b42bb8",
+      "answerSha256": "a0885b71d31b12c5747aacc53af2b69b748ed4748a406d78a470d9715f721d37",
+      "fields": 50,
+      "points": 100,
+      "automatic": 96,
+      "units": [
+        {
+          "id": "q01",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q01",
+              "field": "q01",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 1,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q02",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q02",
+              "field": "q02",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 2,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q03",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q03",
+              "field": "q03",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 3,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q04",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q04",
+              "field": "q04",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 4,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q05",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q05",
+              "field": "q05",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 5,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q06",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q06",
+              "field": "q06",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 6,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q07",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q07",
+              "field": "q07",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 7,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q08",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q08",
+              "field": "q08",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 8,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q09",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q09",
+              "field": "q09",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 9,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q10",
+              "field": "q10",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 10,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            1
+          ],
+          "fields": [
+            {
+              "group": "q11",
+              "field": "q11",
+              "kind": "single",
+              "sourcePage": 1,
+              "sourceLabel": 11,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q12",
+              "field": "q12",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 12,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q13",
+              "field": "q13",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 13,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q14",
+              "field": "q14",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 14,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q15",
+              "field": "q15",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 15,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            2
+          ],
+          "fields": [
+            {
+              "group": "q16",
+              "field": "q16",
+              "kind": "single",
+              "sourcePage": 2,
+              "sourceLabel": 16,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q17",
+              "field": "q17",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 17,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q18",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q18",
+              "field": "q18",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 18,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q19",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q19",
+              "field": "q19",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 19,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": "social114-third-q19"
+            }
+          ]
+        },
+        {
+          "id": "q20",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q20",
+              "field": "q20",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 20,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q21",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q21",
+              "field": "q21",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 21,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "22-23",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q22",
+              "field": "q22",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 22,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            },
+            {
+              "group": "q23",
+              "field": "q23",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 23,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q24",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q24",
+              "field": "q24",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 24,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q25",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            3
+          ],
+          "fields": [
+            {
+              "group": "q25",
+              "field": "q25",
+              "kind": "single",
+              "sourcePage": 3,
+              "sourceLabel": 25,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "26-27",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            4
+          ],
+          "fields": [
+            {
+              "group": "q26",
+              "field": "q26",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 26,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "q27",
+              "field": "q27",
+              "kind": "manual",
+              "sourcePage": 4,
+              "sourceLabel": 27,
+              "answerOrigin": "official-answer-disputed",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "28-29",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            4
+          ],
+          "fields": [
+            {
+              "group": "q28",
+              "field": "q28",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 28,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": "social114-third-q20"
+            },
+            {
+              "group": "q29",
+              "field": "q29",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 29,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q30",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            4
+          ],
+          "fields": [
+            {
+              "group": "q30",
+              "field": "q30",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 30,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q31",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            4
+          ],
+          "fields": [
+            {
+              "group": "q31",
+              "field": "q31",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 31,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q32",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            4
+          ],
+          "fields": [
+            {
+              "group": "q32",
+              "field": "q32",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 32,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q33",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            4
+          ],
+          "fields": [
+            {
+              "group": "q33",
+              "field": "q33",
+              "kind": "single",
+              "sourcePage": 4,
+              "sourceLabel": 33,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "34-35",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            5
+          ],
+          "fields": [
+            {
+              "group": "q34",
+              "field": "q34",
+              "kind": "single",
+              "sourcePage": 5,
+              "sourceLabel": 34,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            },
+            {
+              "group": "q35",
+              "field": "q35",
+              "kind": "single",
+              "sourcePage": 5,
+              "sourceLabel": 35,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q36",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            5
+          ],
+          "fields": [
+            {
+              "group": "q36",
+              "field": "q36",
+              "kind": "single",
+              "sourcePage": 5,
+              "sourceLabel": 36,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q37",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            5
+          ],
+          "fields": [
+            {
+              "group": "q37",
+              "field": "q37",
+              "kind": "single",
+              "sourcePage": 5,
+              "sourceLabel": 37,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q38",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            5
+          ],
+          "fields": [
+            {
+              "group": "q38",
+              "field": "q38",
+              "kind": "single",
+              "sourcePage": 5,
+              "sourceLabel": 38,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q39",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            5
+          ],
+          "fields": [
+            {
+              "group": "q39",
+              "field": "q39",
+              "kind": "single",
+              "sourcePage": 5,
+              "sourceLabel": 39,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q40",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            5
+          ],
+          "fields": [
+            {
+              "group": "q40",
+              "field": "q40",
+              "kind": "single",
+              "sourcePage": 5,
+              "sourceLabel": 40,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q41",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            5
+          ],
+          "fields": [
+            {
+              "group": "q41",
+              "field": "q41",
+              "kind": "single",
+              "sourcePage": 5,
+              "sourceLabel": 41,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q42",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            5
+          ],
+          "fields": [
+            {
+              "group": "q42",
+              "field": "q42",
+              "kind": "manual",
+              "sourcePage": 5,
+              "sourceLabel": 42,
+              "answerOrigin": "official-answer-disputed",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": false,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q43",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            5
+          ],
+          "fields": [
+            {
+              "group": "q43",
+              "field": "q43",
+              "kind": "single",
+              "sourcePage": 5,
+              "sourceLabel": 43,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q44",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            5
+          ],
+          "fields": [
+            {
+              "group": "q44",
+              "field": "q44",
+              "kind": "single",
+              "sourcePage": 5,
+              "sourceLabel": 44,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q45",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            5
+          ],
+          "fields": [
+            {
+              "group": "q45",
+              "field": "q45",
+              "kind": "single",
+              "sourcePage": 5,
+              "sourceLabel": 45,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q46",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            5
+          ],
+          "fields": [
+            {
+              "group": "q46",
+              "field": "q46",
+              "kind": "single",
+              "sourcePage": 5,
+              "sourceLabel": 46,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q47",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            6
+          ],
+          "fields": [
+            {
+              "group": "q47",
+              "field": "q47",
+              "kind": "single",
+              "sourcePage": 6,
+              "sourceLabel": 47,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "q48",
+          "kind": "independent",
+          "sharedSourcePdfPages": [
+            6
+          ],
+          "fields": [
+            {
+              "group": "q48",
+              "field": "q48",
+              "kind": "single",
+              "sourcePage": 6,
+              "sourceLabel": 48,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 1,
+              "publisherPractice": null
+            }
+          ]
+        },
+        {
+          "id": "49-50",
+          "kind": "shared",
+          "sharedSourcePdfPages": [
+            6
+          ],
+          "fields": [
+            {
+              "group": "q49",
+              "field": "q49",
+              "kind": "single",
+              "sourcePage": 6,
+              "sourceLabel": 49,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            },
+            {
+              "group": "q50",
+              "field": "q50",
+              "kind": "single",
+              "sourcePage": 6,
+              "sourceLabel": 50,
+              "answerOrigin": "official-answer",
+              "answerSourcePage": 1,
+              "points": 2,
+              "autoScored": true,
+              "studentPageCount": 0,
+              "publisherPractice": null
+            }
+          ]
+        }
+      ],
+      "formalOAuth": [
+        {
+          "group": "q27",
+          "viewport": "desktop",
+          "audioPlayed": false,
+          "readerOpened": false,
+          "flipped": false,
+          "responsePersisted": true
+        },
+        {
+          "group": "q34",
+          "viewport": "mobile",
+          "audioPlayed": false,
+          "readerOpened": true,
+          "flipped": true,
+          "responsePersisted": true
+        }
+      ],
+      "publisherBindings": [
+        {
+          "group": "q19",
+          "sourcePaper": "zhongzheng-114-1-g9-exam3-social",
+          "sourceConcept": "social114-third-q19",
+          "practiceVersion": "e0d00925-f8cc-5a96-b218-c1e341594afc",
+          "reason": "辨認葡萄牙繞非洲抵達印度的航路。"
+        },
+        {
+          "group": "q28",
+          "sourcePaper": "zhongzheng-114-1-g9-exam3-social",
+          "sourceConcept": "social114-third-q20",
+          "practiceVersion": "f6db8a32-4060-555c-abc9-464529340f96",
+          "reason": "辨認美洲原生作物及其跨洲傳播。"
+        }
+      ]
+    }
+  ]
+}
