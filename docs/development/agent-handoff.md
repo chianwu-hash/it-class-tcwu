@@ -1,3 +1,8 @@
+# 九年級 115 下第二次段考歷年卷準備
+
+- 中正國中 113／114 下二段五科 10 卷，共 401 欄已固定。391 欄正誤判分、10 欄自核於隔離資料庫讀回通過。正式入口、教材與正式抽驗待 115 下開通。
+- 兩年度一段另見 [PR #722](https://github.com/chianwu-hash/it-class-tcwu/pull/722)。校方九下三段原卷未查得，依序接 112 學年度九下一、二段。[二段總帳與版本](zhongzheng-grade9-lower-second-20261210.md)
+
 # 九年級 112 上第三次段考考古題
 
 - 新北市立中正國中五科共 237 欄，官方原件、解答、共用題組、教材及配題均記錄於[總帳](zhongzheng-grade9-third-exams.md)與[版本清冊](zhongzheng-grade9-third-112-manifest.json)。正式學生抽驗及停用版本逐欄讀回通過。
