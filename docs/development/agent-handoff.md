@@ -20,6 +20,8 @@
 
 ## 發布登記
 
+- 九年級 112 上三段五科考古題，發布中與完成狀態以 [PR #721 固定收據](https://github.com/chianwu-hash/it-class-tcwu/pull/721#issuecomment-7574700457) 為準。五卷共 237 欄，沿用現有正式學生入口。清冊及交易指紋已固定。
+
 - 九年級三段591筆缺頁碼來源：588題凍結、18題正式抽驗全過；main後啟用／全量讀回／收尾寫回同批 [PR #718固定收據](https://github.com/chianwu-hash/it-class-tcwu/pull/718#issuecomment-7485804338)。[總帳](quiz-g9-chapter591-20261207.md)與機器清冊固定原件、解析來源及交易指紋；學生端及資料庫函式沿用。
 
 - 九年級三段789筆教冊例外後續：196題凍結且3%正式抽驗6題全過，原子啟用演練已回滾；合併main後啟用、逐題讀回與收尾完整回寫同一個 [PR #717固定收據](https://github.com/chianwu-hash/it-class-tcwu/pull/717#issuecomment-7483583702)。[本批總帳](quiz-g9-guide789-20261207.md)記錄198來源已補齊、同題沿用2筆、591來源保留例外；學生端程式及資料庫函式沿用。
