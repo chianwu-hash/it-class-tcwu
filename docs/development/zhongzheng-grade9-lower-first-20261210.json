@@ -1,0 +1,385 @@
+{
+  "schema": 1,
+  "stage": "locally-verified-candidates",
+  "schoolGrade": 9,
+  "schoolYear": 115,
+  "semester": 2,
+  "exam": 1,
+  "sourceYears": [
+    113,
+    114
+  ],
+  "announcements": {
+    "113": "https://www.ccjhs.ntpc.edu.tw/p/406-1000-12010,r114.php?Lang=zh-tw",
+    "114": "https://www.ccjhs.ntpc.edu.tw/p/406-1000-13230,r114.php?Lang=zh-tw"
+  },
+  "assets": {
+    "image/webp": 159,
+    "audio/mpeg": 30
+  },
+  "releaseState": "not-enabled",
+  "proofSha256": "ad13565b0cc9886ea239a9826b3bee696ae9ce59493ddef9481ca6645ecdd589",
+  "candidateBundleSha256": "f93af9868a9343210cdd7048fa8e97a4a1b35ccf3a9d75d912c9f2a86774bbd6",
+  "primarySourceFiles": [
+    {
+      "year": 113,
+      "name": "113-2學期第1次9年級國文科段考試題.pdf",
+      "sha256": "13ed9a4a68267e0fb6f6bdfcef8e735f9f8ffe28cc38486276a7f41e3443753b",
+      "bytes": 1045309,
+      "pages": 6
+    },
+    {
+      "year": 113,
+      "name": "113-2學期第1次9年級國文科段考解答.pdf",
+      "sha256": "120316ef1c53a42e06c54336011212c03f5bedb02014808b773a3159d0d8bef8",
+      "bytes": 121510,
+      "pages": 1
+    },
+    {
+      "year": 113,
+      "name": "113-2學期第1次9年級英文段考試題.pdf",
+      "sha256": "4579ea68cd34685ce6248b4f482b2da7df7780bda8c134cf5338a5c57911769c",
+      "bytes": 871381,
+      "pages": 6
+    },
+    {
+      "year": 113,
+      "name": "113-2學期第1次9年級英文段考聽力測驗.pdf",
+      "sha256": "60e27a3091e9cdb548b41677aa73950fc9a2fb0893761afabc31bfade1efc5a3",
+      "bytes": 65590,
+      "pages": 1
+    },
+    {
+      "year": 113,
+      "name": "113-2學期第1次9年級英文段考解答.pdf",
+      "sha256": "79d89b8b5179c1060fc3ce16e8348bb2c8f0f5f970ccd57acef88718950a0da9",
+      "bytes": 119657,
+      "pages": 1
+    },
+    {
+      "year": 113,
+      "name": "113-2學期第1次9年級數學段考試題.pdf",
+      "sha256": "5593a50d79bc6857d417e3f2cc83ce0c401b66c0a4de30d482a77adde890608d",
+      "bytes": 502684,
+      "pages": 4
+    },
+    {
+      "year": 113,
+      "name": "113-2學期第1次9年級數學段考解答.pdf",
+      "sha256": "5d9f7aa35deed9fcb051a345e8b9395b4ad9be43348804c50887cbd31cf0cae0",
+      "bytes": 203622,
+      "pages": 1
+    },
+    {
+      "year": 113,
+      "name": "113-2學期第1次9年級數學段考答案卷.pdf",
+      "sha256": "723f684d117bc39cbfd9bd90451f743d0d351a443a8d874543614568d6d247e0",
+      "bytes": 124838,
+      "pages": 1
+    },
+    {
+      "year": 113,
+      "name": "113-2學期第1次9年級自然段考試題.pdf",
+      "sha256": "8927abec4033c9466060df7475abec183d5f5a7b1345b9488f832241ffc96aff",
+      "bytes": 989405,
+      "pages": 4
+    },
+    {
+      "year": 113,
+      "name": "113-2學期第1次9年級自然段考解答.pdf",
+      "sha256": "df137a6a80932820e7898ca49c130c42651a0fa1e87c556ec2b56a70e3846355",
+      "bytes": 95564,
+      "pages": 1
+    },
+    {
+      "year": 113,
+      "name": "113-2學期第1次9年級社會段考試題.pdf",
+      "sha256": "a13856d7f0a8064f7a61fa287a30be4457074c3e72d5e3a03cbff134a8e4611e",
+      "bytes": 1347963,
+      "pages": 6
+    },
+    {
+      "year": 113,
+      "name": "113-2學期第1次9年級社會段考解答.pdf",
+      "sha256": "1ef101b96f9329668e3467cf9438ab825b63d15c872f2069cd4b57f95ba918ab",
+      "bytes": 99479,
+      "pages": 1
+    },
+    {
+      "year": 114,
+      "name": "114-2學期第1次9年級國文科段考試題.pdf",
+      "sha256": "7d7825f44c6a6fd5ce78263f295916d1217ddbf6c62d89da300450d8040eb1bb",
+      "bytes": 972951,
+      "pages": 6
+    },
+    {
+      "year": 114,
+      "name": "114-2學期第1次9年級國文科段考答案卷.pdf",
+      "sha256": "df812ad994bccc3c019fcfbe428d7e5efd220759635a88eff0140dddd0c808ec",
+      "bytes": 39265,
+      "pages": 1
+    },
+    {
+      "year": 114,
+      "name": "114-2學期第1次9年級英文段考試題.pdf",
+      "sha256": "6a7b67ed03023a83a7a244281e1a39070b38ad994c5d18edf1dda942f3f990c5",
+      "bytes": 791648,
+      "pages": 5
+    },
+    {
+      "year": 114,
+      "name": "114-2學期第1次9年級英文段考聽力測驗聽力稿與解答.pdf",
+      "sha256": "e0eef6d0e573897b7b43a4a802f0fe76e4850da778ccdd891e7c144bca4c516e",
+      "bytes": 404057,
+      "pages": 2
+    },
+    {
+      "year": 114,
+      "name": "114-2學期第1次9年級數學段考試題.pdf",
+      "sha256": "c7ff270fed0fb484a38533b748e8406b19100f1e371f7d4dd9da114e3dbb3bd6",
+      "bytes": 210009,
+      "pages": 3
+    },
+    {
+      "year": 114,
+      "name": "114-2學期第1次9年級數學段考解答.pdf",
+      "sha256": "fd23b8bbd0d8cb83d1103df50252d048b0f78d86288b877ce8d78a5052d85934",
+      "bytes": 179529,
+      "pages": 1
+    },
+    {
+      "year": 114,
+      "name": "114-2學期第1次9年級數學段考空白答卷.pdf",
+      "sha256": "c8206e02b2934e2ddb19c17a6e9972f1538fd7f903f9dd009b76e5c977d8719c",
+      "bytes": 152696,
+      "pages": 1
+    },
+    {
+      "year": 114,
+      "name": "114-2學期第1次9年級自然段考試題.pdf",
+      "sha256": "a74f270692fea8debbbee00c453f0f0cc24d9c7c8762097291ddb1f73b33bc33",
+      "bytes": 822802,
+      "pages": 5
+    },
+    {
+      "year": 114,
+      "name": "114-2學期第1次9年級自然段考解答.pdf",
+      "sha256": "5decfff33e3bd4100af070182f6ccbaf255b6c0d576fabc0d3d348935abb41f5",
+      "bytes": 61940,
+      "pages": 1
+    },
+    {
+      "year": 114,
+      "name": "114-2學期第1次9年級社會段考試題.pdf",
+      "sha256": "159330db3182a36cf7fb02ea24a4ce334198b8b25686bab0d4926719ee1b7100",
+      "bytes": 1406606,
+      "pages": 6
+    },
+    {
+      "year": 114,
+      "name": "114-2學期第1次9年級社會段考答案卷.pdf",
+      "sha256": "8d9946d6cc07966206f401acf0b90fc2f9f87a50385fcde6a492b2e09a77344b",
+      "bytes": 232574,
+      "pages": 1
+    }
+  ],
+  "papers": [
+    {
+      "paperId": "zhongzheng-113-2-g9-exam1-chinese",
+      "version": "7d61cf51-06ba-5f2d-907e-29b4f744477f",
+      "documentSha256": "03a270128d2d29f390b5b4ab7dc90c8f34ccc7e896f51cc8adf34b00cfc9ed74",
+      "sourceYear": 113,
+      "sourceSemester": 2,
+      "subject": "國文",
+      "original": "13ed9a4a68267e0fb6f6bdfcef8e735f9f8ffe28cc38486276a7f41e3443753b",
+      "officialAnswers": "120316ef1c53a42e06c54336011212c03f5bedb02014808b773a3159d0d8bef8",
+      "fields": 40,
+      "points": 100.0,
+      "automaticPoints": 100.0,
+      "sharedGroups": [
+        "25-27",
+        "28-30",
+        "31-33",
+        "34-35",
+        "36-38",
+        "39-40"
+      ],
+      "readableTextbookPages": 0
+    },
+    {
+      "paperId": "zhongzheng-113-2-g9-exam1-english",
+      "version": "100a8959-b294-5702-b0fc-8573343434c0",
+      "documentSha256": "a8bbd53fe1a819bcd6f8d3e0dce5c91311155dbe8949d179cdee54940c55d47d",
+      "sourceYear": 113,
+      "sourceSemester": 2,
+      "subject": "英語",
+      "original": "4579ea68cd34685ce6248b4f482b2da7df7780bda8c134cf5338a5c57911769c",
+      "officialAnswers": "79d89b8b5179c1060fc3ce16e8348bb2c8f0f5f970ccd57acef88718950a0da9",
+      "fields": 50,
+      "points": 100,
+      "automaticPoints": 100,
+      "sharedGroups": [
+        "31-34",
+        "35-38",
+        "39-42",
+        "43-46",
+        "47-50"
+      ],
+      "readableTextbookPages": 0
+    },
+    {
+      "paperId": "zhongzheng-113-2-g9-exam1-math",
+      "version": "aac858a0-9410-51cd-b226-de6e152fbd6e",
+      "documentSha256": "42b8569fe1c4a5da37b65e6e26f803b2946c79a32d55032bfa92e3b8d7f07718",
+      "sourceYear": 113,
+      "sourceSemester": 2,
+      "subject": "數學",
+      "original": "5593a50d79bc6857d417e3f2cc83ce0c401b66c0a4de30d482a77adde890608d",
+      "officialAnswers": "5d9f7aa35deed9fcb051a345e8b9395b4ad9be43348804c50887cbd31cf0cae0",
+      "fields": 29,
+      "points": 100,
+      "automaticPoints": 92,
+      "sharedGroups": [
+        "scores",
+        "translation"
+      ],
+      "readableTextbookPages": 0
+    },
+    {
+      "paperId": "zhongzheng-113-2-g9-exam1-science",
+      "version": "efad39cc-03ad-5716-ae47-26b712179ab1",
+      "documentSha256": "680bdeadd1affbabdc302707181ecdf279a407316fb981da24ae26c4b657b8e6",
+      "sourceYear": 113,
+      "sourceSemester": 2,
+      "subject": "自然",
+      "original": "8927abec4033c9466060df7475abec183d5f5a7b1345b9488f832241ffc96aff",
+      "officialAnswers": "df137a6a80932820e7898ca49c130c42651a0fa1e87c556ec2b56a70e3846355",
+      "fields": 40,
+      "points": 100.0,
+      "automaticPoints": 100.0,
+      "sharedGroups": [
+        "19-22",
+        "29-30",
+        "31-32",
+        "39-40"
+      ],
+      "readableTextbookPages": 0
+    },
+    {
+      "paperId": "zhongzheng-113-2-g9-exam1-social",
+      "version": "e86dd3c5-0ee4-5f26-ab77-628d9794a2ec",
+      "documentSha256": "74fb2c8ce45e2c4d7c116a975b9fe414a2518877f3134ecf312fde04e9ab83ee",
+      "sourceYear": 113,
+      "sourceSemester": 2,
+      "subject": "社會",
+      "original": "a13856d7f0a8064f7a61fa287a30be4457074c3e72d5e3a03cbff134a8e4611e",
+      "officialAnswers": "1ef101b96f9329668e3467cf9438ab825b63d15c872f2069cd4b57f95ba918ab",
+      "fields": 50,
+      "points": 100,
+      "automaticPoints": 100,
+      "sharedGroups": [
+        "17-19",
+        "32-33"
+      ],
+      "readableTextbookPages": 0
+    },
+    {
+      "paperId": "zhongzheng-114-2-g9-exam1-chinese",
+      "version": "1c5fe872-ec4b-58b5-aa43-237a596ee01a",
+      "documentSha256": "bd8c1c3f7f86455b812f2b6c68c2b3f51008cfa31fc9a34a3fb0d0d8c73e8014",
+      "sourceYear": 114,
+      "sourceSemester": 2,
+      "subject": "國文",
+      "original": "7d7825f44c6a6fd5ce78263f295916d1217ddbf6c62d89da300450d8040eb1bb",
+      "officialAnswers": "df812ad994bccc3c019fcfbe428d7e5efd220759635a88eff0140dddd0c808ec",
+      "fields": 40,
+      "points": 100.0,
+      "automaticPoints": 100.0,
+      "sharedGroups": [
+        "26-27",
+        "28-30",
+        "31-32",
+        "33-34",
+        "35-36",
+        "37-38",
+        "39-40"
+      ],
+      "readableTextbookPages": 0
+    },
+    {
+      "paperId": "zhongzheng-114-2-g9-exam1-english",
+      "version": "c087cfe3-ba18-5e67-a7be-342573acf4c9",
+      "documentSha256": "db6320a0ec04a1d6db104a0c16960aaaa33256edc34a7aae76c6e334013eaf70",
+      "sourceYear": 114,
+      "sourceSemester": 2,
+      "subject": "英語",
+      "original": "6a7b67ed03023a83a7a244281e1a39070b38ad994c5d18edf1dda942f3f990c5",
+      "officialAnswers": "e0eef6d0e573897b7b43a4a802f0fe76e4850da778ccdd891e7c144bca4c516e",
+      "fields": 50,
+      "points": 100,
+      "automaticPoints": 100,
+      "sharedGroups": [
+        "34-36",
+        "37-39",
+        "40-42",
+        "43-45",
+        "46-50"
+      ],
+      "readableTextbookPages": 0
+    },
+    {
+      "paperId": "zhongzheng-114-2-g9-exam1-math",
+      "version": "a6e0c503-e4e0-5dec-9164-28f5d9297f5d",
+      "documentSha256": "d3f5f0fb41f8c1aca145ecc52edad42c0ba5fbff160505757a7dc6c197ba40b2",
+      "sourceYear": 114,
+      "sourceSemester": 2,
+      "subject": "數學",
+      "original": "c7ff270fed0fb484a38533b748e8406b19100f1e371f7d4dd9da114e3dbb3bd6",
+      "officialAnswers": "fd23b8bbd0d8cb83d1103df50252d048b0f78d86288b877ce8d78a5052d85934",
+      "fields": 30,
+      "points": 100,
+      "automaticPoints": 63,
+      "sharedGroups": [],
+      "readableTextbookPages": 0
+    },
+    {
+      "paperId": "zhongzheng-114-2-g9-exam1-science",
+      "version": "06ec053c-b4d3-5084-bb1f-763d8229f097",
+      "documentSha256": "3e0bda9029f217bb58516771427c3a3b13e7d44bccd08f67f6aaed6f85e5c083",
+      "sourceYear": 114,
+      "sourceSemester": 2,
+      "subject": "自然",
+      "original": "a74f270692fea8debbbee00c453f0f0cc24d9c7c8762097291ddb1f73b33bc33",
+      "officialAnswers": "5decfff33e3bd4100af070182f6ccbaf255b6c0d576fabc0d3d348935abb41f5",
+      "fields": 40,
+      "points": 100.0,
+      "automaticPoints": 100.0,
+      "sharedGroups": [
+        "13-15",
+        "17-21"
+      ],
+      "readableTextbookPages": 0
+    },
+    {
+      "paperId": "zhongzheng-114-2-g9-exam1-social",
+      "version": "0d3f1a52-1234-59b5-8a2a-04aefaf81c42",
+      "documentSha256": "fcc5b8c1366622374b4b824701c2b6e160e604b6d3c05d411e693cf33eec2929",
+      "sourceYear": 114,
+      "sourceSemester": 2,
+      "subject": "社會",
+      "original": "159330db3182a36cf7fb02ea24a4ce334198b8b25686bab0d4926719ee1b7100",
+      "officialAnswers": "8d9946d6cc07966206f401acf0b90fc2f9f87a50385fcde6a492b2e09a77344b",
+      "fields": 50,
+      "points": 100,
+      "automaticPoints": 100,
+      "sharedGroups": [
+        "13-14",
+        "15-16",
+        "17-19",
+        "32-33",
+        "38-40"
+      ],
+      "readableTextbookPages": 0
+    }
+  ]
+}
