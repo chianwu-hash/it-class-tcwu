@@ -1,4 +1,4 @@
-import { initReading } from './reading-ui.js';
+import { initReading } from './reading-ui.js?v=20261211-rubric';
 import { createHomeworkDropzone } from './homework-dropzone.js';
 import { makeHomeworkThumbnail } from './homework-thumbnails.js?v=20260910-stored';
 import { initNavbarAuth } from './navbar-auth.js';
