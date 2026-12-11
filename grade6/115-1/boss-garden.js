@@ -1,11 +1,13 @@
 import { initNavbarAuth } from '../../shared/navbar-auth.js';
 import { SUPABASE_URL, SUPABASE_ANON_KEY, getStoredAccessToken } from '../../shared/auth.js';
-import { getRewardTreeCourse, getActivityId } from '../../shared/reward-tree-config.js?v=20261120-g6w12';
+import { getRewardTreeCourse, getActivityId } from '../../shared/reward-tree-config.js?v=20261209-g6w15';
 import { deriveRewardTreeModel } from '../../shared/reward-tree-model.js';
 
 const courseId = 'grade6-115-1';
 const activities = getRewardTreeCourse(courseId).activities.filter(a => a.rewardMode === 'boss');
 const descriptions = {
+    '15:typing_boss_zh_1': { title: '空城計', icon: '🏯', schoolYear: '115', publisher: '康軒', subject: '國語', lesson: '第9課', text: 'p.96 急報抵達長段原文（另附兩組換題），可分次儲存草稿，完成開一朵花。' },
+    '15:typing_boss_en_1': { title: 'Moon Festival', icon: '🌕', schoolYear: '115', publisher: '康軒', subject: '英語', lesson: 'Culture & Festivals', text: 'p.80～82 中秋聚會對話（另附兩組換題），練習縮寫與換行，完成開一朵花。' },
     '12:typing_boss_zh_1': { title: '狐假虎威', icon: '🐯', schoolYear: '115', publisher: '康軒', subject: '國語', lesson: '第8課', text: 'p.89 經典原文，依題目換行逐句輸入。完成並儲存後開一朵花。' },
     '12:typing_boss_en_1': { title: 'Building Good Habits', icon: '🌱', schoolYear: '115', publisher: '康軒', subject: '英語', lesson: 'Unit 4', text: 'p.69～71 Reading 節錄，練習好習慣的長句與標點。完成並儲存後開一朵花。' },
     '11:typing_boss_zh_1': { title: '雨季裡的拖鞋', icon: '👟', schoolYear: '115', publisher: '康軒', subject: '國語', lesson: '第7課', text: '〈大小剛好的鞋子〉p.81第二段全文，共4行。可以分次儲存草稿，完整過關開1朵花。' },
