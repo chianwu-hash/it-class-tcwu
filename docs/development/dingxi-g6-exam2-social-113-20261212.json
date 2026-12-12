@@ -1,0 +1,15 @@
+{
+  "paper": "dingxi-113-1-g6-exam2-social",
+  "version": "17d4e6dc-1b39-5ee3-8c3f-782cc87cd3be",
+  "sha256": "170aaa10bbabc6d02b90649848268e22ba782cdeaa257b0d46faf411b8ec9bf4",
+  "fields": 59,
+  "autoGraded": 58,
+  "selfCheck": 1,
+  "textbookFields": 46,
+  "chapterFields": 13,
+  "privateImages": 1,
+  "formalOAuth": 3,
+  "officialQuestionSha256": "c5a4124c93d96a108f04d53d75e991fe1bc25eaaf1148d2c49b8cfc86d04c475",
+  "officialAnswersSha256": "66957f1e621feb056a8c0931d9bb8f5553369a1273fe6119dbfe2651a8ee1798",
+  "status": "正式抽驗通過"
+}
