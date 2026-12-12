@@ -31,7 +31,7 @@
           }
         ]
       },
-      "navbar": "/grade3/115-1/navbar.js?v=d7d5a237ef95c15b"
+      "navbar": "/grade3/115-1/navbar.js?v=9d8081457ce15d8e"
     },
     {
       "pastExams": true,
@@ -151,7 +151,7 @@
     ]
   },
   "imports": {
-    "/grade3/115-1/navbar.js": "/grade3/115-1/navbar.js?v=d7d5a237ef95c15b",
+    "/grade3/115-1/navbar.js": "/grade3/115-1/navbar.js?v=9d8081457ce15d8e",
     "/grade4/115-1/navbar.js": "/grade4/115-1/navbar.js?v=b131e21fe9a63722",
     "/grade6/115-1/navbar.js": "/grade6/115-1/navbar.js?v=ece6e5d7ad28eee9",
     "/grade9/115-1/navbar.js": "/grade9/115-1/navbar.js?v=b36ae227cdf44973",

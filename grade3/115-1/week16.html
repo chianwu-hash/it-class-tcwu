@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 16 週｜打完一個詞，再回頭挑對字</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="week16.css?v=20261212">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到本週任務</a>
+  <script src="navbar.js?v=20261212-week16"></script>
+
+  <header class="hero">
+    <div class="page-width">
+      <span class="badge"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> 三年級｜第 16 週</span>
+      <h1>打完一個詞，再回頭挑對字</h1>
+      <p>今天要幫小宇做一張桌布標籤！直接在網頁裡練習「回頭選對字」和「把寬寬的數字變回半形」。</p>
+      <i class="fa-solid fa-keyboard hero-icon" aria-hidden="true"></i>
+    </div>
+  </header>
+
+  <main id="main" class="page-width">
+    <nav class="section-links" aria-label="本週任務導覽">
+      <a href="#warmup"><span class="nav-step-num" aria-hidden="true">1</span>找找哪裡怪</a>
+      <a href="#select-word"><span class="nav-step-num" aria-hidden="true">2</span>回頭挑對字</a>
+      <a href="#half-width"><span class="nav-step-num" aria-hidden="true">3</span>變回半形</a>
+      <a href="#label-task"><span class="nav-step-num" aria-hidden="true">4</span>做小宇標籤</a>
+      <a href="#fast"><span class="nav-step-num" aria-hidden="true">5</span>快手任務</a>
+    </nav>
+
+    <div class="mission-tracker" role="region" aria-label="本週主線任務進度">
+      <div class="mission-tracker-info">
+        <span class="mission-tracker-title"><i class="fa-solid fa-flag-checkered" aria-hidden="true"></i> 主線任務進度</span>
+        <span id="mission-count" class="mission-tracker-count" role="status" aria-live="polite">已完成 0 / 5 步</span>
+      </div>
+      <div class="mission-tracker-bar" aria-hidden="true">
+        <div id="mission-fill" class="mission-tracker-fill"></div>
+      </div>
+      <p class="mission-tracker-note">下面五個練習框都<strong>免登入</strong>，打對就會自動幫你打勾（僅供課堂練習對照，不會記錄成績）！</p>
+    </div>
+
+    <!-- 暖身：對比委託單 -->
+    <section id="warmup" class="card card-sky">
+      <div class="card-heading"><span class="icon"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></span><h2>暖身｜幫小宇檢查這張桌布標籤</h2></div>
+      <div class="card-body">
+        <p class="mission-lead">上週的桌布要送給同學「小宇」，看看左邊的錯版標籤和右邊的委託單，你能找出<strong>兩個不一樣的地方</strong>嗎？</p>
+        <div class="order-compare">
+          <div class="order-card order-wrong">
+            <span class="order-tag"><i class="fa-solid fa-circle-xmark" aria-hidden="true"></i> 怪怪的錯版標籤</span>
+            <div class="order-sample" aria-label="小雨的桌布全形１２">小<span class="wrong-mark">雨</span>的桌布<span class="wrong-mark">１２</span></div>
+            <p class="order-note">① 名字打成下雨的「雨」　② 數字「１２」占的地方太寬了！</p>
+          </div>
+          <div class="order-card order-target">
+            <span class="order-tag"><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i> 小宇的委託單（今天目標）</span>
+            <div class="order-sample" aria-label="小宇的桌布半形12">小<span class="right-mark">宇</span>的桌布<span class="right-mark">12</span></div>
+            <p class="order-note">姓名：<strong>小宇</strong>（宇宙的宇）｜編號：<strong>12</strong>（瘦瘦的半形數字）</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 任務一：先打完詞，再回頭挑對字 -->
+    <section id="select-word" class="card card-sky">
+      <div class="card-heading"><span class="icon"><i class="fa-solid fa-spell-check" aria-hidden="true"></i></span><h2>任務一｜先打完詞，再回頭挑對字</h2></div>
+      <div class="card-body">
+        <p class="mission-lead">打常用詞時，<strong>每個字都要打聲調（一聲按空白鍵）</strong>，先打完整個詞再看字，有錯才回頭選！</p>
+        <ol class="step-cards">
+          <!-- 步驟 1 -->
+          <li class="step-card" data-main-step="1">
+            <div class="step-card-header">
+              <div class="step-card-title-group">
+                <span class="step-badge">步驟 1</span>
+                <h3>先打完兩個音，看電腦猜得準不準</h3>
+              </div>
+              <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
+            </div>
+            <div class="step-card-body">
+              <p>只打 <code>ㄍㄨㄥ</code> 時先別急著選字、也先別按 <kbd>Enter</kbd>，直接接著打第二個音，看看電腦怎麼幫你選對字！</p>
+              <div class="practice-grid">
+                <div class="practice-box" data-practice-box="park">
+                  <div class="practice-head">
+                    <label class="practice-label" for="prac-park">練習 A：公園</label>
+                    <span class="practice-pron">ㄍㄨㄥ＋空白鍵 ➜ ㄩㄢˊ</span>
+                  </div>
+                  <div class="practice-input-row">
+                    <input id="prac-park" class="practice-input" type="text" data-practice-input placeholder="在這裡打「公園」" autocomplete="off" spellcheck="false">
+                    <button type="button" class="practice-clear-btn" data-practice-clear>清空</button>
+                  </div>
+                  <div class="practice-feedback" data-practice-feedback role="status" aria-live="polite">輸入 ㄍㄨㄥ＋空白鍵 再接 ㄩㄢˊ，打完兩個音再看字。</div>
+                </div>
+                <div class="practice-box" data-practice-box="work">
+                  <div class="practice-head">
+                    <label class="practice-label" for="prac-work">練習 B：工作</label>
+                    <span class="practice-pron">ㄍㄨㄥ＋空白鍵 ➜ ㄗㄨㄛˋ</span>
+                  </div>
+                  <div class="practice-input-row">
+                    <input id="prac-work" class="practice-input" type="text" data-practice-input placeholder="在這裡打「工作」" autocomplete="off" spellcheck="false">
+                    <button type="button" class="practice-clear-btn" data-practice-clear>清空</button>
+                  </div>
+                  <div class="practice-feedback" data-practice-feedback role="status" aria-live="polite">再打一次 ㄍㄨㄥ＋空白鍵，這次接 ㄗㄨㄛˋ。</div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 步驟 2 -->
+          <li class="step-card" data-main-step="2">
+            <div class="step-card-header">
+              <div class="step-card-title-group">
+                <span class="step-badge">步驟 2</span>
+                <h3>回頭改名字：讓「來了」留在原地！</h3>
+              </div>
+              <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
+            </div>
+            <div class="step-card-body">
+              <p>一次打完四個字的注音（格子之間不用打空格），<strong>先不按 <kbd>Enter</kbd></strong>，回頭把第二格的「雨」改成「宇」！</p>
+              <div class="zhuyin-tiles" role="group" aria-label="四格讀音：第一格ㄒㄧㄠˇ小，第二格ㄩˇ雨改宇，第三格ㄌㄞˊ來，第四格ㄌㄜ˙了">
+                <div class="zhuyin-tile">
+                  <span class="tile-num">第一格</span>
+                  <span class="tile-bopomofo">ㄒㄧㄠˇ</span>
+                  <span class="tile-char">小</span>
+                </div>
+                <div class="zhuyin-tile tile-focus">
+                  <span class="tile-num">第二格（要改這裡）</span>
+                  <span class="tile-bopomofo">ㄩˇ</span>
+                  <span class="tile-char">雨 ➜ 宇</span>
+                </div>
+                <div class="zhuyin-tile">
+                  <span class="tile-num">第三格</span>
+                  <span class="tile-bopomofo">ㄌㄞˊ</span>
+                  <span class="tile-char">來</span>
+                </div>
+                <div class="zhuyin-tile">
+                  <span class="tile-num">第四格</span>
+                  <span class="tile-bopomofo">ㄌㄜ˙</span>
+                  <span class="tile-char">了</span>
+                </div>
+              </div>
+              <div class="action-path" role="group" aria-label="四步驟：停下不按Enter，用左方向鍵移回第二字，按向下鍵開清單選宇，讀對再按Enter">
+                <span class="action-chip">① 停：打完四音不按 <kbd>Enter</kbd></span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip">② 移：按 <kbd>←</kbd> 回第二字</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip chip-strong">③ 選：按 <kbd>↓</kbd> 挑「宇」</span>
+                <span class="path-arrow" aria-hidden="true">➜</span>
+                <span class="action-chip">④ 讀：確認再按 <kbd>Enter</kbd></span>
+              </div>
+              <div class="practice-box" data-practice-box="xiaoyu">
+                <div class="practice-head">
+                  <label class="practice-label" for="prac-xiaoyu">動手試試看：打出「小宇來了」</label>
+                  <span class="practice-pron">找不到字？按空白鍵往下翻</span>
+                </div>
+                <div class="practice-input-row">
+                  <input id="prac-xiaoyu" class="practice-input" type="text" data-practice-input placeholder="先打完四個音，回頭把「雨」改成「宇」" autocomplete="off" spellcheck="false">
+                  <button type="button" class="practice-clear-btn" data-practice-clear>清空重練</button>
+                </div>
+                <div class="practice-feedback" data-practice-feedback role="status" aria-live="polite">先打完四個音，不按 Enter，用 ← 移到第二格按 ↓ 選「宇」。</div>
+              </div>
+              <div class="kid-tip" role="note">
+                <i class="fa-solid fa-ear-listen" aria-hidden="true"></i>
+                <div><strong>一直找不到「宇」？</strong>聽聽清單裡的字！如果都是「魚、餘」，代表不小心把三聲（ㄩˇ）打成二聲（ㄩˊ）囉，改成三聲就能找到！</div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 步驟 3 -->
+          <li class="step-card" data-main-step="3">
+            <div class="step-card-header">
+              <div class="step-card-title-group">
+                <span class="step-badge">步驟 3</span>
+                <h3>換成兩個字：跟做「蜜蜂飛」</h3>
+              </div>
+              <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
+            </div>
+            <div class="step-card-body">
+              <p>兩個詞都讀 <code>ㄇㄧˋ ㄈㄥ</code>，哪一個才會飛？打完「飛」先別按 <kbd>Enter</kbd>，用 <kbd>←</kbd> 回頭按 <kbd>↓</kbd> 選對詞，保留後面的「飛」！</p>
+              <div class="word-contrast">
+                <div class="contrast-pill is-match">
+                  <span class="contrast-emoji" aria-hidden="true">🐝</span>
+                  <div>
+                    <div class="contrast-word">蜜蜂（會飛的）</div>
+                    <div class="contrast-desc">ㄇㄧˋ ㄈㄥ — 今天要選這個！</div>
+                  </div>
+                </div>
+                <div class="contrast-pill">
+                  <span class="contrast-emoji" aria-hidden="true">📦</span>
+                  <div>
+                    <div class="contrast-word">密封（盒子蓋緊）</div>
+                    <div class="contrast-desc">ㄇㄧˋ ㄈㄥ — 不是會飛的昆蟲喔</div>
+                  </div>
+                </div>
+              </div>
+              <div class="practice-box" data-practice-box="bee">
+                <div class="practice-head">
+                  <label class="practice-label" for="prac-bee">動手試試看：打出「蜜蜂飛」</label>
+                  <span class="practice-pron">ㄇㄧˋ ㄈㄥ ㄈㄟ</span>
+                </div>
+                <div class="practice-input-row">
+                  <input id="prac-bee" class="practice-input" type="text" data-practice-input placeholder="在這裡打「蜜蜂飛」" autocomplete="off" spellcheck="false">
+                  <button type="button" class="practice-clear-btn" data-practice-clear>清空重練</button>
+                </div>
+                <div class="practice-feedback" data-practice-feedback role="status" aria-live="polite">打完 ㄇㄧˋ ㄈㄥ ㄈㄟ 先別按 Enter，回頭檢查是不是會飛的「蜜蜂」。</div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 任務二：把數字變回半形 -->
+    <section id="half-width" class="card card-teal">
+      <div class="card-heading"><span class="icon"><i class="fa-solid fa-text-width" aria-hidden="true"></i></span><h2>任務二｜把寬寬的數字變回半形</h2></div>
+      <div class="card-body">
+        <p class="mission-lead">下面兩行都沒有多按空白鍵，看「月」從哪裡開始！按住 <kbd>Shift</kbd> 時不小心碰到 <kbd>空白鍵</kbd>，數字就會變寬成「全形」。</p>
+
+        <div class="width-compare-box" role="group" aria-label="半形 12月 與全形 １２月 寬度對照">
+          <div class="width-line">
+            <span class="width-mono">12月</span>
+            <span class="width-badge is-half"><i class="fa-solid fa-check" aria-hidden="true"></i> 半形（瘦瘦的，標籤要用這個）</span>
+          </div>
+          <div class="width-line">
+            <span class="width-mono">１２月</span>
+            <span class="width-badge is-full"><i class="fa-solid fa-xmark" aria-hidden="true"></i> 全形（太寬了，要切回來！）</span>
+          </div>
+        </div>
+
+        <div class="case-grid" role="group" aria-label="三種打字情況與處理方式">
+          <div class="case-card">
+            <div class="case-sample">ㄅㄆㄇ</div>
+            <div class="case-action"><strong>跑出注音符號：</strong>先清掉注音，單按一下 <kbd>Shift</kbd> 切到「英」再試。</div>
+          </div>
+          <div class="case-card case-ok">
+            <div class="case-sample">12 / abc</div>
+            <div class="case-action"><strong>這是半形：</strong>已經對了！不用再切換。</div>
+          </div>
+          <div class="case-card case-fix">
+            <div class="case-sample">１２ / ａｂｃ</div>
+            <div class="case-action"><strong>太寬了（全形）：</strong>按住 <kbd>Shift</kbd> 輕點一下 <kbd>空白鍵</kbd>，放開雙手再重打 <code>12</code> 檢查。</div>
+          </div>
+        </div>
+
+        <div class="kid-tip" role="note">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <div><strong>先看右下角！</strong>要保持在微軟注音的「<strong>中／英</strong>」（如果是純英文 <code>ENG</code>，按 <kbd>Win</kbd>＋<kbd>空白鍵</kbd> 切回微軟注音）。中文標點「，」「。」本來就比較寬，不用切喔！</div>
+        </div>
+
+        <ol class="step-cards">
+          <!-- 步驟 4 -->
+          <li class="step-card" data-main-step="4">
+            <div class="step-card-header">
+              <div class="step-card-title-group">
+                <span class="step-badge">步驟 4</span>
+                <h3>動手救一次：先故意變寬 １２，再救回 12！</h3>
+              </div>
+              <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
+            </div>
+            <div class="step-card-body">
+              <p>先單按 <kbd>Shift</kbd> 確認右下角是微軟注音「<strong>英</strong>」。先在左格故意切一次全形，再保留左格、換到右格親手救回半形！</p>
+              <div class="practice-grid">
+                <div class="practice-box" data-practice-box="fullwidth">
+                  <div class="practice-head">
+                    <label class="practice-label" for="prac-full">① 體驗全形（故意變寬）</label>
+                    <span class="practice-pron">按一次 Shift＋空白鍵</span>
+                  </div>
+                  <div class="practice-input-row">
+                    <input id="prac-full" class="practice-input mono-input" type="text" data-practice-input placeholder="切全形後打 １２" autocomplete="off" spellcheck="false">
+                    <button type="button" class="practice-clear-btn" data-practice-clear>清空</button>
+                  </div>
+                  <div class="practice-feedback" data-practice-feedback role="status" aria-live="polite">在微軟注音「英」下按一次 Shift＋空白鍵，再打 12 試試看。</div>
+                </div>
+                <div class="practice-box" data-practice-box="halfwidth">
+                  <div class="practice-head">
+                    <label class="practice-label" for="prac-half">② 親手救回半形</label>
+                    <span class="practice-pron">再按一次 Shift＋空白鍵</span>
+                  </div>
+                  <div class="practice-input-row">
+                    <input id="prac-half" class="practice-input mono-input" type="text" data-practice-input placeholder="切回半形後打 12" autocomplete="off" spellcheck="false">
+                    <button type="button" class="practice-clear-btn" data-practice-clear>清空</button>
+                  </div>
+                  <div class="practice-feedback" data-practice-feedback role="status" aria-live="polite">再按一次 Shift＋空白鍵 切回半形，打出瘦瘦的 12。</div>
+                </div>
+              </div>
+              <div class="alt-method">
+                <strong>小發現：</strong>切回半形後，左邊原本打好的「１２」不會自己變瘦喔！真實改檔名時，要把舊的全形數字刪掉重打才算修好。
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 任務三：獨立驗收做標籤 -->
+    <section id="label-task" class="card card-violet">
+      <div class="card-heading"><span class="icon"><i class="fa-solid fa-tag" aria-hidden="true"></i></span><h2>任務三｜獨立驗收：做出小宇的桌布標籤！</h2></div>
+      <div class="card-body">
+        <ol class="step-cards">
+          <!-- 步驟 5 -->
+          <li class="step-card" data-main-step="5">
+            <div class="step-card-header">
+              <div class="step-card-title-group">
+                <span class="step-badge">步驟 5</span>
+                <h3>照委託單，親手打出「小宇的桌布12」</h3>
+              </div>
+              <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
+            </div>
+            <div class="step-card-body">
+              <p>委託單內容：<strong>姓名「小宇」｜物品「桌布」｜編號「12」（半形）</strong>。先確認中文都選對，再到字尾切「英」打半形數字！</p>
+              <div class="practice-box" data-practice-box="label">
+                <div class="practice-head">
+                  <label class="practice-label" for="prac-label">最後委託單驗收框</label>
+                  <span class="practice-pron">目標：小宇的桌布12</span>
+                </div>
+                <div class="practice-input-row">
+                  <input id="prac-label" class="practice-input mono-input" type="text" data-practice-input placeholder="在這裡打出：小宇的桌布12" autocomplete="off" spellcheck="false">
+                  <button type="button" class="practice-clear-btn" data-practice-clear>清空重打</button>
+                </div>
+                <div class="practice-feedback" data-practice-feedback role="status" aria-live="polite">先確認中文「小宇的桌布」，再到字尾切「英」打半形 12。</div>
+              </div>
+              <details class="hint-toggle">
+                <summary><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> 卡住了嗎？點這裡看步驟提示</summary>
+                <div class="hint-toggle-body">
+                  ① 單按 <kbd>Shift</kbd> 切回「中」 ➜ ② 打 <code>小宇的桌布</code>（留意「的」是輕聲 <code>˙ㄉㄜ</code>，「宇」要回頭選對字） ➜ ③ 按 <kbd>Enter</kbd> 確認中文 ➜ ④ 在字尾單按 <kbd>Shift</kbd> 切「英」 ➜ ⑤ 打半形 <code>12</code>！
+                </div>
+              </details>
+            </div>
+          </li>
+        </ol>
+
+        <!-- 快手延伸小挑戰（把「我看蜜蜂飛」與「小宇的桌布a12」放這裡） -->
+        <div class="bonus-mini-card" aria-label="快手延伸小挑戰">
+          <div class="bonus-mini-title"><i class="fa-solid fa-star" aria-hidden="true"></i> 快手延伸小挑戰（做完步驟 5 再試！）</div>
+          <div class="practice-grid">
+            <div class="practice-box" data-practice-box="bonus-bee">
+              <div class="practice-head">
+                <label class="practice-label" for="prac-bonus-bee">挑戰 1：我看蜜蜂飛</label>
+                <span class="practice-pron">保留前面與後面</span>
+              </div>
+              <div class="practice-input-row">
+                <input id="prac-bonus-bee" class="practice-input" type="text" data-practice-input placeholder="打出：我看蜜蜂飛" autocomplete="off" spellcheck="false">
+                <button type="button" class="practice-clear-btn" data-practice-clear>清空</button>
+              </div>
+              <div class="practice-feedback" data-practice-feedback role="status" aria-live="polite">遮住提示自己試：保留前面的「我看」和後面的「飛」。</div>
+            </div>
+            <div class="practice-box" data-practice-box="bonus-label">
+              <div class="practice-head">
+                <label class="practice-label" for="prac-bonus-label">挑戰 2：小宇的桌布a12</label>
+                <span class="practice-pron">字母和數字都要半形</span>
+              </div>
+              <div class="practice-input-row">
+                <input id="prac-bonus-label" class="practice-input mono-input" type="text" data-practice-input placeholder="打出：小宇的桌布a12" autocomplete="off" spellcheck="false">
+                <button type="button" class="practice-clear-btn" data-practice-clear>清空</button>
+              </div>
+              <div class="practice-feedback" data-practice-feedback role="status" aria-live="polite">中文後面接半形小寫 a 和半形數字 12。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 快手任務（與第 15 週相同三欄） -->
+    <section id="fast" class="card card-sky">
+      <div class="card-heading"><span class="icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></span><h2>快手任務｜完成標籤驗收後選一項</h2></div>
+      <div class="card-body">
+        <div class="quick-grid">
+          <article>
+            <h3><i class="fa-solid fa-keyboard" aria-hidden="true"></i> 中英打六關</h3>
+            <p>本週練〈巨人的花園〉與 Me and My Favorite Thing，六關由短到長，練習選字與半形數字。</p>
+            <div class="step-meta"><span class="book-chip">國語第 11 課・英語 Final Review</span></div>
+            <div class="quick-actions"><a class="action" href="#typing">開始第 16 週六關</a></div>
+          </article>
+          <article>
+            <h3><i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i> 中英打基礎</h3>
+            <p>想練習注音選字或英文指法？選一項從自己的進度接著練。</p>
+            <div class="step-meta"><span class="book-chip">課本 p.102–103、119–122</span></div>
+            <div class="quick-actions">
+              <a class="action" href="zhuyin-foundation.html">中打基礎</a>
+              <a class="action" href="typing-foundation.html">英打基礎</a>
+            </div>
+          </article>
+          <article>
+            <h3><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i> 考前練功坊</h3>
+            <p>選一科已教過的單元練一題，答錯時看看解析再想一次。</p>
+            <div class="step-meta"><span class="book-chip">校本各科題庫</span></div>
+            <div class="quick-actions"><a class="action" href="quiz-library.html">前往考前練功坊</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEEK16_TYPING -->
+    <section id="typing" class="card card-amber">
+      <div class="card-heading"><span class="icon"><i class="fa-solid fa-keyboard" aria-hidden="true"></i></span><h2>快手中英打｜巨人的花園 × Me and My Favorite Thing</h2></div>
+      <div class="card-body">
+        <p>完成前五關合計一片葉，第六關完成再得一朵花。從自己本週的進度繼續。</p>
+        <p id="progress-status" class="identity-note" role="status" aria-live="polite">請先登入學校 Google 帳號，才能開始闖關並保存進度。</p>
+        <div id="typing-levels-container" data-google-activity inert>
+          <article id="block-level1" class="level">
+            <div class="level-heading"><span class="language-tag ">中文</span><h4>第 1 關｜巨人的花園</h4></div>
+            <p>留意「的」是輕聲，先打完「花園」再檢查選字。</p>
+            <pre class="target select-none pointer-events-none" id="target-level1">巨人的花園</pre>
+            <p class="book-ref">康軒國語三上第十一課〈巨人的花園〉p.116</p>
+            <label for="input-level1">逐字輸入</label>
+            <input id="input-level1" type="text" disabled autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false" ondrop="return false">
+            <button type="button" onclick="checkLevel(1)" disabled>檢查第 1 關</button>
+            <div id="msg-level1" class="level-message" role="status" aria-live="polite"></div>
+          </article>
+
+          <article id="block-level2" class="level hidden">
+            <div class="level-heading"><span class="language-tag english">英文</span><h4>第 2 關｜最喜愛的物品</h4></div>
+            <p>最喜愛的英文，全部小寫。</p>
+            <pre class="target select-none pointer-events-none" id="target-level2">favorite</pre>
+            <p class="book-ref">翰林 Here We Go! 1 Final Review p.79</p>
+            <label for="input-level2">逐字輸入</label>
+            <input id="input-level2" type="text" disabled autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false" ondrop="return false">
+            <button type="button" onclick="checkLevel(2)" disabled>檢查第 2 關</button>
+            <div id="msg-level2" class="level-message" role="status" aria-live="polite"></div>
+          </article>
+
+          <article id="block-level3" class="level hidden">
+            <div class="level-heading"><span class="language-tag ">中文</span><h4>第 3 關｜一座大花園</h4></div>
+            <p>先打完詞再確認選字，留意「蓋」、「座」和全形逗號、句號。</p>
+            <pre class="target select-none pointer-events-none" id="target-level3">有一個巨人，他蓋了一座大花園。</pre>
+            <p class="book-ref">康軒國語三上第十一課〈巨人的花園〉p.117</p>
+            <label for="input-level3">逐字輸入</label>
+            <input id="input-level3" type="text" disabled autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false" ondrop="return false">
+            <button type="button" onclick="checkLevel(3)" disabled>檢查第 3 關</button>
+            <div id="msg-level3" class="level-message" role="status" aria-live="polite"></div>
+          </article>
+
+          <article id="block-level4" class="level hidden">
+            <div class="level-heading"><span class="language-tag english">英文</span><h4>第 4 關｜自我介紹</h4></div>
+            <p>檢查 My、Marie、I'm 的大寫、半形直撇號，還有半形數字 9。</p>
+            <pre class="target select-none pointer-events-none" id="target-level4">My name is Marie. I'm 9 years old.</pre>
+            <p class="book-ref">翰林 Here We Go! 1 Final Review〈Me and My Favorite Thing〉p.78</p>
+            <label for="input-level4">逐字輸入</label>
+            <input id="input-level4" type="text" disabled autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false" ondrop="return false">
+            <button type="button" onclick="checkLevel(4)" disabled>檢查第 4 關</button>
+            <div id="msg-level4" class="level-message" role="status" aria-live="polite"></div>
+          </article>
+
+          <article id="block-level5" class="level hidden">
+            <div class="level-heading"><span class="language-tag ">中文</span><h4>第 5 關｜春天又回來了</h4></div>
+            <p>四個分句連起來，先打完常用詞再檢查「盛開」、「隨著」和三個全形逗號。</p>
+            <pre class="target select-none pointer-events-none" id="target-level5">這時百花盛開，鳥語花香，春天隨著孩子們的笑聲，又回到花園裡來了。</pre>
+            <p class="book-ref">康軒國語三上第十一課〈巨人的花園〉p.119</p>
+            <label for="input-level5">逐字輸入</label>
+            <input id="input-level5" type="text" disabled autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false" ondrop="return false">
+            <button type="button" onclick="checkLevel(5)" disabled>檢查第 5 關</button>
+            <div id="msg-level5" class="level-message" role="status" aria-live="polite"></div>
+          </article>
+
+          <article id="block-level6" class="level hidden boss">
+            <div class="level-heading"><span class="language-tag mixed">中英混合</span><h4>第 6 關｜花園變熱鬧 × 我最愛的文具</h4></div>
+            <p>逐行輸入。兩行中文留意全形驚嘆號「！」；兩行英文切換大小寫並使用半形直撇號與句點。</p>
+            <pre class="target select-none pointer-events-none" id="target-level6">他們走過的地方，草綠了！
+跑過的地方，花開了！
+This is my favorite pencil.
+It's yellow and green.</pre>
+            <p class="book-ref">康軒國語三上第十一課 p.118；翰林 Here We Go! 1 Final Review p.79，教師跨科組題</p>
+            <label for="input-level6">逐字輸入，依題目換行</label>
+            <textarea id="input-level6" rows="6" disabled autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false" ondrop="return false"></textarea>
+            <button type="button" onclick="checkLevel(6)" disabled>檢查第 6 關</button>
+            <div id="msg-level6" class="level-message" role="status" aria-live="polite"></div>
+          </article>
+        </div>
+
+        <details class="offline-preview">
+          <summary>展開離線練習題目</summary>
+          <p>若網路或帳號暫時無法登入，可照下方題目練習（離線練習不會記錄闖關成果）。</p>
+          <h4>第 1 關</h4><pre>巨人的花園</pre>
+          <h4>第 2 關</h4><pre>favorite</pre>
+          <h4>第 3 關</h4><pre>有一個巨人，他蓋了一座大花園。</pre>
+          <h4>第 4 關</h4><pre>My name is Marie. I'm 9 years old.</pre>
+          <h4>第 5 關</h4><pre>這時百花盛開，鳥語花香，春天隨著孩子們的笑聲，又回到花園裡來了。</pre>
+          <h4>第 6 關</h4><pre>他們走過的地方，草綠了！
+跑過的地方，花開了！
+This is my favorite pencil.
+It's yellow and green.</pre>
+        </details>
+      </div>
+    </section>
+    <!-- /WEEK16_TYPING -->
+  </main>
+
+  <footer class="page-width page-footer"><a class="text-link" href="index.html">回三年級任務地圖</a></footer>
+
+  <script type="module" src="week16.js?v=20261212"></script>
+</body>
+</html>
