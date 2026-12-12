@@ -5,26 +5,28 @@
     {
       "subject": "國語",
       "paper": "dingxi-113-1-g3-exam2-chinese",
-      "version": "cd579225-9025-55c9-b585-0635a27a535a",
-      "sha256": "1bd25b66a7a8b8431925522e7fd85c1d989122944704a0389d82bf320e4e194c",
+      "version": "689e8115-0f98-5bc7-ab87-fef57827d942",
+      "sha256": "2d8e7f42ccf9bce3ff60e63318b724bb9992ecb47185671082f572c37fd773a9",
       "fields": 62,
       "sourceSlots": 62,
       "selfCheck": 9,
       "textbookFields": 23,
       "originalSha256": "5d7de6165924ea50e6968c88957359c593430cc8531e5d900c0ebea63778a4dc",
-      "teacherSha256": "4673ab8f482eca9314eb46553d111b008a0ba241c1516e58c6ad32f64f73cac9"
+      "teacherSha256": "4673ab8f482eca9314eb46553d111b008a0ba241c1516e58c6ad32f64f73cac9",
+      "formalOAuth": 4
     },
     {
       "subject": "英語",
       "paper": "dingxi-113-1-g3-exam2-english",
-      "version": "a00d02eb-0aa3-5f11-bc55-e7b7db5f36ce",
-      "sha256": "6d03b7f4e826358e8c2dbb2e9b1879aae77e115f3c00f65e39a3ebfc2d2f777e",
+      "version": "08b91df4-3621-59c4-9fd6-1a1640975664",
+      "sha256": "1bd6eef4efd67a99b07d9a266dfadd56ad4a97aa51af8b2314cf2f5925fc0278",
       "fields": 56,
       "sourceSlots": 56,
       "selfCheck": 5,
       "textbookFields": 45,
       "originalSha256": "14bb3e6280ef7b1775e13ff7562ac25ce0e6fa2436d556b3be4898ff9373f6f3",
-      "teacherSha256": "c78766c33c631bf1091c94abc4b0c8d8b841e60075fdb1fbd8f0d999d427b208"
+      "teacherSha256": "c78766c33c631bf1091c94abc4b0c8d8b841e60075fdb1fbd8f0d999d427b208",
+      "formalOAuth": 3
     },
     {
       "subject": "數學",
@@ -36,7 +38,8 @@
       "selfCheck": 11,
       "textbookFields": 67,
       "originalSha256": "54877b5696c84534371c7d6305673fa0f4534be9c6716262139e738cd138e151",
-      "teacherSha256": "a1393695b840474e54f2fc95b5da4e0afb600d1daeee3cc1ec4f3d4a329a7574"
+      "teacherSha256": "a1393695b840474e54f2fc95b5da4e0afb600d1daeee3cc1ec4f3d4a329a7574",
+      "formalOAuth": 4
     },
     {
       "subject": "自然",
@@ -48,7 +51,8 @@
       "selfCheck": 2,
       "textbookFields": 40,
       "originalSha256": "87afa394e6a808a579058b66ef0d905405972cbb499fee976c6038dfb85aba20",
-      "teacherSha256": "c08ba7a92949a486857be53c9ab1f10ab58f7990750485d11ea7264b0083aa4f"
+      "teacherSha256": "c08ba7a92949a486857be53c9ab1f10ab58f7990750485d11ea7264b0083aa4f",
+      "formalOAuth": 2
     },
     {
       "subject": "社會",
@@ -60,10 +64,11 @@
       "selfCheck": 2,
       "textbookFields": 29,
       "originalSha256": "9999a5711f60a56be02f91d8fafa55690911d32630fc9ca3baae4b09eb512a2c",
-      "teacherSha256": "0db821c206d45b25ee430d6b668a4d37017627f14f3b774e4700230754d9ab79"
+      "teacherSha256": "0db821c206d45b25ee430d6b668a4d37017627f14f3b774e4700230754d9ab79",
+      "formalOAuth": 3
     }
   ],
-  "status": "候選正式抽驗中",
+  "status": "正式抽驗通過，發布及上線後讀回以固定收據為準",
   "isolated": {
     "total": 286,
     "automatic": 257,
@@ -73,5 +78,37 @@
   "textbookPages": 55,
   "images": 40,
   "practiceAudio": 20,
-  "formalSampleTarget": 16
+  "formalSampleTarget": 16,
+  "media": {
+    "images": 40,
+    "adaptedAudio": 20,
+    "authenticatedReadback": 60
+  },
+  "materials": {
+    "pageFields": 204,
+    "distinctPages": 55,
+    "chapterOnlyFields": 82,
+    "fixedPublisherPractice": 0
+  },
+  "officialAudio": false,
+  "formalOAuth": {
+    "samples": 16,
+    "passed": 16,
+    "pageAndReturn": 15,
+    "chapterGuidance": 1,
+    "answerPreserved": 16,
+    "sampleRate": 0.05,
+    "rule": "per-paper rounded up"
+  },
+  "partner": {
+    "plans": 5,
+    "fields": 286,
+    "isolatedCapacities": [
+      2,
+      3,
+      4
+    ],
+    "sourceMedia": 60
+  },
+  "releaseReceipt": "https://github.com/chianwu-hash/it-class-tcwu/pull/732#issuecomment-7643051414"
 }
