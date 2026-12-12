@@ -1,3 +1,8 @@
+## 九年級 115 下考古題候選：中正國中 112 至 114 學年度
+
+- 113／114 一段 10 卷 419 欄、二段 10 卷 401 欄完成隔離驗證，依序收在 [PR #722](https://github.com/chianwu-hash/it-class-tcwu/pull/722) 和 [PR #723](https://github.com/chianwu-hash/it-class-tcwu/pull/723)。接著完成 112 一、二段五科 10 卷 405 欄。逐欄等值送答與讀回、私有候選指紋及交接狀態詳[總帳](zhongzheng-grade9-lower-112-20261210.md)。
+- 三年度共 30 卷、1,225 欄完成候選驗證。115 下正式入口待開，後續依序核實教材與媒體、正式抽驗、啟用並讀回。112 至 114 下三段原卷未見於[校方目錄](https://www.ccjhs.ntpc.edu.tw/p/403-1000-114-1.php?Lang=zh-tw)。
+
 # 九年級 112 上第三次段考考古題
 
 - 新北市立中正國中五科共 237 欄，官方原件、解答、共用題組、教材及配題均記錄於[總帳](zhongzheng-grade9-third-exams.md)與[版本清冊](zhongzheng-grade9-third-112-manifest.json)。正式學生抽驗及停用版本逐欄讀回通過。
