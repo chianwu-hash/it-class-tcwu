@@ -1,3 +1,7 @@
+# 頂溪六年級 113 上國語、英語、數學、自然期末考古卷
+
+- 229 欄正式暫存逐欄比對，13 欄正式 OAuth 通過。啟用、逐欄讀回及撤銷驗收授權回寫[同批收據](https://github.com/chianwu-hash/it-class-tcwu/pull/734#issuecomment-7643807878)。
+
 # 六年級 113 上社會期末考古卷
 
 - 頂溪原卷與教師解答已核對，59 欄逐欄隔離讀回，3 欄通過正式 OAuth。正式資料發布、讀回及撤銷驗收授權見[同批收據](https://github.com/chianwu-hash/it-class-tcwu/pull/733#issuecomment-7643540529)。

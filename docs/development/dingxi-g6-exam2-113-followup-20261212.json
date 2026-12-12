@@ -1,0 +1,109 @@
+{
+  "source": "頂溪國小 113 上六年級第二次定期評量",
+  "status": "正式抽驗通過，發布及逐欄讀回以固定收據為準",
+  "papers": [
+    {
+      "paper": "dingxi-113-1-g6-exam2-chinese",
+      "version": "4b270e14-cfcf-5cf9-91ee-891b13aa7370",
+      "sha256": "8604b2fe98ac072c6161a71a6494bc9deebe64b64f3687236660f657aab4ec5e",
+      "fields": 65,
+      "textbookFields": 24,
+      "points": 100,
+      "blocked": [],
+      "sourceSha256": "bd89acaf2f1b7d906631800809b67e51a40914abb546e8663ed2e0ad23740e8e",
+      "teacherSha256": "807b92c97337c1f38b05058210abe510b6759007395b1b4c985a12ee6102187c",
+      "oauthSamples": 4
+    },
+    {
+      "paper": "dingxi-113-1-g6-exam2-english",
+      "version": "bdacbf76-24ff-504e-affe-b7c1a07564c2",
+      "sha256": "a3f6bbd9bf0a82cabd55dbb4d0784f16aa78a86710ff3214461eaead74a85419",
+      "fields": 51,
+      "textbookFields": 44,
+      "points": 100,
+      "blocked": [],
+      "sourceSha256": "d4f6549ec41cb335307de44ff0b1c99efe915cb24a45380e96004f371ba653b7",
+      "teacherSha256": "7a3bec05acce911c00f7d97b5d390e95a20680460c6d47093bb58849c43efbe2",
+      "oauthSamples": 3
+    },
+    {
+      "paper": "dingxi-113-1-g6-exam2-math",
+      "version": "9f96767b-8b9a-5ac6-8786-827f246dc435",
+      "sha256": "39bd783eee485e7d1d6c3c27a2e4a68eb0be25240b7079cad7d5c51ecc2454df",
+      "fields": 60,
+      "textbookFields": 60,
+      "points": 100,
+      "blocked": [],
+      "sourceSha256": "7478743c011335e8dcbaf0f7fc89dc7f93c52d745923e23e5eec2c0efb18e593",
+      "teacherSha256": "86c0f5b508e861479fb42c615a39b316084f829f87781764e6cf3841f5a396d6",
+      "oauthSamples": 3
+    },
+    {
+      "paper": "dingxi-113-1-g6-exam2-science",
+      "version": "9458440a-3a2c-59fe-ae69-88398b67c870",
+      "sha256": "c02681fc38781aae90f18025877d915f98cdc49359d69233af185a156ccfc626",
+      "fields": 53,
+      "textbookFields": 53,
+      "points": 92,
+      "blocked": [
+        {
+          "id": "a05",
+          "label": "一、選擇 5",
+          "points": 2,
+          "reason": "教師解答手寫保留兩個候選代號，現有證據不能唯一判分。"
+        },
+        {
+          "id": "a06",
+          "label": "一、選擇 6",
+          "points": 2,
+          "reason": "校務原卷問海蝕溝，教師解答同題號問火成岩分類。"
+        },
+        {
+          "id": "a07",
+          "label": "一、選擇 7",
+          "points": 2,
+          "reason": "校務原卷問礦物互刻，教師解答同題號問沉積岩形成。"
+        },
+        {
+          "id": "c02",
+          "label": "三、素養 2",
+          "points": 2,
+          "reason": "兩份卷選項改動，教師所選內容不在校務原卷。"
+        }
+      ],
+      "sourceSha256": "8bc43ef44ff5652131ce1f8251c3acc61daa1169ecffa07c5f0628d70a4e1ef4",
+      "teacherSha256": "cb3df606eac2b72bd829201129a717434823ff4d81352a12c2722de63661f393",
+      "oauthSamples": 3
+    }
+  ],
+  "fields": 229,
+  "textbookFields": 181,
+  "chapterFields": 48,
+  "manuallyBlocked": 4,
+  "images": 44,
+  "officialScriptSyntheticAudio": 18,
+  "officialAudioAvailable": false,
+  "formalOAuth": {
+    "samples": 13,
+    "passCount": 13,
+    "materialViews": 12,
+    "preserved": 13,
+    "deniedUndisclosedReferences": 2
+  },
+  "isolated": {
+    "fields": 229,
+    "graded": 213,
+    "selfCheck": 16,
+    "additionalAnswerVariants": 64
+  },
+  "partner": {
+    "papers": 4,
+    "fields": 229,
+    "isolatedCapacities": [
+      2,
+      3,
+      4
+    ]
+  },
+  "releaseReceipt": "https://github.com/chianwu-hash/it-class-tcwu/pull/734#issuecomment-7643807878"
+}
