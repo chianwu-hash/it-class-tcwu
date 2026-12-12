@@ -1,0 +1,451 @@
+@import url('./week15.css?v=20261208');
+
+/* 第 16 週專屬樣式：網頁內建注音組字與半全形互動練習區 */
+.card-violet { --border: #ddd6fe; --light: #f5f3ff; --deep: #6d28d9; }
+
+/* 暖身委託單對照區 */
+.order-compare {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.order-card {
+    padding: 18px 20px;
+    border-radius: 18px;
+    border: 2.5px solid #e2e8f0;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.order-card.order-wrong {
+    border-color: #fca5a5;
+    background: linear-gradient(180deg, #fef2f2 0%, #ffffff 100%);
+}
+
+.order-card.order-target {
+    border-color: #86efac;
+    background: linear-gradient(180deg, #f0fdf4 0%, #ffffff 100%);
+}
+
+.order-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    align-self: flex-start;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.92rem;
+    font-weight: 900;
+}
+
+.order-wrong .order-tag {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.order-target .order-tag {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.order-sample {
+    font-family: 'Noto Sans Mono', 'Consolas', 'Microsoft JhengHei', monospace;
+    font-size: clamp(1.35rem, 2.6vw, 1.85rem);
+    font-weight: 900;
+    letter-spacing: 0.04em;
+    color: #0f172a;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1.5px dashed #cbd5e1;
+    text-align: center;
+}
+
+.order-sample .wrong-mark {
+    color: #dc2626;
+    background: #fee2e2;
+    padding: 0 4px;
+    border-radius: 6px;
+}
+
+.order-sample .right-mark {
+    color: #15803d;
+    background: #dcfce7;
+    padding: 0 4px;
+    border-radius: 6px;
+}
+
+.order-note {
+    margin: 0;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #475569;
+}
+
+/* 四格讀音視覺卡（小雨／小宇來了） */
+.zhuyin-tiles {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.zhuyin-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 12px 10px;
+    border-radius: 16px;
+    border: 2px solid #bae6fd;
+    background: #f0f9ff;
+    text-align: center;
+}
+
+.zhuyin-tile.tile-focus {
+    border-color: #f59e0b;
+    background: #fffbeb;
+    box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.16);
+}
+
+.tile-num {
+    font-size: 0.82rem;
+    font-weight: 900;
+    color: #64748b;
+}
+
+.tile-focus .tile-num {
+    color: #b45309;
+}
+
+.tile-bopomofo {
+    font-size: 1.15rem;
+    font-weight: 900;
+    color: #0369a1;
+}
+
+.tile-focus .tile-bopomofo {
+    color: #b45309;
+}
+
+.tile-char {
+    font-size: 1.35rem;
+    font-weight: 900;
+    color: #0f172a;
+}
+
+.tile-focus .tile-char {
+    color: #92400e;
+}
+
+/* 蜜蜂 vs 密封對比膠囊 */
+.word-contrast {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.contrast-pill {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border-radius: 14px;
+    border: 2px solid #cbd5e1;
+    background: #f8fafc;
+}
+
+.contrast-pill.is-match {
+    border-color: #5eead4;
+    background: #f0fdfa;
+}
+
+.contrast-emoji {
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.contrast-word {
+    font-size: 1.25rem;
+    font-weight: 900;
+    color: #0f172a;
+}
+
+.contrast-desc {
+    font-size: 0.94rem;
+    color: #475569;
+    font-weight: 700;
+}
+
+/* 網頁內建互動練習框 */
+.practice-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.practice-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px 18px;
+    border-radius: 16px;
+    border: 2px solid #93c5fd;
+    background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.practice-box.is-pass {
+    border-color: #4ade80;
+    background: linear-gradient(180deg, #f0fdf4 0%, #ffffff 100%);
+}
+
+.practice-box.is-warn {
+    border-color: #fbbf24;
+    background: linear-gradient(180deg, #fffbeb 0%, #ffffff 100%);
+}
+
+.practice-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.practice-label {
+    font-size: 1.05rem;
+    font-weight: 900;
+    color: #0c4a6e;
+}
+
+.practice-pron {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #e0f2fe;
+    color: #0369a1;
+    font-size: 0.92rem;
+    font-weight: 900;
+}
+
+.practice-input-row {
+    display: flex;
+    align-items: stretch;
+    gap: 10px;
+}
+
+.practice-input {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 12px 16px;
+    border-radius: 12px;
+    border: 2.5px solid #cbd5e1;
+    background: #ffffff;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.4;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.practice-input.mono-input {
+    font-family: 'Noto Sans Mono', 'Consolas', 'Microsoft JhengHei', monospace;
+}
+
+.practice-input:focus {
+    outline: none;
+    border-color: #0284c7;
+    box-shadow: 0 0 0 4px rgba(2, 132, 199, 0.18);
+}
+
+.practice-clear-btn {
+    padding: 0 14px;
+    border-radius: 12px;
+    border: 2px solid #cbd5e1;
+    background: #f8fafc;
+    color: #475569;
+    font-size: 0.94rem;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.practice-clear-btn:hover {
+    border-color: #94a3b8;
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+.practice-feedback {
+    min-height: 26px;
+    font-size: 1rem;
+    font-weight: 800;
+    color: #475569;
+    line-height: 1.55;
+}
+
+.practice-box.is-pass .practice-feedback {
+    color: #15803d;
+}
+
+.practice-box.is-warn .practice-feedback {
+    color: #b45309;
+}
+
+/* 半形 vs 全形對齊比較尺 */
+.width-compare-box {
+    padding: 16px 20px;
+    border-radius: 16px;
+    border: 2px solid #99f6e4;
+    background: #f0fdfa;
+    display: grid;
+    gap: 10px;
+}
+
+.width-line {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.width-mono {
+    font-family: 'Consolas', 'Courier New', 'Microsoft JhengHei', monospace;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 900;
+    color: #0f172a;
+    background: #ffffff;
+    padding: 6px 14px;
+    border-radius: 10px;
+    border: 2px solid #cbd5e1;
+    min-width: 140px;
+}
+
+.width-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    font-weight: 900;
+}
+
+.width-badge.is-half {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.width-badge.is-full {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+/* 三種情況辨認表 */
+.case-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.case-card {
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 2px solid #e2e8f0;
+    background: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.case-card.case-ok {
+    border-color: #86efac;
+    background: #f0fdf4;
+}
+
+.case-card.case-fix {
+    border-color: #fcd34d;
+    background: #fffbeb;
+}
+
+.case-sample {
+    font-family: 'Consolas', 'Microsoft JhengHei', monospace;
+    font-size: 1.25rem;
+    font-weight: 900;
+    color: #0f172a;
+}
+
+.case-action {
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: #334155;
+    line-height: 1.55;
+}
+
+/* 獨立驗收可收合提示 */
+.hint-toggle {
+    border-radius: 14px;
+    border: 2px dashed #c4b5fd;
+    background: #f5f3ff;
+    padding: 10px 14px;
+}
+
+.hint-toggle summary {
+    cursor: pointer;
+    font-weight: 900;
+    color: #5b21b6;
+    font-size: 1rem;
+}
+
+.hint-toggle-body {
+    margin-top: 10px;
+    font-size: 0.98rem;
+    color: #3b0764;
+    line-height: 1.65;
+}
+
+.bonus-mini-card {
+    margin-top: 4px;
+    padding: 16px 18px;
+    border-radius: 16px;
+    border: 2px dashed #a78bfa;
+    background: #faf5ff;
+    display: grid;
+    gap: 12px;
+}
+
+.bonus-mini-title {
+    font-size: 1.08rem;
+    font-weight: 900;
+    color: #5b21b6;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+@media (max-width: 820px) {
+    .order-compare,
+    .practice-grid,
+    .word-contrast,
+    .case-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .zhuyin-tiles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .practice-input-row {
+        flex-direction: column;
+    }
+
+    .practice-clear-btn {
+        min-height: 42px;
+    }
+}
