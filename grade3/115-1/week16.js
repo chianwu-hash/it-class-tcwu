@@ -165,22 +165,50 @@ import { WEEK16_LEVELS, getWeek16KeyboardTarget } from './week16-content.mjs?v=2
     });
 })();
 
-/* ===== 2. 快手中英打六關（沿用共用 Google 身分、努力樹與草稿契約） ===== */
+/* ===== 2. 快手中英打六關＋全頁「看鍵盤圖」亮鍵連動 ===== */
 const activity = { courseId: 'grade3-115-1', weekCode: '16', activityKey: 'typing_task_6' };
 const levelsData = WEEK16_LEVELS.map(({ id, ans }) => ({ id, ans }));
 const container = document.getElementById('typing-levels-container');
-let activeInput;
+const practiceKeyboardTargets = {
+    'park': () => ({ lang: 'zh', text: '公園', zhuyin: 'ㄍㄨㄥ ㄩㄢˊ' }),
+    'work': () => ({ lang: 'zh', text: '工作', zhuyin: 'ㄍㄨㄥ ㄗㄨㄛˋ' }),
+    'xiaoyu': () => ({ lang: 'zh', text: '小宇來了', zhuyin: 'ㄒㄧㄠˇ ㄩˇ ㄌㄞˊ ㄌㄜ˙' }),
+    'bee': () => ({ lang: 'zh', text: '蜜蜂飛', zhuyin: 'ㄇㄧˋ ㄈㄥ ㄈㄟ' }),
+    'fullwidth': () => '12',
+    'halfwidth': () => '12',
+    'label': (val) => val.startsWith('小宇的桌布')
+        ? '12'
+        : { lang: 'zh', text: '小宇的桌布', zhuyin: 'ㄒㄧㄠˇ ㄩˇ ㄉㄜ˙ ㄓㄨㄛ ㄅㄨˋ' },
+    'bonus-bee': () => ({ lang: 'zh', text: '我看蜜蜂飛', zhuyin: 'ㄨㄛˇ ㄎㄢˋ ㄇㄧˋ ㄈㄥ ㄈㄟ' }),
+    'bonus-label': (val) => val.startsWith('小宇的桌布')
+        ? 'a12'
+        : { lang: 'zh', text: '小宇的桌布', zhuyin: 'ㄒㄧㄠˇ ㄩˇ ㄉㄜ˙ ㄓㄨㄛ ㄅㄨˋ' }
+};
+
+let activeInput = document.querySelector('[data-practice-box="park"] [data-practice-input]') || null;
 const tools = initTypingTools({
     keyboardGuide: true,
     getKeyboardTarget() {
+        const practiceBox = activeInput?.closest?.('[data-practice-box]');
+        if (practiceBox) {
+            const key = practiceBox.dataset.practiceBox;
+            const resolver = practiceKeyboardTargets[key];
+            if (resolver) return resolver(activeInput.value.trim());
+        }
         const id = Number(activeInput?.id.replace('input-level', '') ?? 1);
+        const level = levelsData[id - 1] ?? levelsData[0];
         const prefix = activeInput?.value.slice(0, activeInput.selectionStart ?? 0) ?? '';
         const line = prefix.split('\n').length - 1;
-        return getWeek16KeyboardTarget(levelsData[id - 1].ans.split('\n')[line] ?? '');
+        return getWeek16KeyboardTarget(level.ans.split('\n')[line] ?? '');
     }
 });
-for (const input of container.querySelectorAll('input,textarea')) {
-    for (const event of ['focus', 'input', 'click', 'keyup']) {
+
+const allGuideInputs = [
+    ...document.querySelectorAll('[data-practice-input]'),
+    ...container.querySelectorAll('input,textarea')
+];
+for (const input of allGuideInputs) {
+    for (const event of ['focus', 'input', 'click', 'keyup', 'compositionend']) {
         input.addEventListener(event, () => {
             activeInput = input;
             tools?.refreshKeyboardGuide?.();
