@@ -1,14 +1,18 @@
 // Thumbnails are private, immutable derivatives. Originals remain in Drive.
-const PDFJS_URL = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.8.69/build/pdf.min.mjs';
-const PDFJS_WORKER = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.8.69/build/pdf.worker.min.mjs';
+const PDFJS_BASE = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.8.69';
+const PDFJS_URL = `${PDFJS_BASE}/build/pdf.min.mjs`;
+const PDFJS_WORKER = `${PDFJS_BASE}/build/pdf.worker.min.mjs`;
 let pdfjsPromise = null;
 
 async function loadPdfjs() {
  if (!pdfjsPromise) {
-  pdfjsPromise = import(PDFJS_URL).then(lib => {
-   if (lib.GlobalWorkerOptions) lib.GlobalWorkerOptions.workerSrc = PDFJS_WORKER;
+  pdfjsPromise = (async () => {
+   const [lib, workerRes] = await Promise.all([import(PDFJS_URL), fetch(PDFJS_WORKER)]);
+   if (!workerRes.ok) throw Error('無法載入 PDF 處理元件');
+   const workerBlobUrl = URL.createObjectURL(new Blob([await workerRes.text()], { type: 'text/javascript' }));
+   if (lib.GlobalWorkerOptions) lib.GlobalWorkerOptions.workerSrc = workerBlobUrl;
    return lib;
-  });
+  })().catch(err => { pdfjsPromise = null; throw err; });
  }
  return pdfjsPromise;
 }
@@ -24,7 +28,12 @@ async function encodeJpegLimit(canvas) {
 async function makePdfThumbnail(file) {
  const pdfjs = await loadPdfjs();
  const data = new Uint8Array(await file.arrayBuffer());
- const task = pdfjs.getDocument({ data });
+ const task = pdfjs.getDocument({
+  data,
+  cMapUrl: `${PDFJS_BASE}/cmaps/`,
+  cMapPacked: true,
+  standardFontDataUrl: `${PDFJS_BASE}/standard_fonts/`
+ });
  const pdf = await task.promise;
  try {
   const pageCount = Math.min(2, pdf.numPages);
