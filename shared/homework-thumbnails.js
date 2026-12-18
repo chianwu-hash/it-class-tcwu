@@ -36,13 +36,19 @@ async function makePdfThumbnail(file) {
  });
  const pdf = await task.promise;
  try {
-  const pageCount = Math.min(2, pdf.numPages);
+  const totalPages = pdf.numPages;
+  const pageCount = Math.min(4, totalPages);
   const rendered = [];
   for (let i = 1; i <= pageCount; i++) {
    const page = await pdf.getPage(i);
    const base = page.getViewport({ scale: 1 });
-   const targetW = pageCount === 2 && base.height > base.width ? 316 : 640;
-   const targetH = pageCount === 2 && base.width >= base.height ? 226 : 456;
+   let targetW = 640, targetH = 456;
+   if (pageCount >= 3) {
+    targetW = 316; targetH = 224;
+   } else if (pageCount === 2) {
+    targetW = base.height > base.width ? 316 : 640;
+    targetH = base.width >= base.height ? 224 : 456;
+   }
    const scale = Math.min(targetW / base.width, targetH / base.height, 1.5);
    const viewport = page.getViewport({ scale });
    const c = document.createElement('canvas');
@@ -55,26 +61,58 @@ async function makePdfThumbnail(file) {
    rendered.push(c);
   }
   if (rendered.length === 1) return encodeJpegLimit(rendered[0]);
-  const [p1, p2] = rendered;
   const gap = 8;
-  const sideBySide = p1.height > p1.width;
   const out = document.createElement('canvas');
-  if (sideBySide) {
-   out.width = p1.width + p2.width + gap;
-   out.height = Math.max(p1.height, p2.height);
-   const ctx = out.getContext('2d');
-   ctx.fillStyle = '#e2e8f0';
-   ctx.fillRect(0, 0, out.width, out.height);
-   ctx.drawImage(p1, 0, Math.round((out.height - p1.height) / 2));
-   ctx.drawImage(p2, p1.width + gap, Math.round((out.height - p2.height) / 2));
+  let ctx;
+  if (rendered.length === 2) {
+   const [p1, p2] = rendered;
+   const sideBySide = p1.height > p1.width;
+   if (sideBySide) {
+    out.width = p1.width + p2.width + gap;
+    out.height = Math.max(p1.height, p2.height);
+    ctx = out.getContext('2d');
+    ctx.fillStyle = '#e2e8f0';
+    ctx.fillRect(0, 0, out.width, out.height);
+    ctx.drawImage(p1, 0, Math.round((out.height - p1.height) / 2));
+    ctx.drawImage(p2, p1.width + gap, Math.round((out.height - p2.height) / 2));
+   } else {
+    out.width = Math.max(p1.width, p2.width);
+    out.height = p1.height + p2.height + gap;
+    ctx = out.getContext('2d');
+    ctx.fillStyle = '#e2e8f0';
+    ctx.fillRect(0, 0, out.width, out.height);
+    ctx.drawImage(p1, Math.round((out.width - p1.width) / 2), 0);
+    ctx.drawImage(p2, Math.round((out.width - p2.width) / 2), p1.height + gap);
+   }
   } else {
-   out.width = Math.max(p1.width, p2.width);
-   out.height = p1.height + p2.height + gap;
-   const ctx = out.getContext('2d');
+   const cellW = Math.max(...rendered.map(c => c.width));
+   const cellH = Math.max(...rendered.map(c => c.height));
+   out.width = cellW * 2 + gap;
+   out.height = cellH * 2 + gap;
+   ctx = out.getContext('2d');
    ctx.fillStyle = '#e2e8f0';
    ctx.fillRect(0, 0, out.width, out.height);
-   ctx.drawImage(p1, Math.round((out.width - p1.width) / 2), 0);
-   ctx.drawImage(p2, Math.round((out.width - p2.width) / 2), p1.height + gap);
+   rendered.forEach((c, idx) => {
+    const col = idx % 2;
+    const row = Math.floor(idx / 2);
+    const x = col * (cellW + gap) + Math.round((cellW - c.width) / 2);
+    const y = row * (cellH + gap) + Math.round((cellH - c.height) / 2);
+    ctx.drawImage(c, x, y);
+   });
+   if (totalPages > 4) {
+    const badge = `+${totalPages - 4} 頁`;
+    ctx.font = 'bold 20px "Noto Sans TC", "Microsoft JhengHei", sans-serif';
+    const tw = Math.ceil(ctx.measureText(badge).width);
+    const bw = tw + 22, bh = 32;
+    const bx = out.width - bw - 10, by = out.height - bh - 10;
+    ctx.fillStyle = 'rgba(30, 41, 59, 0.88)';
+    ctx.beginPath();
+    ctx.roundRect(bx, by, bw, bh, 16);
+    ctx.fill();
+    ctx.fillStyle = '#ffffff';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(badge, bx + 11, by + bh / 2 + 1);
+   }
   }
   return encodeJpegLimit(out);
  } finally {
