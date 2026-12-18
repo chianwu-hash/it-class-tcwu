@@ -1,15 +1,19 @@
 import { supabase, getSession } from './auth.js';
 import { publishTestIdentityChange } from './test-identity-state.mjs?v=20261030-identity-sync';
 
-// SHA-256 of the teacher's own school test account (lower-case email). Only
-// that account sees the switch; the trusted RPC rejects every other caller,
-// so students never trigger a request from this module.
 const TEST_ACCOUNT_SHA256 = 'b75a0f5c4c4131ed25d0305bbeec23ad0186392544c1c4b428aa33ce1cfdeaf2';
+// Only the server authorizes switching. The second account is bound to its Auth UUID.
+const PARTNER_ACCOUNT_SHA256 = '569f5868dd81ba72b0dc9eb171bbe3cd7c89ca9d322a37850c68a6eec4ebf7c9';
 const GRADES = {
     grade3: { label: '三年級', home: '/grade3/115-1/index.html', classCode: '307' },
     grade4: { label: '土城四年級', home: '/grade4/115-1/index.html', classCode: '407' },
     grade6: { label: '六年級', home: '/grade6/115-1/index.html', classCode: '609' },
     grade9: { label: '九年級', home: '/grade9/115-1/index.html', classCode: '922' }
+};
+
+const PARTNER_GRADES = {
+    grade3: { ...GRADES.grade3, classCode: '301', seat: 30 },
+    grade6: { ...GRADES.grade6, seat: 31 }
 };
 
 async function sha256Hex(text) {
@@ -28,7 +32,10 @@ export async function initTestIdentitySwitch({ container = document.querySelecto
     if (!(after || container) || !globalThis.crypto?.subtle) return;
     const { session } = await getSession();
     const email = session?.user?.email?.trim().toLowerCase();
-    if (!email || await sha256Hex(email) !== TEST_ACCOUNT_SHA256) return;
+    if (!email || !session.user.id) return;
+    const partner = await sha256Hex(session.user.id) === PARTNER_ACCOUNT_SHA256;
+    if (!partner && await sha256Hex(email) !== TEST_ACCOUNT_SHA256) return;
+    const grades = partner ? PARTNER_GRADES : GRADES;
 
     const bar = document.createElement('section');
     bar.id = 'test-identity-switch';
@@ -60,7 +67,7 @@ export async function initTestIdentitySwitch({ container = document.querySelecto
         const current = gradeOfClass(row.class_code);
         status.textContent = `教師測試身分：目前是${GRADES[current].label} ${row.class_code} 班 ${row.seat_no} 號 ${row.display_name}`;
         actions.replaceChildren();
-        for (const [grade, identity] of Object.entries(GRADES)) {
+        for (const [grade, identity] of Object.entries(grades)) {
             if (grade === current) continue;
             const button = document.createElement('button');
             button.type = 'button';
@@ -75,16 +82,16 @@ export async function initTestIdentitySwitch({ container = document.querySelecto
         const button = event.target.closest('button[data-grade]');
         if (!button || !actions.contains(button) || switching) return;
         const next = button.dataset.grade;
-        if (!GRADES[next]) return;
+        if (!Object.hasOwn(grades, next)) return;
         switching = true;
         setDisabled(true);
         try {
             const row = await call(next);
             const active = (await getSession()).session;
-            if (active?.user?.id !== session.user.id || row.class_code !== GRADES[next].classCode || Number(row.seat_no) !== 30)
+            if (active?.user?.id !== session.user.id || row.class_code !== grades[next].classCode || Number(row.seat_no) !== (grades[next].seat ?? 30))
                 throw new Error('切換結果尚未確認。');
             publishTestIdentityChange(session.user.id);
-            window.location.assign(GRADES[next].home);
+            window.location.assign(grades[next].home);
         } catch {
             status.textContent = '教師測試身分：切換失敗或結果尚未確認，請重新整理確認目前身分後再試。';
             switching = false;
