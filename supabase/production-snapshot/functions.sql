@@ -2467,7 +2467,7 @@ grant execute on function public.homework_review(text,jsonb) to postgres;
 grant execute on function public.homework_review(text,jsonb) to authenticated;
 grant execute on function public.homework_review(text,jsonb) to service_role;
 
--- homework_thumbnail_access(text,boolean)  md5=dbb991390121d37d886c299e4a6f3d3c
+-- homework_thumbnail_access(text,boolean)  md5=7ef306d68dcc95d6e5186ecdfda92335
 CREATE OR REPLACE FUNCTION public.homework_thumbnail_access(object_name text, writing boolean DEFAULT false)
  RETURNS boolean
  LANGUAGE sql
@@ -2479,7 +2479,7 @@ AS $function$
   join public.homework_assignments a on a.id=u.assignment_id
   join auth.users x on x.id=auth.uid() and x.email_confirmed_at is not null
   where object_name=a.id::text||'/'||u.id::text||'.jpg' and u.submitted_at is not null
-  and (u.file_name ~* '\.(png|jpe?g|webp|gif)$')
+  and (u.file_name ~* '\.(png|jpe?g|webp|gif|pdf)$')
   and (
    (coalesce(public.is_teacher(),false) and a.owner_user_id=x.id)
    or (not coalesce(public.is_teacher(),false) and u.user_id=x.id and a.state<>'draft'
