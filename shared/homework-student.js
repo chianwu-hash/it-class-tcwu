@@ -1,10 +1,10 @@
 import { initReading } from './reading-ui.js?v=20261211-rubric';
 import { createHomeworkDropzone } from './homework-dropzone.js';
-import { makeHomeworkThumbnail } from './homework-thumbnails.js?v=20260910-stored';
+import { makeHomeworkThumbnail } from './homework-thumbnails.js?v=20261218-pdf-thumb';
 import { initNavbarAuth } from './navbar-auth.js';
 import { isTeacher } from './auth.js';
 import { homeworkRequest, homeworkStatus } from './homework-api.js?v=20260910-stored';
-import { createHomeworkReview } from './homework-review-ui.js?v=20260910-stored';
+import { createHomeworkReview } from './homework-review-ui.js?v=20261218-pdf-thumb';
 const status = document.getElementById('homework-status');
 const list = document.getElementById('homework-list');
 const refresh = document.getElementById('refresh-homework');
@@ -94,7 +94,7 @@ async function load(g) {
       }
       sessionStorage.removeItem(key); progress.value = 100; note.textContent = '上傳完成（100%）';
       let thumbnailFailed=false;
-      if(/\.(png|jpe?g|webp|gif)$/i.test(file.name)) {
+      if(/\.(png|jpe?g|webp|gif|pdf)$/i.test(file.name)) {
         status.textContent='作業已繳交，正在準備預覽縮圖…';
         try {const thumbnail=await makeHomeworkThumbnail(file);await call('thumbnail_save',{assignment_id:a.id,upload_id:pending.id,file:thumbnail},false,current)}
         catch {thumbnailFailed=true}
