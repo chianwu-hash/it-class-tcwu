@@ -137,8 +137,8 @@ export async function renderPdfPreview(file) {
   for (let i = 1; i <= pageCount; i++) {
    const page = await pdf.getPage(i);
    const base = page.getViewport({ scale: 1 });
-   const targetW = base.width >= base.height ? 1200 : 960;
-   const scale = Math.min(targetW / base.width, 2);
+   const targetW = base.width >= base.height ? 1600 : 1200;
+   const scale = Math.min(targetW / base.width, 2.5);
    const viewport = page.getViewport({ scale });
    const c = document.createElement('canvas');
    c.width = Math.max(1, Math.round(viewport.width));
@@ -161,7 +161,7 @@ export async function renderPdfPreview(file) {
    ctx.drawImage(c, Math.round((out.width - c.width) / 2), y);
    y += c.height + gap;
   }
-  const blob = await new Promise(r => out.toBlob(r, 'image/jpeg', 0.88));
+  const blob = await new Promise(r => out.toBlob(r, 'image/jpeg', 0.9));
   if (!blob) throw Error('無法產生 PDF 預覽');
   return blob;
  } finally {
