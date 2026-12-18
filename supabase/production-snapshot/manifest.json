@@ -1,6 +1,6 @@
 {
  "project": "upxgyusodibaqcrocdzj",
- "exportedAt": "2026-12-07T11:53:01.382Z",
+ "exportedAt": "2026-12-18T03:17:27.602Z",
  "counts": {
   "functions": 182,
   "tables": 113,
@@ -284,7 +284,7 @@
    "acl": "{postgres=X/postgres,authenticated=X/postgres,service_role=X/postgres}"
   },
   "homework_thumbnail_access(text,boolean)": {
-   "md5": "dbb991390121d37d886c299e4a6f3d3c",
+   "md5": "7ef306d68dcc95d6e5186ecdfda92335",
    "securityDefiner": true,
    "acl": "{postgres=X/postgres,authenticated=X/postgres,service_role=X/postgres}"
   },
@@ -919,5 +919,5 @@
    "acl": "{postgres=X/postgres,service_role=X/postgres,anon=X/postgres,authenticated=X/postgres}"
   }
  },
- "fileSha256": "6cdf35c705426d3e5c294572a13293fedab1d06f5c0d44f7fd5f0d7110f3785f"
+ "fileSha256": "f8708d2413d8fc10d775fd442cc302b40f4782bf11a8562e47edf968e0306f84"
 }

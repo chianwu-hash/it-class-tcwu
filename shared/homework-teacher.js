@@ -2,7 +2,7 @@ import { initReading } from './reading-ui.js?v=20261002-bulk-review';
 import { initNavbarAuth } from './navbar-auth.js';
 import { isTeacher } from './auth.js';
 import { homeworkRequest, homeworkStatus } from './homework-api.js?v=20260910-stored';
-import { createHomeworkReview } from './homework-review-ui.js?v=20261218-pdf-thumb';
+import { createHomeworkReview } from './homework-review-ui.js?v=20261218-pdf-rls';
 const $ = id => document.getElementById(id);
 const status = $('homework-status');
 const reading=initReading({root:document.getElementById('reading-teacher-body'),teacher:true});

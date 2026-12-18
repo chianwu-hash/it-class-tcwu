@@ -10,7 +10,7 @@ returns boolean language sql stable security definer set search_path='' as $$
   join public.homework_assignments a on a.id=u.assignment_id
   join auth.users x on x.id=auth.uid() and x.email_confirmed_at is not null
   where object_name=a.id::text||'/'||u.id::text||'.jpg' and u.submitted_at is not null
-  and (u.file_name ~* '\.(png|jpe?g|webp|gif)$')
+  and (u.file_name ~* '\.(png|jpe?g|webp|gif|pdf)$')
   and (
    (coalesce(public.is_teacher(),false) and a.owner_user_id=x.id)
    or (not coalesce(public.is_teacher(),false) and u.user_id=x.id and a.state<>'draft'
