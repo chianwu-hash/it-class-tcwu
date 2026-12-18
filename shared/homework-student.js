@@ -1,6 +1,6 @@
 import { initReading } from './reading-ui.js?v=20261211-rubric';
 import { createHomeworkDropzone } from './homework-dropzone.js';
-import { makeHomeworkThumbnail } from './homework-thumbnails.js?v=20261218-pdf-thumb';
+import { makeHomeworkThumbnail } from './homework-thumbnails.js?v=20261218-pdf-worker';
 import { initNavbarAuth } from './navbar-auth.js';
 import { isTeacher } from './auth.js';
 import { homeworkRequest, homeworkStatus } from './homework-api.js?v=20260910-stored';
@@ -97,7 +97,7 @@ async function load(g) {
       if(/\.(png|jpe?g|webp|gif|pdf)$/i.test(file.name)) {
         status.textContent='作業已繳交，正在準備預覽縮圖…';
         try {const thumbnail=await makeHomeworkThumbnail(file);await call('thumbnail_save',{assignment_id:a.id,upload_id:pending.id,file:thumbnail},false,current)}
-        catch {thumbnailFailed=true}
+        catch (err) {console.warn('homework thumbnail failed', err); thumbnailFailed=true}
       }
       await load(current);
       status.textContent = '上傳完成！已繳交，雲端檔案已確認完整！等待老師評比。'+(thumbnailFailed?' 縮圖稍後補建，不必重交。':'');
