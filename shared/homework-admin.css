@@ -1,0 +1,279 @@
+/* Teacher admin homework layout overrides (isolated to body.hw-admin; never affects student homework.html). */
+.hw-admin main {
+  max-width: 1480px;
+  margin-top: 16px;
+}
+
+.hw-admin .portal-hero {
+  padding: 16px 26px;
+  border-radius: 18px;
+}
+
+.hw-admin .portal-hero h1 {
+  font-size: clamp(20px, 2.2vw, 26px);
+  margin: 4px 0 0;
+  line-height: 1.3;
+}
+
+.hw-admin .portal-hero p,
+.hw-admin .portal-teacher-mark {
+  display: none;
+}
+
+.hw-admin .hw-admin-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px 12px;
+  margin: 12px 0 14px;
+}
+
+.hw-admin .hw-admin-create {
+  border: 1px solid #d7d0e8;
+  border-radius: 13px;
+  background: #ffffff;
+  padding: 0;
+}
+
+.hw-admin .hw-admin-create summary {
+  cursor: pointer;
+  font-weight: 750;
+  color: #4f3d8a;
+  padding: 10px 16px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+}
+
+.hw-admin .hw-admin-create summary::-webkit-details-marker {
+  display: none;
+}
+
+.hw-admin .hw-admin-create[open] {
+  flex: 1 1 100%;
+  padding: 0 20px 20px;
+}
+
+.hw-admin .hw-admin-create[open] summary {
+  padding-left: 0;
+}
+
+.hw-admin .hw-admin-jump {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 11px;
+  background: #edf6f2;
+  color: #265949;
+  font-weight: 700;
+  text-decoration: none;
+  margin-left: auto;
+}
+
+.hw-admin .hw-admin-jump:hover {
+  background: #dff0e9;
+}
+
+/* Compact horizontal assignment switcher directly above the roster wall */
+.hw-admin .hw-assign-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 16px;
+}
+
+.hw-admin main button.hw-assign-chip {
+  flex: 0 1 240px;
+  min-width: 190px;
+  max-width: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 2px solid #dfd9ee;
+  background: #ffffff;
+  color: #28314d;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(72, 64, 99, 0.04);
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.hw-admin main button.hw-assign-chip:hover {
+  border-color: #9e8ad4;
+  background: #faf8ff;
+}
+
+.hw-admin main button.hw-assign-chip[aria-current="true"] {
+  border-color: #5b46a5;
+  background: #f3efff;
+  box-shadow: 0 4px 14px rgba(91, 70, 165, 0.16);
+}
+
+.hw-admin .hw-chip-week {
+  font-size: 12px;
+  font-weight: 800;
+  color: #6b56a8;
+  letter-spacing: 0.5px;
+}
+
+.hw-admin .hw-chip-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: #1f2842;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hw-admin .hw-chip-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #5a6480;
+  margin-top: auto;
+}
+
+.hw-admin .hw-state-pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.hw-admin .hw-state-pill.open {
+  background: #dcf4e8;
+  color: #1f5f46;
+}
+
+.hw-admin .hw-state-pill.closed {
+  background: #eceef3;
+  color: #4f5970;
+}
+
+.hw-admin .hw-state-pill.draft {
+  background: #fef1d8;
+  color: #8c5714;
+}
+
+.hw-admin .hw-assign-empty {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border: 1px dashed #cfc7e4;
+  border-radius: 14px;
+  background: #faf9fd;
+  width: 100%;
+}
+
+/* Roster panel header & compact collapsible instructions */
+.hw-admin #roster-panel {
+  margin-top: 0;
+}
+
+.hw-admin #roster-panel[aria-busy="true"] #roster-list {
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.hw-admin .hw-roster-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e7e2f1;
+  margin-bottom: 12px;
+}
+
+.hw-admin .hw-roster-head h2 {
+  margin: 0 0 4px;
+}
+
+.hw-admin .hw-roster-meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #5a6480;
+  font-weight: 700;
+}
+
+.hw-admin .hw-roster-manage {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.hw-admin .hw-roster-instructions {
+  margin: 0 0 12px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: #f8f7fc;
+  border: 1px solid #e9e4f3;
+}
+
+.hw-admin .hw-roster-instructions summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+  color: #51427b;
+}
+
+.hw-admin .hw-roster-instructions p {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
+
+.hw-admin .hw-roster-notice {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #265949;
+}
+
+.hw-admin .hw-roster-notice:empty {
+  display: none;
+}
+
+.hw-admin .hw-draft-panel {
+  padding: 20px;
+  border-radius: 14px;
+  background: #fffaf0;
+  border: 1px solid #f0d7a8;
+  margin-top: 10px;
+}
+
+.hw-admin .hw-draft-panel p {
+  margin: 0 0 12px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 700px) {
+  .hw-admin .hw-admin-jump {
+    margin-left: 0;
+  }
+  .hw-admin main button.hw-assign-chip {
+    flex: 1 1 calc(50% - 6px);
+    min-width: 145px;
+    max-width: none;
+  }
+}
