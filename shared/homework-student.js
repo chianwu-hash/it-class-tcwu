@@ -4,7 +4,7 @@ import { makeHomeworkThumbnail } from './homework-thumbnails.js?v=20261218-pdf-g
 import { initNavbarAuth } from './navbar-auth.js';
 import { isTeacher } from './auth.js';
 import { homeworkRequest, homeworkStatus } from './homework-api.js?v=20260910-stored';
-import { createHomeworkReview } from './homework-review-ui.js?v=20261218-pdf-modal';
+import { createHomeworkReview } from './homework-review-ui.js?v=20261218-zoom';
 const status = document.getElementById('homework-status');
 const list = document.getElementById('homework-list');
 const refresh = document.getElementById('refresh-homework');

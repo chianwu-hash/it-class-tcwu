@@ -2,7 +2,7 @@ import { initReading } from './reading-ui.js?v=20261002-bulk-review';
 import { initNavbarAuth } from './navbar-auth.js';
 import { isTeacher } from './auth.js';
 import { homeworkRequest, homeworkStatus } from './homework-api.js?v=20260910-stored';
-import { createHomeworkReview } from './homework-review-ui.js?v=20261218-pdf-modal';
+import { createHomeworkReview } from './homework-review-ui.js?v=20261218-zoom';
 
 const $ = id => document.getElementById(id);
 const status = $('homework-status');
