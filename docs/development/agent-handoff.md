@@ -1,3 +1,7 @@
+## 發布登記
+
+- 頂溪 114 上六年級期末五科夥伴練功與第二測試身分切換。發布中，部署、正式雙人驗收及收尾回寫於[PR #762 正式發布與雙帳號收據](https://github.com/chianwu-hash/it-class-tcwu/pull/762#issuecomment-7856277069)。
+
 # 頂溪六年級 113 上國語、英語、數學、自然期末考古卷
 
 - 229 欄正式暫存逐欄比對，13 欄正式 OAuth 通過。啟用、逐欄讀回及撤銷驗收授權回寫[同批收據](https://github.com/chianwu-hash/it-class-tcwu/pull/734#issuecomment-7643807878)。
