@@ -120,6 +120,55 @@ async function makePdfThumbnail(file) {
  }
 }
 
+export async function renderPdfPreview(file) {
+ const pdfjs = await loadPdfjs();
+ const data = new Uint8Array(await file.arrayBuffer());
+ const task = pdfjs.getDocument({
+  data,
+  cMapUrl: `${PDFJS_BASE}/cmaps/`,
+  cMapPacked: true,
+  standardFontDataUrl: `${PDFJS_BASE}/standard_fonts/`
+ });
+ const pdf = await task.promise;
+ try {
+  const totalPages = pdf.numPages;
+  const pageCount = Math.min(10, totalPages);
+  const rendered = [];
+  for (let i = 1; i <= pageCount; i++) {
+   const page = await pdf.getPage(i);
+   const base = page.getViewport({ scale: 1 });
+   const targetW = base.width >= base.height ? 1200 : 960;
+   const scale = Math.min(targetW / base.width, 2);
+   const viewport = page.getViewport({ scale });
+   const c = document.createElement('canvas');
+   c.width = Math.max(1, Math.round(viewport.width));
+   c.height = Math.max(1, Math.round(viewport.height));
+   const ctx = c.getContext('2d');
+   ctx.fillStyle = '#fff';
+   ctx.fillRect(0, 0, c.width, c.height);
+   await page.render({ canvasContext: ctx, viewport }).promise;
+   rendered.push(c);
+  }
+  const gap = 14;
+  const out = document.createElement('canvas');
+  out.width = Math.max(...rendered.map(c => c.width));
+  out.height = rendered.reduce((sum, c) => sum + c.height, 0) + gap * (rendered.length - 1);
+  const ctx = out.getContext('2d');
+  ctx.fillStyle = '#dce4da';
+  ctx.fillRect(0, 0, out.width, out.height);
+  let y = 0;
+  for (const c of rendered) {
+   ctx.drawImage(c, Math.round((out.width - c.width) / 2), y);
+   y += c.height + gap;
+  }
+  const blob = await new Promise(r => out.toBlob(r, 'image/jpeg', 0.88));
+  if (!blob) throw Error('無法產生 PDF 預覽');
+  return blob;
+ } finally {
+  await pdf.destroy?.().catch(() => {});
+ }
+}
+
 export async function makeHomeworkThumbnail(file) {
  if (file.type === 'application/pdf' || /\.pdf$/i.test(file.name || '')) return makePdfThumbnail(file);
  if (!/^image\/(png|jpeg|webp|gif)$/.test(file.type)) throw Error('不支援此縮圖格式');

@@ -131,7 +131,7 @@ export function createHandler({ env, fetcher = fetch }) {
             if (bytes > 2*1024*1024) { await reader.cancel(); fail('preview_unavailable'); } chunks.push(value); }
           return new Response(new Blob(chunks), {headers:{...headers,'Content-Type':mime,'X-Content-Type-Options':'nosniff'}});
         }
-        const mime = {png:'image/png',jpg:'image/jpeg',jpeg:'image/jpeg',webp:'image/webp',gif:'image/gif'}[assignment.file_name?.split('.').pop().toLowerCase()];
+        const mime = {png:'image/png',jpg:'image/jpeg',jpeg:'image/jpeg',webp:'image/webp',gif:'image/gif',pdf:'application/pdf'}[assignment.file_name?.split('.').pop().toLowerCase()];
         if (!mime || assignment.file_size > 30*1024*1024) fail('preview_unavailable', 400);
         const r = await drive(`drive/v3/files/${encodeURIComponent(assignment.drive_file_id)}?alt=media`);
         if (!r.ok) fail('drive_unavailable',502);
