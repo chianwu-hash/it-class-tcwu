@@ -1,4 +1,4 @@
-import { initReadingTeacher } from './reading-ui.js?v=20260911';
+import { initReading } from './reading-ui.js?v=20261002-bulk-review';
 import { initNavbarAuth } from './navbar-auth.js';
 import { isTeacher } from './auth.js';
 import { homeworkRequest, homeworkStatus } from './homework-api.js?v=20260910-stored';
@@ -21,10 +21,12 @@ const reviewUI = createHomeworkReview({
   isTeacher: () => isTeacher(session),
   onSaved: () => run(load)
 });
-const reading = initReadingTeacher({ root: $('reading-teacher-body') });
+const reading = initReading({ root: $('reading-teacher-body'), teacher: true });
 function el(tag, text, cls) { const n = document.createElement(tag); if (text) n.textContent = text; if (cls) n.className = cls; return n; }
 function lock() {
-  document.querySelectorAll('#teacher-tools button,#teacher-tools fieldset').forEach(n => { n.disabled = busy || !isTeacher(session); });
+  document.querySelectorAll('#teacher-tools button,#teacher-tools fieldset').forEach(n => {
+    if (!n.closest('#reading-teacher-body')) n.disabled = busy || !isTeacher(session);
+  });
   $('roster-panel').setAttribute('aria-busy', String(busy));
 }
 async function call(action, data, edge, g) {
@@ -251,7 +253,7 @@ initNavbarAuth({
     if (changed) { generation++; selected = null; roster = null; assignments = []; reviewUI.reset(); $('assignment-list').replaceChildren(); $('roster-panel').hidden = true; rosterNotice.textContent = ''; }
     const ok = isTeacher(session);
     $('teacher-tools').hidden = !ok;
-    if (changed) reading.setTeacher(ok ? session : null);
+    if (changed) reading.setSession(ok ? session : null);
     lock();
     if (!session?.user) { status.textContent = '請先登入網站教師帳號（chianwu@gmail.com）。'; return; }
     if (!ok) { status.textContent = '這個帳號沒有教師收件權限。'; return; }
