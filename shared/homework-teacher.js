@@ -25,7 +25,8 @@ async function run(task) {
 async function load(g) {
   const data=await call('list',{},false,g); const container=$('assignment-list'); container.replaceChildren();
   status.textContent=`共 ${data.assignments.length} 份作業。單檔上限 ${Math.floor(data.max_file_bytes/1048576)} MB，支援影片分段上傳。`;
-  for (const a of data.assignments) {
+  const ordered=[...data.assignments].sort((x,y)=>Number(y.week_code)-Number(x.week_code)||String(y.created_at||'').localeCompare(String(x.created_at||'')));
+  for (const a of ordered) {
     const card=el('article','','card'); card.append(el('h2',`第 ${Number(a.week_code)} 週・${a.title}`));
     card.append(el('p',`${a.class_code==='*'?'全部六年級':a.class_code} · ${{draft:'草稿',open:'收件中',closed:'已關閉'}[a.state]}`));
     card.append(el('p',a.instructions,'feedback')); const actions=el('div','','actions');
