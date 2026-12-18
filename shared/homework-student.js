@@ -33,7 +33,13 @@ async function load(g) {
   list.replaceChildren();
   status.textContent = data.assignments.length ? `每份作業一個檔案，最多 ${Math.floor(maxSize/1048576)} MB。可交 Canva 影片、圖片、文件或 Scratch。` : '目前還沒有老師開放的作業。';
   if (data.teacher) status.textContent = '你目前是老師帳號；請至收件後台管理作業。學生使用名冊中的學校帳號交件。';
-  for (const a of data.assignments) {
+  const ordered = [...data.assignments].sort((x, y) => {
+    const xNeeds = (x.state === 'open' && !x.submission) ? 0 : 1;
+    const yNeeds = (y.state === 'open' && !y.submission) ? 0 : 1;
+    if (xNeeds !== yNeeds) return xNeeds - yNeeds;
+    return Number(y.week_code) - Number(x.week_code);
+  });
+  for (const a of ordered) {
     const card = el('section', '', 'card assignment-file'); card.append(el('h2', `第 ${Number(a.week_code)} 週・${a.title}`));
     card.append(el('p', a.instructions, 'feedback'));
     const s = a.submission;
@@ -42,15 +48,24 @@ async function load(g) {
     if (s?.feedback) card.append(el('p', `老師回饋：${s.feedback}`, 'feedback'));
     if(s){const history=el('button','查看作品、批註與繳交歷史','secondary');history.type='button';history.onclick=()=>reviewUI.openHistory(a,null,'我的作品');card.append(history);}
     if (a.state !== 'open' || data.teacher) { card.append(el('p', a.state === 'closed' ? '老師已關閉收件。' : '請使用學生帳號繳交。', 'note')); list.append(card); continue; }
-    const details=el('details','','submission-details');details.append(el('summary',s?'修改作品／重新繳交':'開啟上傳區'));
     const form = el('form'), field = el('fieldset'), input = el('input'); input.type = 'file'; input.required = true;
     input.accept = '.mp4,.webm,.mov,.pdf,.png,.jpg,.jpeg,.webp,.gif,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.odt,.odp,.ods,.sb3,.txt,.zip';
     input.id = `file-${a.id}`; const label = el('label', s ? '選擇新的作品版本' : '選擇作品檔案'); label.htmlFor = input.id;
-    const button = el('button', s ? '重交／接續重試' : '上傳／接續重試'); button.type = 'submit';
+    const button = el('button', s ? '確認重交新版本' : '確認上傳交作業'); button.type = 'submit';
     const progress = el('progress'); progress.max = 100; progress.value = 0; progress.hidden = true; progress.setAttribute('aria-label','上傳進度');
-    const note = el('p', '中斷時保留此頁，按同一按鈕接續。重整後可在 24 小時內重新選相同檔案。', 'note');
+    const note = el('p', '選好檔案後請按上方按鈕送出；若連線中斷，保留此頁再按一次即可接續。', 'note');
     const dropzone = createHomeworkDropzone(input, { isLocked: () => busy || field.disabled || !session?.user, maxBytes: () => maxSize });
-    field.append(label,dropzone,el('p',s ? '重交會保留舊檔，最新版本將重新等待老師評比。' : '', 'note'),button); form.append(field,progress,note); details.append(form);card.append(details); list.append(card);
+    field.append(label,dropzone,el('p',s ? '重交會保留舊檔，最新版本將重新等待老師評比。' : '', 'note'),button); form.append(field,progress,note);
+    if (s) {
+      const details = el('details', '', 'submission-details');
+      details.append(el('summary', '修改作品／重新繳交'), form);
+      card.append(details);
+    } else {
+      const panel = el('div', '', 'submission-panel');
+      panel.append(form);
+      card.append(panel);
+    }
+    list.append(card);
     form.addEventListener('submit', e => { e.preventDefault(); run(async current => {
       const file = input.files[0]; if (!file) return;
       if (!file.size || file.size > maxSize) throw new Error(`請選擇非空白且不超過 ${Math.floor(maxSize/1048576)} MB 的檔案。`);
