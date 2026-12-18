@@ -2,7 +2,7 @@ import { initReading } from './reading-ui.js?v=20261002-bulk-review';
 import { initNavbarAuth } from './navbar-auth.js';
 import { isTeacher } from './auth.js';
 import { homeworkRequest, homeworkStatus } from './homework-api.js?v=20260910-stored';
-import { createHomeworkReview } from './homework-review-ui.js?v=20260910-stored';
+import { createHomeworkReview } from './homework-review-ui.js?v=20261218-pdf-preview';
 const $ = id => document.getElementById(id);
 const status = $('homework-status');
 const reading=initReading({root:document.getElementById('reading-teacher-body'),teacher:true});
@@ -59,7 +59,7 @@ function renderRoster() {
     body.append(el('h3',`${s.seat_no} 號 ${s.display_name}`),el('span',homeworkStatus[s.status],`badge ${s.status}`));
     if(s.upload_id) {
       const a=roster.assignment;
-      row.append(reviewUI.thumbnail(a,{id:s.upload_id,file_name:s.file_name,file_size:0},()=>reviewUI.openLatest(a,s.user_id,s.display_name).catch(e=>status.textContent=e.message)));
+      row.append(reviewUI.thumbnail(a,{id:s.upload_id,file_name:s.file_name,file_size:0,drive_file_id:s.drive_file_id},()=>reviewUI.openLatest(a,s.user_id,s.display_name,{drive_file_id:s.drive_file_id}).catch(e=>status.textContent=e.message)));
       const link=el('a',s.file_name,'file-name');link.href=`https://drive.google.com/file/d/${encodeURIComponent(s.drive_file_id)}/view`;link.target='_blank';link.rel='noopener noreferrer';
       const p=el('p');p.append(link);body.append(p,el('p',new Date(s.submitted_at).toLocaleString('zh-TW'),'note'));
       const actions=el('div','','hw-quick');
