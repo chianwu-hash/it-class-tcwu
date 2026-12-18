@@ -38,6 +38,8 @@
 
 | 狀態 | agent | 日期 | main來源 | 基準正式 | 變更 | 結果 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 已完成 | AGY-admin-hw-ux-fix | 2026-12-18T04:04:34.774Z | `285d8da` | `dpl_9qFEbne5K72p66ah3BpX3C5mHycs` | admin-homework.html、shared/homework-teacher.js | `dpl_N8Cv53PjcWKgGu1G99efvh1ckodu`／回滾 `dpl_9qFEbne5K72p66ah3BpX3C5mHycs`（eolOnly 0） |
+| 已完成 | AGY-admin-hw-ux | 2026-12-18T04:00:44.282Z | `9fda779` | `dpl_GfcLqzW6sdm3ZTBgh3ic2f3cPxVN` | admin-homework.html、shared/homework-teacher.js、+shared/homework-admin.css | `dpl_9qFEbne5K72p66ah3BpX3C5mHycs`／回滾 `dpl_GfcLqzW6sdm3ZTBgh3ic2f3cPxVN`（eolOnly 0） |
 | 已完成 | AGY-hw-pdf-css | 2026-12-18T03:40:27.198Z | `32e5cde` | `dpl_GsrA4LgDDcz2oEqnfiXiFwm1ENxP` | admin-homework.html、shared/homework-gallery.css、shared/homework-review-ui.js、shared/homework-teacher.js | `dpl_GfcLqzW6sdm3ZTBgh3ic2f3cPxVN`／回滾 `dpl_GsrA4LgDDcz2oEqnfiXiFwm1ENxP`（eolOnly 0） |
 | 已完成 | AGY-hw-teacher-sort | 2026-12-18T03:35:06.355Z | `8109188` | `dpl_45uRiahKLCkc7gzzEr3YQcpU6JNu` | admin-homework.html、shared/homework-teacher.js | `dpl_GsrA4LgDDcz2oEqnfiXiFwm1ENxP`／回滾 `dpl_45uRiahKLCkc7gzzEr3YQcpU6JNu`（eolOnly 0） |
 | 已完成 | AGY-hw-pdf-grid4 | 2026-12-18T03:30:57.553Z | `d06b212` | `dpl_BqEGQaQY12Ycx7RdvkZjZwWAVaGt` | grade6/115-1/homework.html、shared/homework-review-ui.js、shared/homework-student.js、shared/homework-thumbnails.js | `dpl_45uRiahKLCkc7gzzEr3YQcpU6JNu`／回滾 `dpl_BqEGQaQY12Ycx7RdvkZjZwWAVaGt`（eolOnly 0） |
