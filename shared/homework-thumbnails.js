@@ -1,5 +1,80 @@
 // Thumbnails are private, immutable derivatives. Originals remain in Drive.
+const PDFJS_URL = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.8.69/build/pdf.min.mjs';
+const PDFJS_WORKER = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.8.69/build/pdf.worker.min.mjs';
+let pdfjsPromise = null;
+
+async function loadPdfjs() {
+ if (!pdfjsPromise) {
+  pdfjsPromise = import(PDFJS_URL).then(lib => {
+   if (lib.GlobalWorkerOptions) lib.GlobalWorkerOptions.workerSrc = PDFJS_WORKER;
+   return lib;
+  });
+ }
+ return pdfjsPromise;
+}
+
+async function encodeJpegLimit(canvas) {
+ for (const quality of [.8, .65, .45, .3, .2]) {
+  const b = await new Promise(r => canvas.toBlob(r, 'image/jpeg', quality));
+  if (b && b.size <= 65536) return b;
+ }
+ throw Error('縮圖超過大小限制');
+}
+
+async function makePdfThumbnail(file) {
+ const pdfjs = await loadPdfjs();
+ const data = new Uint8Array(await file.arrayBuffer());
+ const task = pdfjs.getDocument({ data });
+ const pdf = await task.promise;
+ try {
+  const pageCount = Math.min(2, pdf.numPages);
+  const rendered = [];
+  for (let i = 1; i <= pageCount; i++) {
+   const page = await pdf.getPage(i);
+   const base = page.getViewport({ scale: 1 });
+   const targetW = pageCount === 2 && base.height > base.width ? 316 : 640;
+   const targetH = pageCount === 2 && base.width >= base.height ? 226 : 456;
+   const scale = Math.min(targetW / base.width, targetH / base.height, 1.5);
+   const viewport = page.getViewport({ scale });
+   const c = document.createElement('canvas');
+   c.width = Math.max(1, Math.round(viewport.width));
+   c.height = Math.max(1, Math.round(viewport.height));
+   const ctx = c.getContext('2d');
+   ctx.fillStyle = '#fff';
+   ctx.fillRect(0, 0, c.width, c.height);
+   await page.render({ canvasContext: ctx, viewport }).promise;
+   rendered.push(c);
+  }
+  if (rendered.length === 1) return encodeJpegLimit(rendered[0]);
+  const [p1, p2] = rendered;
+  const gap = 8;
+  const sideBySide = p1.height > p1.width;
+  const out = document.createElement('canvas');
+  if (sideBySide) {
+   out.width = p1.width + p2.width + gap;
+   out.height = Math.max(p1.height, p2.height);
+   const ctx = out.getContext('2d');
+   ctx.fillStyle = '#e2e8f0';
+   ctx.fillRect(0, 0, out.width, out.height);
+   ctx.drawImage(p1, 0, Math.round((out.height - p1.height) / 2));
+   ctx.drawImage(p2, p1.width + gap, Math.round((out.height - p2.height) / 2));
+  } else {
+   out.width = Math.max(p1.width, p2.width);
+   out.height = p1.height + p2.height + gap;
+   const ctx = out.getContext('2d');
+   ctx.fillStyle = '#e2e8f0';
+   ctx.fillRect(0, 0, out.width, out.height);
+   ctx.drawImage(p1, Math.round((out.width - p1.width) / 2), 0);
+   ctx.drawImage(p2, Math.round((out.width - p2.width) / 2), p1.height + gap);
+  }
+  return encodeJpegLimit(out);
+ } finally {
+  await pdf.destroy?.().catch(() => {});
+ }
+}
+
 export async function makeHomeworkThumbnail(file) {
+ if (file.type === 'application/pdf' || /\.pdf$/i.test(file.name || '')) return makePdfThumbnail(file);
  if (!/^image\/(png|jpeg|webp|gif)$/.test(file.type)) throw Error('不支援此縮圖格式');
  const url=URL.createObjectURL(file),image=new Image();
  try {
@@ -7,10 +82,10 @@ export async function makeHomeworkThumbnail(file) {
   const scale=Math.min(1,640/image.naturalWidth,640/image.naturalHeight),canvas=document.createElement('canvas');
   canvas.width=Math.max(1,Math.round(image.naturalWidth*scale));canvas.height=Math.max(1,Math.round(image.naturalHeight*scale));
   const ctx=canvas.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(image,0,0,canvas.width,canvas.height);
-  for(const quality of [.8,.65,.45,.25]) { const b=await new Promise(r=>canvas.toBlob(r,'image/jpeg',quality));if(b&&b.size<=65536)return b; }
-  throw Error('縮圖超過大小限制');
+  return encodeJpegLimit(canvas);
  }finally{URL.revokeObjectURL(url)}
 }
+
 export async function thumbnailStorageRequest(base,headers,action,data) {
  const root=`${base}/storage/v1`,bucket='homework-thumbnails';
  const path=id=>`${data.assignment_id}/${id}.jpg`;
