@@ -1,11 +1,13 @@
 import { initNavbarAuth } from '../../shared/navbar-auth.js';
 import { SUPABASE_URL, SUPABASE_ANON_KEY, getStoredAccessToken } from '../../shared/auth.js';
-import { getRewardTreeCourse, getActivityId } from '../../shared/reward-tree-config.js?v=20261209-g6w15';
+import { getRewardTreeCourse, getActivityId } from '../../shared/reward-tree-config.js?v=20261217-g6w16';
 import { deriveRewardTreeModel } from '../../shared/reward-tree-model.js';
 
 const courseId = 'grade6-115-1';
 const activities = getRewardTreeCourse(courseId).activities.filter(a => a.rewardMode === 'boss');
 const descriptions = {
+    '16:typing_boss_zh_1': { title: '耶誕節', icon: '🎄', schoolYear: '115', publisher: '康軒', subject: '國語', lesson: '第10課', text: 'p.116～117 父親的來信長段原文（另附兩組換題），可分次儲存草稿，完成開一朵花。' },
+    '16:typing_boss_en_1': { title: 'A Call in the Morning', icon: '🏀', schoolYear: '115', publisher: '康軒', subject: '英語', lesson: 'Unit 4 Story', text: 'p.61～62 週六早晨對話（另附兩組換題），複習 Unit 3–4 句型與換行，完成開一朵花。' },
     '15:typing_boss_zh_1': { title: '空城計', icon: '🏯', schoolYear: '115', publisher: '康軒', subject: '國語', lesson: '第9課', text: 'p.96 急報抵達長段原文（另附兩組換題），可分次儲存草稿，完成開一朵花。' },
     '15:typing_boss_en_1': { title: 'Moon Festival', icon: '🌕', schoolYear: '115', publisher: '康軒', subject: '英語', lesson: 'Culture & Festivals', text: 'p.80～82 中秋聚會對話（另附兩組換題），練習縮寫與換行，完成開一朵花。' },
     '12:typing_boss_zh_1': { title: '狐假虎威', icon: '🐯', schoolYear: '115', publisher: '康軒', subject: '國語', lesson: '第8課', text: 'p.89 經典原文，依題目換行逐句輸入。完成並儲存後開一朵花。' },

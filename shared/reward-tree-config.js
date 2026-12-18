@@ -223,6 +223,9 @@ const GRADE3_114_2_ACTIVITIES = [
 ];
 
 const GRADE6_115_1_ACTIVITIES = [
+    { type: "typing", rewardMode: "five-then-flower", weekCode: "16", activityKey: "typing_task_6", totalLevels: 6, pageHref: "/grade6/115-1/week16.html#typing-section", label: "第 16 週 耶誕節與期末英語複習" },
+    { type: "typing", rewardMode: "boss", weekCode: "16", activityKey: "typing_boss_zh_1", totalLevels: 1, pageHref: "/grade6/115-1/week16-boss-zh.html", label: "第 16 週 國語魔王：耶誕節" },
+    { type: "typing", rewardMode: "boss", weekCode: "16", activityKey: "typing_boss_en_1", totalLevels: 1, pageHref: "/grade6/115-1/week16-boss-en.html", label: "第 16 週 英語魔王：A Call in the Morning" },
     { type: "typing", rewardMode: "five-then-flower", weekCode: "15", activityKey: "typing_task_6", totalLevels: 6, pageHref: "/grade6/115-1/week15.html#typing-section", label: "第 15 週 空城計與日常問答" },
     { type: "typing", rewardMode: "boss", weekCode: "15", activityKey: "typing_boss_zh_1", totalLevels: 1, pageHref: "/grade6/115-1/week15-boss-zh.html", label: "第 15 週 國語魔王：空城計" },
     { type: "typing", rewardMode: "boss", weekCode: "15", activityKey: "typing_boss_en_1", totalLevels: 1, pageHref: "/grade6/115-1/week15-boss-en.html", label: "第 15 週 英語魔王：Moon Festival" },
