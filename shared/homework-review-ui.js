@@ -1,4 +1,4 @@
-import { makeHomeworkThumbnail } from './homework-thumbnails.js?v=20261218-pdf-worker';
+import { makeHomeworkThumbnail } from './homework-thumbnails.js?v=20261218-pdf-grid4';
 import { homeworkStatus } from './homework-api.js?v=20260910-stored';
 const make=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n;};
 export function createHomeworkReview({request,isTeacher,onSaved=async()=>{}}) {

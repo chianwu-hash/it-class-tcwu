@@ -1,6 +1,6 @@
 import { initReading } from './reading-ui.js?v=20261211-rubric';
 import { createHomeworkDropzone } from './homework-dropzone.js';
-import { makeHomeworkThumbnail } from './homework-thumbnails.js?v=20261218-pdf-worker';
+import { makeHomeworkThumbnail } from './homework-thumbnails.js?v=20261218-pdf-grid4';
 import { initNavbarAuth } from './navbar-auth.js';
 import { isTeacher } from './auth.js';
 import { homeworkRequest, homeworkStatus } from './homework-api.js?v=20260910-stored';
