@@ -1,5 +1,7 @@
 ## 發布登記
 
+- 九年級自己組卷新增康軒歷史兩冊 79 題、八下公民 44 題，兩冊合計 20,675 筆。核對原鍵、教材與法規，沿用既有程式和權限。詳見[PR #786 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/786#issuecomment-7875013999)。
+
 - 九年級自己組卷兩冊增補 94 題，涉及 24 個單元。核對 34 張表格、454 個儲存格。兩冊合計 20,552 筆，沿用既有程式和權限。詳見[PR #785 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/785#issuecomment-7874804169)。
 
 - 九年級自己組卷新增康軒公民 305 題，85 題材料圖移回題幹。兩冊合計 20,458 筆，沿用既有程式、權限和成績。詳見[PR #784 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/784#issuecomment-7874462783)。
