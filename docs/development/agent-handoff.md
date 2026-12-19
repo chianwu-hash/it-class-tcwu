@@ -1,5 +1,7 @@
 ## 發布登記
 
+- 九年級自己組卷的康軒歷史增補 346 題。八下 163 題、八上 183 題，兩冊各涵蓋第 1 至 6 課。詳見[PR #777 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/777#issuecomment-7872642335)。
+
 - 九年級自己組卷增補翰林國文共 51 題。八下 48 題、八上 3 題，兩冊合計涉及 17 個單元。詳見[PR #776 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/776#issuecomment-7872436717)。
 
 - 九年級自己組卷新增翰林自然 465 題，八下 97、八上 368。兩冊各有一題原鍵歧異，未納入。詳見[PR #775 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/775#issuecomment-7872326798)。
