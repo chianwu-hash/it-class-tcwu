@@ -1,6 +1,8 @@
 ## 發布登記
 
-- 九年級[自己組卷八上複習](quiz-g9-review8a.md)發布中。五科原書商第三冊，55 個單元、8,573 題，學生開放狀態與驗收、正式部署及收尾見[PR #768 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/768#issuecomment-7870408626)。
+- 九年級自己組卷的八上、八下圖版修正。依原始 Word 裁切座標另建 41 題，涵蓋 14 個單元，保留原版本及既有作答。八上英語另有 1 題原稿選項重複，停用待查。資料發布進度、實際可選題數與驗收見[PR #769 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/769#issuecomment-7871123550)。
+
+- 九年級[自己組卷八上複習](quiz-g9-review8a.md)首輪發布完成。五科原書商第三冊，55 個單元、暫存 8,573 題，首輪開放 8,561 題，學生開放狀態與驗收、正式部署及收尾見[PR #768 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/768#issuecomment-7870408626)。
 
 - 九年級[自己組卷八下複習](quiz-g9-review8b.md)已完成。五科原書商第四冊，53 個單元、8,173 題，學生開放狀態與驗收、正式部署及收尾見[PR #767 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/767#issuecomment-7869469863)。
 
