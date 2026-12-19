@@ -46,9 +46,25 @@ function reviewedCourseRule(c={}){
  if(c.school_year!==undefined&&String(c.school_year)!=='115'||c.grade!==undefined&&Number(c.grade)!==grade||c.volume!==undefined&&c.volume!==grade+'年級上學期'||c.publisher!==undefined&&c.publisher!==publisher||c.subject!==undefined&&c.subject!==subject)return null;
  return {grade,before:grade===4?units:[],after:grade===9?units:laterUnits};
 }
-export function practiceScopeOptions(grade,{past=false}={}){
+export function mockExamScope(c) {
+ if (c?.examType !== 'mock') return null;
+ const n = c.regionalSession;
+ return Number.isInteger(n) && n >= 1 && n <= 4 ? 'mock-' + n : 'mock';
+}
+
+export function matchesPastScope(p, selected) {
+ const scope = paperPracticeScope(p, {past:true});
+ if (selected === 'all') return true;
+ if (selected.startsWith('mock') || scope.startsWith('mock')) return scope === selected;
+ return scope === 'unknown' || matchesPracticeScope(scope, selected);
+}
+
+export function practiceScopeOptions(grade,{past=false,papers=[]}={}){
  if(Number(grade)===9)return [
-  ['third','第3次段考'],['after','第2次段考'],['before','第1次段考'],['all','全部'],
+  ['third','第3次段考'],['after','第2次段考'],['before','第1次段考'],
+  ...(past ? [...new Set(papers.filter(p=>p.grade===9).map(p=>mockExamScope(p.catalog || p)).filter(Boolean))]
+   .sort().map(scope=>[scope, scope==='mock'?'模擬考（考次待核）':'第'+scope.slice(5)+'次模擬考']) : []),
+  ['all','全部'],
  ];
  return [
  ['after',Number(grade)===9?'本次範圍・第2次段考':'期末範圍'],
@@ -119,7 +135,9 @@ function catalogUnitIds(c){
  return last>=first?Array.from({length:last-first+1},(_,i)=>first+i):[];
 }
 export function paperPracticeScope(p,{past=false}={}){
- const c=p.catalog||p,marked=explicit(c.practice_scope);if(marked)return marked;
+ const c=p.catalog||p;
+ if(past && Number(p.grade??c.grade)===9 && c.examType==='mock')return mockExamScope(c);
+ const marked=explicit(c.practice_scope);if(marked)return marked;
  if(past){
   const exam=Number(c.exam);
   if(Number(p.grade??c.grade)===9&&exam===3)return 'third';
@@ -146,6 +164,8 @@ export function paperPracticeScope(p,{past=false}={}){
 }
 export const matchesPracticeScope=(classification,selected)=>selected==='all'||classification===selected||classification==='mixed';
 export function practiceScopeBadge(classification,{past=false,grade=3,basis=null}={}){
+ if(past && Number(grade)===9 && /^mock-[1-4]$/.test(classification))return '第'+classification.slice(5)+'次模擬考';
+ if(past && Number(grade)===9 && classification==='mock')return '模擬考（考次待核）';
  if(classification==='mixed')return '含期中前內容';
  if(classification==='unknown')return '範圍待核對';
  if(Number(grade)===9){const label=classification==='third'?'第3次段考卷':classification==='before'?'第1次段考卷':'第2次段考卷';return basis==='historical_reference'?label+'・歷年參考':label;}
