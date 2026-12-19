@@ -13,7 +13,8 @@ const GRADES = {
 
 const PARTNER_GRADES = {
     grade3: { ...GRADES.grade3, classCode: '301', seat: 30 },
-    grade6: { ...GRADES.grade6, seat: 31 }
+    grade6: { ...GRADES.grade6, seat: 31 },
+    grade9: { ...GRADES.grade9, seat: 31 }
 };
 
 async function sha256Hex(text) {
