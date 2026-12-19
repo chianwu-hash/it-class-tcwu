@@ -1,6 +1,6 @@
 ## 發布登記
 
-- 九年級[歷屆會考](grade9-cap.md)資料發布中。113 學年度九年級、114 年 5 月正考五科共 239 欄、198 個夥伴分工單位。沿用既有入口。個人、夥伴驗收及復原進度見本次 PR 的固定收據。
+- 九年級[歷屆會考](grade9-cap.md)資料發布中。113 學年度九年級、114 年 5 月正考五科共 239 欄、198 個夥伴分工單位。沿用既有入口。個人、夥伴驗收及復原進度見[PR #766 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/766#issuecomment-7868010602)。
 
 - 九年級[歷屆會考](grade9-cap.md)已完成。114 學年度九年級、115 年 5 月正考五科共 239 欄，部署、個人與夥伴驗收及還原見[PR #765 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/765#issuecomment-7867256750)。
 
