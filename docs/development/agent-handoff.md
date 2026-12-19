@@ -1,6 +1,8 @@
 ## 發布登記
 
-- 九年級[自己組卷八下複習](quiz-g9-review8b.md)發布中。五科原書商第四冊，53 個單元、8,173 題，學生開放狀態與驗收、正式部署及收尾見[PR #767 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/767#issuecomment-7869469863)。
+- 九年級[自己組卷八上複習](quiz-g9-review8a.md)發布中。五科原書商第三冊，55 個單元、8,573 題，學生開放狀態與驗收、正式部署及收尾見[PR #768 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/768#issuecomment-7870408626)。
+
+- 九年級[自己組卷八下複習](quiz-g9-review8b.md)已完成。五科原書商第四冊，53 個單元、8,173 題，學生開放狀態與驗收、正式部署及收尾見[PR #767 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/767#issuecomment-7869469863)。
 
 - 九年級[歷屆會考](grade9-cap.md)已完成。113 學年度九年級、114 年 5 月正考五科共 239 欄、198 個夥伴分工單位。沿用既有入口。個人、夥伴驗收及復原進度見[PR #766 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/766#issuecomment-7868010602)。
 

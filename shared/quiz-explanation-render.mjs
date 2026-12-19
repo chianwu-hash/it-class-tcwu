@@ -55,7 +55,7 @@ export function renderExplanation(container,text,question){
 // The server shuffles options. Preserve the publisher's words and every option ID.
 export function review8ChoiceHint(question){
  if(question?.type!=='single'||!/^g9rv[34]_[a-f0-9]{40}$/.test(question.id)||question.options?.length!==4)return '';
- const matches=question.options.filter(o=>/^以上(?:皆|都|全)(?:是|非|有可能|可|正確|可以|不對|不正確|錯誤|不可能)[。！.]?$/u.test(o.content?.text?.trim()));
+ const matches=question.options.filter(o=>/^以上(?:皆|都|全)(?:是|非|否|對|會|有可能|可|正確|可以|不對|不正確|錯誤|不可能|不影響)[。！.]?$/u.test(o.content?.text?.trim()));
  return matches.length===1?'選項順序會變動。選項中的「以上」指其餘三個選項。':'';
 }
 
