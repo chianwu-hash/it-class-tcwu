@@ -18,6 +18,11 @@ test('測試帳號四年級切換與九年級返回，拒絕其他帳號且保�
  // Use a synthetic UUID in place of the designated second account in the function body.
  const partnerSQL = fs.readFileSync(new URL('../../supabase/test_identity_partner.sql', import.meta.url), 'utf8');
  const definition = partnerSQL.split('$definition$')[1];
+ const patch = fs.readFileSync(new URL('../../supabase/test_identity_partner_grade9.sql',import.meta.url),'utf8').replaceAll('\r\n','\n');
+ await db.exec(definition.replaceAll('\r\n','\n'));
+ await db.exec(patch);
+ await db.exec(patch);
+ const updated=(await db.query("select pg_get_functiondef('public.switch_test_identity(text)'::regprocedure) as body")).rows[0].body;
  const fixtureHash = createHash('sha256').update(other).digest('hex');
  await db.exec(definition.replace(/[a-f0-9]{64}/, fixtureHash));
  await db.exec(`create table public.student_profiles(user_id uuid, class_code text, seat_no int);
@@ -36,6 +41,32 @@ test('測試帳號四年級切換與九年級返回，拒絕其他帳號且保�
  await as(tester);
  assert.equal((await sw(null)).rows[0].seat_no, 30);
  await db.exec('reset role');
+ await db.exec(updated.replace(/[a-f0-9]{64}/,fixtureHash));
+ await as('','anon');
+ await assert.rejects(sw('grade9'),/permission denied/);
+ await as(tester);
+ assert.equal((await sw('grade9')).rows[0].seat_no,30);
+ await db.exec("reset role;insert into public.class_card_students values('grade9-115-1','922',31,'保留',true)");
+ await as(other);
+ await assert.rejects(sw('grade9'),/test_identity_not_ready/);
+ await db.exec("reset role;delete from public.class_card_students where class_code='922';insert into public.student_profiles values(null,'922',31)");
+ await as(other);
+ await assert.rejects(sw('grade9'),/test_identity_not_ready/);
+ await db.exec("reset role;delete from public.student_profiles;insert into public.student_enrollments values(115,'occupied@example.invalid','922',31,'保留')");
+ await as(other);
+ await assert.rejects(sw('grade9'),/duplicate key/);
+ assert.equal((await sw(null)).rows[0].class_code,'301');
+ await db.exec("reset role;delete from public.student_enrollments where class_code='922' and seat_no=31");
+ await as(other);
+ for(const [g,c,seat] of [['grade9','922',31],['grade6','609',31],['grade9','922',31],['grade3','301',30]]){
+  const row=(await sw(g)).rows[0];
+  assert.deepEqual([row.class_code,row.seat_no,row.display_name],[c,seat,'夥伴測試']);
+ }
+ await assert.rejects(sw('grade4'),/invalid_grade/);
+ await as(tester);
+ assert.equal((await sw(null)).rows[0].seat_no,30);
+ await db.exec('reset role');
+ assert.deepEqual((await db.query('select * from student_progress')).rows,[{value:'既有成果'}]);
  await db.query('update auth.users set email_confirmed_at=null where id=$1',[tester]);await as(tester);await assert.rejects(sw('grade9'),/not_test_account/);
  }finally{await db.close()}
 });

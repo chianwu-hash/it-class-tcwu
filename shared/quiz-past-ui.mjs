@@ -15,6 +15,7 @@ import {createQuizStudy,studySourceLabel} from './quiz-study.mjs';
 import {pastTextbookCitation} from './quiz-past-textbook-citations.mjs';
 import {createPublisherTextbookReader} from './quiz-publisher-textbook-reader.mjs';
 import {renderExplanation} from './quiz-explanation-render.mjs';
+import {splitPastVideo} from './quiz-past-video.mjs';
 import {choiceReviewModel,decorateFieldReviewOption} from './quiz-review-choices.mjs';
 import {pastCorrectionPrompt,pastCorrectionFieldLabel} from './quiz-correction-presentation.mjs';
 import {pastMatchingPresentation} from './quiz-matching-past.mjs';
@@ -138,7 +139,14 @@ function render(){if(!active)return;publisherTextbook?.close();study.refresh();
  const legacyExplanations=saved?.learningExplanations||(typeof saved?.learningExplanation==='string'?[{text:saved.learningExplanation,wrongReviewHref:saved.wrongReviewHref}]:[]);
  const explanations=[...studentExplanations,...legacyExplanations.filter(e=>studentExplanations.length!==g.fields.length&&!studentExplanations.some(s=>s.questionId===e.questionId||String(s.label)===String(e.label)))];
  for(const explanation of explanations){
-  const review=el('section',undefined,'past-learning-review quiz-explanation-copy');if(!explanation.origin||explanation.origin==='ai')review.classList.add('quiz-explanation-ai');review.append(el('h3',explanation.selfCheck?'這題怎麼自我核對？':explanation.label?'第（'+explanation.label+'）小題怎麼想？':'這題怎麼想？'));renderExplanation(review,explanation.text);review.append(el('p',explanation.origin?studySourceLabel(explanation.origin):'補充解析由 AI 依題意整理，非官方解析。','helper'));
+  const review=el('section',undefined,'past-learning-review quiz-explanation-copy');if(!explanation.origin||explanation.origin==='ai')review.classList.add('quiz-explanation-ai');review.append(el('h3',explanation.selfCheck?'這題怎麼自我核對？':explanation.label?'第（'+explanation.label+'）小題怎麼想？':'這題怎麼想？'));const {text,video}=splitPastVideo(explanation.text);
+  renderExplanation(review,text);
+  if(video && saved){
+   const link=el('a',video.label);
+   link.href=video.href;link.target='_blank';link.rel='noopener noreferrer';link.referrerPolicy='no-referrer';
+   review.append(link);
+  }
+  review.append(el('p',explanation.origin?studySourceLabel(explanation.origin):'補充解析由 AI 依題意整理，非官方解析。','helper'));
   if(typeof explanation.wrongReviewHref==='string'){
    const url=new URL(explanation.wrongReviewHref,location.origin);
    if(url.origin===location.origin&&/\/grade[3469]\/115-1\/quiz-library\.html$/.test(url.pathname)){

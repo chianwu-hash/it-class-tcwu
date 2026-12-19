@@ -6883,7 +6883,7 @@ grant execute on function public.student_profiles_set_defaults() to anon;
 grant execute on function public.student_profiles_set_defaults() to authenticated;
 grant execute on function public.student_profiles_set_defaults() to service_role;
 
--- switch_test_identity(text)  md5=8756a1cd06f6ab606cff22360f98911e
+-- switch_test_identity(text)  md5=a6e28ce7c407b7795788ff57d69b41b0
 CREATE OR REPLACE FUNCTION public.switch_test_identity(p_grade text DEFAULT NULL::text)
  RETURNS TABLE(class_code text, seat_no smallint, display_name text)
  LANGUAGE plpgsql
@@ -6910,24 +6910,25 @@ begin
    case p_grade
     when 'grade3' then target_class:='301'; target_seat:=30;
     when 'grade6' then target_class:='609'; target_seat:=31;
+    when 'grade9' then target_class:='922'; target_seat:=31;
     else raise exception 'invalid_grade';
    end case;
-   if p_grade='grade6' and (
+   if p_grade in ('grade6','grade9') and (
     exists(select from public.class_card_students c
-           where c.course_id='grade6-115-1' and c.class_code=target_class and c.seat_no=target_seat)
+           where c.course_id=p_grade||'-115-1' and c.class_code=target_class and c.seat_no=target_seat)
     or exists(select from public.student_profiles p
-              where p.class_code=target_class and p.seat_no=target_seat and p.user_id<>caller_id)
+              where p.class_code=target_class and p.seat_no=target_seat and p.user_id is distinct from caller_id)
    ) then raise exception 'test_identity_not_ready'; end if;
 
    -- The unique enrollment constraint also protects the target seat on concurrent writes.
    update public.student_enrollments e set class_code=target_class, seat_no=target_seat
    where e.school_year=115 and e.email=caller_mail
-     and (e.class_code,e.seat_no) in (('301',30),('609',31));
+     and (e.class_code,e.seat_no) in (('301',30),('609',31),('922',31));
    if not found then raise exception 'test_identity_not_ready'; end if;
   end if;
   return query select e.class_code::text,e.seat_no::smallint,e.display_name::text
    from public.student_enrollments e where e.school_year=115 and e.email=caller_mail
-   and (e.class_code,e.seat_no) in (('301',30),('609',31));
+   and (e.class_code,e.seat_no) in (('301',30),('609',31),('922',31));
   if not found then raise exception 'test_identity_not_ready'; end if;
   return;
  end if;

@@ -9,7 +9,7 @@ import {difficultyAdjustment} from './quiz-difficulty.mjs';
 import {createPastCatalogReader,pastPaperDisplays} from './quiz-past-catalog.mjs?v=20261128-catalog-titles';
 import { onTestIdentityChange } from './test-identity-state.mjs?v=20261030-identity-sync';
 import {workshopCourse} from './quiz-workshop-config.mjs';
-import {practiceScopeOptions,paperPracticeScope,paperPracticeScopeBasis,matchesPracticeScope,practiceScopeBadge} from './quiz-practice-scope.mjs';
+import {matchesPastScope,practiceScopeOptions,paperPracticeScope,paperPracticeScopeBasis,matchesPracticeScope,practiceScopeBadge} from './quiz-practice-scope.mjs';
 import {initLibraryHome,groupLibraryCards} from './quiz-library-home.mjs';
 import {subjectMark,decorateSubjectCards} from './quiz-subject-visual.mjs';
 
@@ -57,13 +57,16 @@ const separatePastScope=()=>pageGrade===9&&activeView==='past';
 function showScopeButtons(){
  const group=scopeBox.querySelector('.practice-scope-options');
  const separate=separatePastScope();
- if(group.dataset.past===String(separate)){
+ const options=practiceScopeOptions(pageGrade,{past:separate,papers:pastPapers});
+ const key=options.map(([value])=>value).join(',');
+ if(separate&&!options.some(([value])=>value===pastScope))pastScope='all';
+ if(group.dataset.past===String(separate)&&group.dataset.options===key){
   for(const button of group.children)button.setAttribute('aria-pressed',String(button.dataset.scope===(separate?pastScope:practiceScope)));
   return;
  }
- group.dataset.past=String(separate);
+ group.dataset.past=String(separate);group.dataset.options=key;
  group.replaceChildren();
- for(const [value,label] of practiceScopeOptions(pageGrade,{past:separate})){
+ for(const [value,label] of options){
   const button=document.createElement('button');
   button.type='button';button.textContent=label;button.dataset.scope=value;
   button.setAttribute('aria-pressed',String(value===(separate?pastScope:practiceScope)));
@@ -94,6 +97,7 @@ const node = (tag, text, className) => {
 };
 const subjectIcons = { '國語':'fa-book-open','國文':'fa-book-open','地理':'fa-earth-asia','歷史':'fa-landmark','公民':'fa-scale-balanced', '英語':'fa-language', '數學':'fa-calculator', '社會':'fa-earth-asia', '自然':'fa-leaf' };
 function render() {
+  showScopeButtons();
   home.sync();
   el('cloud-papers').replaceChildren();
   clearPastPapers();
@@ -157,13 +161,13 @@ function render() {
     list.append(a);
   }
   el('cloud-status').textContent = `進度已從${localContext?'本機測試資料庫':'雲端'}讀取`;
-  const visiblePast=hasPastExams&&studentView?pastPaperDisplays(pastPapers).filter(p=>p.grade===pageGrade&&(!subject||subject===p.subject)&&(matchesPracticeScope(paperPracticeScope(p,{past:true}),pageGrade===9?pastScope:practiceScope)||paperPracticeScope(p,{past:true})==='unknown')):[];
+  const visiblePast=hasPastExams&&studentView?pastPaperDisplays(pastPapers).filter(p=>p.grade===pageGrade&&(!subject||subject===p.subject)&&matchesPastScope(p,pageGrade===9?pastScope:practiceScope)):[];
   for(const p of visiblePast){
     const card=node('article',undefined,'paper-card');card.dataset.subject=p.subject;card.dataset.kind='past-exam';
     const classification=paperPracticeScope(p,{past:true});card.dataset.practiceScope=classification;
     const header=node('div',undefined,'paper-card-header'),icon=node('span',undefined,'subject-icon'),symbol=node('i',undefined,'fa-solid fa-leaf');symbol.setAttribute('aria-hidden','true');icon.append(symbol);
     const title=node('div');title.append(node('span','考古題專區','paper-source-label'),node('p',p.subject,'paper-subject'),node('h3',p.displayTitle));header.append(icon,title);card.append(header);
-    const body=node('div',undefined,'paper-card-body');body.append(node('p',`${p.edition||''} ${p.range||''}｜原卷圖文與歷次成績`),node('p','單次完整作答達60%，同卷同學期首次達標得1片葉。開放題採自我核對，暫停題不列入完成。'));
+    const body=node('div',undefined,'paper-card-body');body.append(node('p',`${p.edition||''} ${p.range||''}｜${p.examType==='mock'?'模擬練習與歷次成績':'原卷圖文與歷次成績'}`),node('p','單次完整作答達60%，同卷同學期首次達標得1片葉。開放題採自我核對，暫停題不列入完成。'));
     body.prepend(node('p',practiceScopeBadge(classification,{past:true,grade:pageGrade}),'paper-scope-badge'));
     if(p.enabled){const link=node('a','開始／繼續考古題 →','paper-start');link.href='past-exam.html?paper='+encodeURIComponent(p.id);body.append(link);}
     else{body.replaceChildren(node('p',practiceScopeBadge(classification,{past:true,grade:pageGrade}),'paper-scope-badge'),node('p',`${p.edition||''} ${p.range||''}`),node('p','尚未開放作答；既有紀錄已保留。','paper-status'));card.dataset.availability='unopened';}
