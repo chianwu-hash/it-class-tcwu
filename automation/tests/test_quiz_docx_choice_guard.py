@@ -22,6 +22,23 @@ class ChoiceGuard(unittest.TestCase):
                                  'media': [{'url': str(i)} for i in range(4)]})
         self.assertEqual([o['media'][0]['url'] for o in choices[1:]], list('0123'))
 
+    def test_trailing_illustration_requires_review(self):
+        for separate in [True, False]:
+            rows = [[{'type': 'text', 'text': '題目①甲②乙③丙④丁'}]]
+            if separate:
+                rows.append([])
+            rows[-1].append({'type': 'image', 'media_index': 0, 'width': 259.8})
+            with self.assertRaisesRegex(ValueError, 'trailing illustration'):
+                split_options({'layout': [{'type': 'paragraph', 'runs': r} for r in rows],
+                               'media': [{'url': 'diagram'}]})
+
+    def test_keep_formula_and_image_only_choice(self):
+        for text, width in [('題目①甲②乙③丙④正負', 42), ('題目①甲②乙③丙④', 240)]:
+            runs = [{'type': 'text', 'text': text}, {'type': 'image', 'media_index': 0, 'width': width}]
+            choices = split_options({'layout': [{'type': 'paragraph', 'runs': runs}],
+                                     'media': [{'url': 'formula'}]})
+            self.assertEqual(choices[-1]['media'][0]['url'], 'formula')
+
     def test_vml_signed_edges(self):
         for edge in ('cropleft', 'cropright', 'croptop', 'cropbottom'):
             for value, expected in [('0f', False), ('0.0', False), ('-500f', True),
