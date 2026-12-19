@@ -1,5 +1,7 @@
 ## 發布登記
 
+- 九年級自己組卷新增翰林自然 465 題，八下 97、八上 368。兩冊各有一題原鍵歧異，未納入。詳見[PR #775 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/775#issuecomment-7872326798)。
+
 - 九年級自己組卷的八下複習增補南一英語 321 題，範圍為第 1 至 6 課。詳見[PR #774 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/774#issuecomment-7871971702)。
 
 - 九年級自己組卷八年級翰林數學新增 215 題，八上 134 題、八下 81 題。詳見[PR #773 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/773#issuecomment-7871808910)。
