@@ -1,6 +1,6 @@
 ## 發布登記
 
-- 九年級[八下公民增補](quiz-g9-review8b.md)採康軒第四冊，第二、五、六課共補 16 題，逐題驗收及實際啟用題數見本批 PR 的固定收據。沿用現行網站，不改資料庫函式。
+- 九年級[八下公民增補](quiz-g9-review8b.md)採康軒第四冊，第二、五、六課共補 16 題，逐題驗收及實際啟用題數見[PR #770 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/770#issuecomment-7871355449)。沿用現行網站，不改資料庫函式。
 
 - 九年級自己組卷的八上、八下圖版修正。依原始 Word 裁切座標另建 41 題，涵蓋 14 個單元，保留原版本及既有作答。八上英語另有 1 題原稿選項重複，停用待查。資料發布進度、實際可選題數與驗收見[PR #769 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/769#issuecomment-7871123550)。
 
