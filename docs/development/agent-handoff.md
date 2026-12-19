@@ -1,5 +1,7 @@
 ## 發布登記
 
+- 九年級自己組卷增補翰林自然、數學與國文 173 題，共 22 個單元。兩學期合計 21,195 筆，6 題共 23 個分數列入雙寬度驗收。詳見[PR #789 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/789#issuecomment-7875294481)。
+
 - 九年級自己組卷增補康軒兩冊公民 146 題，涵蓋 10 課。題幹引用上文者均確認引文可隨題顯示。兩學期合計 21,022 筆，沿用既有程式和權限。詳見[PR #788 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/788#issuecomment-7875207443)。
 
 - 九年級自己組卷增補康軒地理兩冊 201 題，涵蓋全部 12 課。兩冊合計 20,876 筆，沿用既有程式和權限。詳見[PR #787 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/787#issuecomment-7875100969)。
