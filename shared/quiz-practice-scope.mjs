@@ -55,6 +55,7 @@ export function mockExamScope(c) {
 export function matchesPastScope(p, selected) {
  const scope = paperPracticeScope(p, {past:true});
  if (selected === 'all') return true;
+ if (selected === 'cap' || scope === 'cap') return selected === scope;
  if (selected.startsWith('mock') || scope.startsWith('mock')) return scope === selected;
  return scope === 'unknown' || matchesPracticeScope(scope, selected);
 }
@@ -64,6 +65,7 @@ export function practiceScopeOptions(grade,{past=false,papers=[]}={}){
   ['third','第3次段考'],['after','第2次段考'],['before','第1次段考'],
   ...(past ? [...new Set(papers.filter(p=>p.grade===9).map(p=>mockExamScope(p.catalog || p)).filter(Boolean))]
    .sort().map(scope=>[scope, scope==='mock'?'模擬考（考次待核）':'第'+scope.slice(5)+'次模擬考']) : []),
+  ...(past && papers.some(p=>p.grade===9 && (p.catalog||p).examType==='cap') ? [['cap','歷屆會考']] : []),
   ['all','全部'],
  ];
  return [
@@ -136,6 +138,7 @@ function catalogUnitIds(c){
 }
 export function paperPracticeScope(p,{past=false}={}){
  const c=p.catalog||p;
+ if(past && Number(p.grade??c.grade)===9 && c.examType==='cap')return 'cap';
  if(past && Number(p.grade??c.grade)===9 && c.examType==='mock')return mockExamScope(c);
  const marked=explicit(c.practice_scope);if(marked)return marked;
  if(past){
@@ -164,6 +167,7 @@ export function paperPracticeScope(p,{past=false}={}){
 }
 export const matchesPracticeScope=(classification,selected)=>selected==='all'||classification===selected||classification==='mixed';
 export function practiceScopeBadge(classification,{past=false,grade=3,basis=null}={}){
+ if(past && Number(grade)===9 && classification==='cap')return '歷屆會考';
  if(past && Number(grade)===9 && /^mock-[1-4]$/.test(classification))return '第'+classification.slice(5)+'次模擬考';
  if(past && Number(grade)===9 && classification==='mock')return '模擬考（考次待核）';
  if(classification==='mixed')return '含期中前內容';

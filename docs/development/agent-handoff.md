@@ -1,5 +1,7 @@
 ## 發布登記
 
+- 九年級[歷屆會考](grade9-cap.md)發布中。114 學年度九年級、115 年 5 月正考五科共 239 欄，部署、個人與夥伴驗收及還原見[PR #765 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/765#issuecomment-7867256750)。
+
 - 九年級 114 學年度翰林 J3 國文、社會、英語。資料發布中，160 欄、21 個合成音檔與 12 冊學用課本，詳見[模擬考總帳](grade9-hanlin-j3.md)。沿用現有入口，啟用與復原狀態見[PR #764 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/764#issuecomment-7866611402)。
 
 - 九年級 114 學年度翰林 J3 自然、數學。發布中，正式啟用、兩人驗收與復原紀錄見[PR #763 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/763#issuecomment-7865308583)。見[模擬考總帳](grade9-hanlin-j3.md)。
