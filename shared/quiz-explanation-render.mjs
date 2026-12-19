@@ -50,3 +50,13 @@ export function renderExplanation(container,text,question){
  for(const span of box.children)if(span.querySelector?.('.katex'))span.classList.add('quiz-explanation-formula');
  return box;
 }
+
+// 八下原書商的公式與圖表依版面逐行排列。只採用與固定解析相同的已揭答內容。
+export function review8bExplanationLayout(question,source,study){
+ if(question?.type!=='single'||!/^g9rv4_[a-f0-9]{40}$/.test(question.id)||study?.origin!=='publisher')return null;
+ if(!source?.layout?.length||!source.media?.length||typeof study.text!=='string')return null;
+ const original=source.text?.trim()||'請參閱書商圖解。';
+ const suffix=study.text.slice(original.length);
+ if(!study.text.startsWith(original)||!/^\n相關閱讀（依書商單元）｜[^\n]+$/u.test(suffix))return null;
+ return {content:source,reading:suffix.trim()};
+}

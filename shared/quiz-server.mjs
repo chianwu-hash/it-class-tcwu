@@ -9,7 +9,7 @@ import { renderContent as renderQuizContent } from './quiz-render.mjs?v=20261029
 import { mergeQuizSnapshot } from './quiz-state.mjs';
 import {createQuestionReport,mountQuestionReport} from './quiz-question-reports.mjs';
 import {createQuizStudy,studySourceLabel} from './quiz-study.mjs';
-import {renderExplanation} from './quiz-explanation-render.mjs';
+import {renderExplanation,review8bExplanationLayout} from './quiz-explanation-render.mjs';
 import {renderFieldsInputs,fieldsResponseError,fieldsResponseSummary,fieldsAnswerSummary,fieldsAreSingleChoice,fieldsPromptPresentation} from './quiz-fields.mjs';
 import {readingPresentation} from './quiz-reading-presentation.mjs';
 import {readingWorkbenchSupported} from './quiz-reading-workbench.mjs';
@@ -149,7 +149,11 @@ export function initServerQuiz({ selectors, server }) {
     const studentExplanation=study.explanation(q.id);
     const explanation=make('section',undefined,'quiz-explanation-copy');
     if(studentExplanation?.origin==='ai'){explanation.classList.add('quiz-explanation-ai');explanation.append(make('strong','AI 解析','quiz-explanation-caption'));}
-    if(studentExplanation){
+    const inline=review8bExplanationLayout(q,review.explanation,studentExplanation);
+    if(inline){
+      renderContent(explanation,inline.content);
+      explanation.append(make('p',inline.reading,'helper'));
+    }else if(studentExplanation){
       renderExplanation(explanation,studentExplanation.text,q);
       if(review.explanation?.media?.length)renderContent(explanation,{text:'',media:review.explanation.media});
     }
