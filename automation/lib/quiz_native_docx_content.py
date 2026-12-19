@@ -131,6 +131,17 @@ def split_options(c):
   flush()
  if found not in [[1,2],[1,2,3],[1,2,3,4]]:raise ValueError('choice markers '+str(found))
  parts=[compact(v,c['media']) for v in layouts[:len(found)+1]]
+ # A full-width illustration after the final option may be shared by all choices.
+ # Request source review instead of moving a genuine answer image automatically.
+ last=parts[-1]
+ if last['media'] and not any(o['media'] for o in parts[1:-1]):
+  runs=[r for group in groups(last) for r in group]
+  for index,r in enumerate(runs):
+   if r['type']=='image' and r.get('width',0)>=200:
+    before=''.join(v.get('text','') for v in runs[:index]).strip()
+    after=''.join(v.get('text','') for v in runs[index+1:]).strip()
+    if before.strip('。．. ') and not after:
+     raise ValueError('trailing illustration requires choice or prompt review')
  # A final separator space may remain in a Word run. Compare what the student sees.
  plain=[o['text'].strip() for o in parts[1:] if not o['media'] and o['text'].strip() and
         all(p['type']=='paragraph' for p in o.get('layout',[]))]

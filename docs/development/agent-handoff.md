@@ -1,5 +1,7 @@
 ## 發布登記
 
+- 九年級自己組卷的八年級複習共用圖表與同題排除。11 題的 12 張圖表移回題幹，同章重複保留其中一題，跨課同題維持各自教材連結。切換後八上 8,571 筆、八下 8,185 筆，驗收與實際啟用情形見[PR #771 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/771#issuecomment-7871508948)。
+
 - 九年級[八下公民增補](quiz-g9-review8b.md)採康軒第四冊，第二、五、六課共補 16 題，逐題驗收及實際啟用題數見[PR #770 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/770#issuecomment-7871355449)。沿用現行網站，不改資料庫函式。
 
 - 九年級自己組卷的八上、八下圖版修正。依原始 Word 裁切座標另建 41 題，涵蓋 14 個單元，保留原版本及既有作答。八上英語另有 1 題原稿選項重複，停用待查。資料發布進度、實際可選題數與驗收見[PR #769 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/769#issuecomment-7871123550)。
