@@ -1,6 +1,6 @@
 import {grade3MathUnits} from './quiz-paper-display.mjs';
 import {difficultyModes,difficultyTarget,difficultyAdjustment} from './quiz-difficulty.mjs';
-import {isReview8bCourse,unitPracticeScope,matchesPracticeScope} from './quiz-practice-scope.mjs';
+import {review8Scope,practiceScopeBadge,unitPracticeScope,matchesPracticeScope} from './quiz-practice-scope.mjs';
 const make=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
 export function localPoolContext(){
  if(!['localhost','127.0.0.1'].includes(location.hostname)||document.querySelector('meta[name="quiz-pool-local"]')?.content!=='1'||new URLSearchParams(location.search).get('local')!=='1')return null;
@@ -13,7 +13,7 @@ export function initComposer({request,context}){
  panel.id='quiz-composer';panel.className='panel';panel.hidden=true;
  panel.innerHTML='<div id="compose-settings"><h2 tabindex="-1">自己選範圍練習</h2><p>選想複習的單元，組好就會儲存。</p><form id="compose-form"><label>科目 <select id="compose-course"></select></label><fieldset id="compose-units"><legend>選擇單元（可複選）</legend></fieldset><div class="compose-options"><label>題數 <select id="compose-count"><option value="5">5題</option><option value="10" selected>10題</option><option value="15">15題</option><option value="20">20題</option></select></label><label>試卷難度 <select id="compose-difficulty"></select></label></div><fieldset class="compose-naming"><legend>挑個喜歡的卷名（也可以交給系統）</legend><div class="compose-options"><label>主題 <select id="compose-work"><option value="">系統隨機</option></select></label><label>角色 <select id="compose-character" disabled><option value="">系統隨機</option></select></label></div><p>不選就隨機命名；選主題後，可以再挑角色。儲存後卷名固定。</p></fieldset><details class="compose-rules"><summary>題目配比與葉片規則</summary><p id="compose-mix"></p><p>完成實際10題以上、正確率達60%，可為努力樹增加1片葉子。5題自組卷與延伸練習合計，每10道不同題長1片延伸葉，答錯也算，同題同學期不重複計；原有10題以上達標葉的規則不變。</p></details><button type="submit">組卷並儲存</button></form></div><p id="compose-status" role="status" aria-live="polite"></p><div id="compose-result"></div>';
  library.prepend(shell);shell.after(panel);
- if(document.body.dataset.grade==='9')panel.querySelector('#compose-settings > p').textContent='依歷年段考範圍與對應書商單元整理，供複習參考。';
+ const grade9Intro=document.body.dataset.grade==='9'?panel.querySelector('#compose-settings > p'):null;
  const el=id=>panel.querySelector('#'+id),form=el('compose-form'),courseSelect=el('compose-course'),difficulty=el('compose-difficulty'),work=el('compose-work'),character=el('compose-character'),status=el('compose-status'),result=el('compose-result'),settings=el('compose-settings');
  for(const [value,m] of Object.entries(difficultyModes))difficulty.append(new Option(m.label,value,value==='medium',value==='medium'));
  let generation=0,busy=false,pending=null,courses=[],people=[],expanded=false,available=false,loading=false,studentEnabled=false,catalogLoaded=false,catalogPromise=null;
@@ -22,14 +22,17 @@ export function initComposer({request,context}){
  toggle.addEventListener('click',async()=>{if(!studentEnabled||busy)return;if(!expanded&&!await ensureCatalog())return;expanded=!expanded;sync();if(expanded)(settings.hidden?status:settings.querySelector('h2')).focus();else toggle.focus();});status.tabIndex=-1;
  function fillUnits(keep=false){
   const old=courseSelect.value,eligible=courses.filter(c=>(c.units||[]).some(u=>matchesPracticeScope(unitPracticeScope(c,u),practiceScope)));
-  courseSelect.replaceChildren(...eligible.map(c=>new Option(c.subject+(isReview8bCourse(c)?'・八下複習':/^115-1-g9-publisher-third-/.test(c.id)?'・三段書商':/^115-1-g9-third-/.test(c.id)?'・三段考古選練':''),c.id)));
+  courseSelect.replaceChildren(...eligible.map(c=>new Option(c.subject+(review8Scope(c)?'・'+practiceScopeBadge(review8Scope(c),{grade:9}):/^115-1-g9-publisher-third-/.test(c.id)?'・三段書商':/^115-1-g9-third-/.test(c.id)?'・三段考古選練':''),c.id)));
   if(eligible.some(c=>c.id===old))courseSelect.value=old;
   const selected=keep&&old===courseSelect.value?new Set([...el('compose-units').querySelectorAll('input:checked')].map(n=>n.value)):new Set(),c=courses.find(c=>c.id===courseSelect.value),box=el('compose-units');
+  if(grade9Intro)grade9Intro.textContent=c&&review8Scope(c)
+   ?'選擇想複習的章節。單一章節題數較少時，可以多選幾章一起練習。'
+   :'依歷年段考範圍與對應書商單元整理，供複習參考。';
   box.replaceChildren(make('legend','選擇單元（可複選）'));let count=0;
-  for(const u of c?.units||[]){if(!matchesPracticeScope(unitPracticeScope(c,u),practiceScope))continue;const label=make('label'),input=make('input'),title=u.title||grade3MathUnits[u.id-1]||'單元';input.type='checkbox';input.value=u.id;input.checked=selected.has(String(u.id));label.append(input,make('span',`${isReview8bCourse(c)||/^115-1-g9-publisher-third-/.test(c.id)?title:u.id+'. '+title}（${u.count}題）`));box.append(label);count++;}
+  for(const u of c?.units||[]){if(!matchesPracticeScope(unitPracticeScope(c,u),practiceScope))continue;const label=make('label'),input=make('input'),title=u.title||grade3MathUnits[u.id-1]||'單元';input.type='checkbox';input.value=u.id;input.checked=selected.has(String(u.id));label.append(input,make('span',`${review8Scope(c)||/^115-1-g9-publisher-third-/.test(c.id)?title:u.id+'. '+title}（${u.count}題）`));box.append(label);count++;}
   if(!count)box.append(make('p','這個科目在所選範圍尚無已核定單元；可切換「全部」自行選擇。'));
  }
- function setPracticeScope(value){if(busy)return false;practiceScope=['before','after','third','review8b','all'].includes(value)?value:'after';pending=null;fillUnits(true);result.replaceChildren();settings.hidden=false;status.textContent='';return true;}
+ function setPracticeScope(value){if(busy)return false;practiceScope=['before','after','third','review8b','review8a','all'].includes(value)?value:'after';pending=null;fillUnits(true);result.replaceChildren();settings.hidden=false;status.textContent='';return true;}
  function fillCharacters(keep=false){const old=keep?character.value:'';character.replaceChildren(new Option('系統隨機',''),...people.filter(p=>p.work===work.value).map(p=>new Option(p.character,p.id)));if([...character.options].some(o=>o.value===old))character.value=old;character.disabled=!work.value||busy;}
  courseSelect.addEventListener('change',()=>fillUnits());work.addEventListener('change',()=>fillCharacters());
  const updateMix=()=>{const n=Number(el('compose-count').value),m=difficultyModes[difficulty.value],d=difficultyTarget(difficulty.value,n);el('compose-mix').textContent=`${m.label}；${n}題以${d.easy}題易、${d.medium}題中、${d.hard}題難為目標。${m.rule}組卷後顯示實際配比。`;};
