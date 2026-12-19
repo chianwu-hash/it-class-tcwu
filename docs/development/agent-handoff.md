@@ -1,5 +1,7 @@
 ## 發布登記
 
+- 九年級自己組卷八年級翰林數學新增 215 題，八上 134 題、八下 81 題。詳見[PR #773 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/773#issuecomment-7871808910)。
+
 - 九年級自己組卷八上、八下複習從原書商待盲解清單增補 109 題，共 12 單元。上線後八上 8,591 筆、八下 8,274 筆。實際啟用及清理進度見[PR #772 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/772#issuecomment-7871665778)。
 
 - 九年級自己組卷的八年級複習共用圖表與同題排除。11 題的 12 張圖表移回題幹，同章重複保留其中一題，跨課同題維持各自教材連結。切換後八上 8,571 筆、八下 8,185 筆，驗收與實際啟用情形見[PR #771 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/771#issuecomment-7871508948)。
