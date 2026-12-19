@@ -1,5 +1,7 @@
 ## 發布登記
 
+- 九年級自己組卷兩冊共增補翰林自然、數學 75 題，核對表格 31 個、儲存格 437 個及算式與符號 409 處。未改網站、資料庫函式或權限。詳見[PR #792 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/792#issuecomment-7876292175)。
+
 - 九年級自己組卷新增兩冊翰林圖題 203 題，共 1,150 個圖位，涵蓋 18 個單元，合計 21,551 筆。詳見[PR #791 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/791#issuecomment-7875792113)。
 
 - 九年級自己組卷增補兩冊翰林圖題 153 題，含 486 個圖位、473 個不同檔案，合計 21,348 筆。詳見[PR #790 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/790#issuecomment-7875451934)。
