@@ -6,6 +6,16 @@ from quiz_chinese_fonts import convert_zhuyin_tree
 from quiz_fractions import visible_fraction
 from lxml import etree as E
 ns={'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main','a':'http://schemas.openxmlformats.org/drawingml/2006/main','r':'http://schemas.openxmlformats.org/officeDocument/2006/relationships','v':'urn:schemas-microsoft-com:vml','wp':'http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing'}
+
+def has_vml_crop(node):
+ # Word VML stores signed crop fractions on v:imagedata, including negative padding.
+ for image in node.xpath('.//v:imagedata',namespaces=ns):
+  for edge in ('cropleft','cropright','croptop','cropbottom'):
+   value=image.get(edge)
+   if value is not None and not re.fullmatch(r'[+-]?0+(?:[.]0+)?(?:f|%)?',value.strip()):
+    return True
+ return False
+
 class Native:
  def __init__(self,file,base,transform_fonts=True):
   self.z=zipfile.ZipFile(file);self.base=pathlib.Path(base);self.root=E.fromstring(self.z.read('word/document.xml'));self.media=[];self.flags=[];self.formula_audit=[]
@@ -45,6 +55,7 @@ class Native:
     elif tag in ['drawing','object','pict']:
      refs=n.xpath('.//a:blip/@r:embed|.//v:imagedata/@r:id',namespaces=ns)
      if len(refs)!=1:raise ValueError('ambiguous image reference')
+     if has_vml_crop(n):raise ValueError('cropped VML original requires verification')
      member=self.rels[refs[0]];raw=self.z.read(member);sha=hashlib.sha256(raw).hexdigest();ext=pathlib.PurePosixPath(member).suffix.lower();original=sha+ext;web=sha+'.png' if ext in ['.emf','.wmf'] else original
      (self.base/'original-images'/original).write_bytes(raw)
      if ext not in ['.emf','.wmf']:(self.base/'web-images'/web).write_bytes(raw)
@@ -119,4 +130,9 @@ def split_options(c):
    if start<len(r['text']):runs.append({'type':'text','text':r['text'][start:]})
   flush()
  if found not in [[1,2],[1,2,3],[1,2,3,4]]:raise ValueError('choice markers '+str(found))
- return [compact(v,c['media']) for v in layouts[:len(found)+1]]
+ parts=[compact(v,c['media']) for v in layouts[:len(found)+1]]
+ # A final separator space may remain in a Word run. Compare what the student sees.
+ plain=[o['text'].strip() for o in parts[1:] if not o['media'] and o['text'].strip() and
+        all(p['type']=='paragraph' for p in o.get('layout',[]))]
+ if len(set(plain))!=len(plain):raise ValueError('duplicate plain choice text')
+ return parts
