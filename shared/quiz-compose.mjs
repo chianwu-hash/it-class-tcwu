@@ -1,6 +1,6 @@
 import {grade3MathUnits} from './quiz-paper-display.mjs';
 import {difficultyModes,difficultyTarget,difficultyAdjustment} from './quiz-difficulty.mjs';
-import {unitPracticeScope,matchesPracticeScope} from './quiz-practice-scope.mjs';
+import {isReview8bCourse,unitPracticeScope,matchesPracticeScope} from './quiz-practice-scope.mjs';
 const make=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
 export function localPoolContext(){
  if(!['localhost','127.0.0.1'].includes(location.hostname)||document.querySelector('meta[name="quiz-pool-local"]')?.content!=='1'||new URLSearchParams(location.search).get('local')!=='1')return null;
@@ -22,14 +22,14 @@ export function initComposer({request,context}){
  toggle.addEventListener('click',async()=>{if(!studentEnabled||busy)return;if(!expanded&&!await ensureCatalog())return;expanded=!expanded;sync();if(expanded)(settings.hidden?status:settings.querySelector('h2')).focus();else toggle.focus();});status.tabIndex=-1;
  function fillUnits(keep=false){
   const old=courseSelect.value,eligible=courses.filter(c=>(c.units||[]).some(u=>matchesPracticeScope(unitPracticeScope(c,u),practiceScope)));
-  courseSelect.replaceChildren(...eligible.map(c=>new Option(c.subject+(/^115-1-g9-publisher-third-/.test(c.id)?'・三段書商':/^115-1-g9-third-/.test(c.id)?'・三段考古選練':''),c.id)));
+  courseSelect.replaceChildren(...eligible.map(c=>new Option(c.subject+(isReview8bCourse(c)?'・八下複習':/^115-1-g9-publisher-third-/.test(c.id)?'・三段書商':/^115-1-g9-third-/.test(c.id)?'・三段考古選練':''),c.id)));
   if(eligible.some(c=>c.id===old))courseSelect.value=old;
   const selected=keep&&old===courseSelect.value?new Set([...el('compose-units').querySelectorAll('input:checked')].map(n=>n.value)):new Set(),c=courses.find(c=>c.id===courseSelect.value),box=el('compose-units');
   box.replaceChildren(make('legend','選擇單元（可複選）'));let count=0;
-  for(const u of c?.units||[]){if(!matchesPracticeScope(unitPracticeScope(c,u),practiceScope))continue;const label=make('label'),input=make('input'),title=u.title||grade3MathUnits[u.id-1]||'單元';input.type='checkbox';input.value=u.id;input.checked=selected.has(String(u.id));label.append(input,make('span',`${/^115-1-g9-publisher-third-/.test(c.id)?title:u.id+'. '+title}（${u.count}題）`));box.append(label);count++;}
+  for(const u of c?.units||[]){if(!matchesPracticeScope(unitPracticeScope(c,u),practiceScope))continue;const label=make('label'),input=make('input'),title=u.title||grade3MathUnits[u.id-1]||'單元';input.type='checkbox';input.value=u.id;input.checked=selected.has(String(u.id));label.append(input,make('span',`${isReview8bCourse(c)||/^115-1-g9-publisher-third-/.test(c.id)?title:u.id+'. '+title}（${u.count}題）`));box.append(label);count++;}
   if(!count)box.append(make('p','這個科目在所選範圍尚無已核定單元；可切換「全部」自行選擇。'));
  }
- function setPracticeScope(value){if(busy)return false;practiceScope=['before','after','third','all'].includes(value)?value:'after';pending=null;fillUnits(true);result.replaceChildren();settings.hidden=false;status.textContent='';return true;}
+ function setPracticeScope(value){if(busy)return false;practiceScope=['before','after','third','review8b','all'].includes(value)?value:'after';pending=null;fillUnits(true);result.replaceChildren();settings.hidden=false;status.textContent='';return true;}
  function fillCharacters(keep=false){const old=keep?character.value:'';character.replaceChildren(new Option('系統隨機',''),...people.filter(p=>p.work===work.value).map(p=>new Option(p.character,p.id)));if([...character.options].some(o=>o.value===old))character.value=old;character.disabled=!work.value||busy;}
  courseSelect.addEventListener('change',()=>fillUnits());work.addEventListener('change',()=>fillCharacters());
  const updateMix=()=>{const n=Number(el('compose-count').value),m=difficultyModes[difficulty.value],d=difficultyTarget(difficulty.value,n);el('compose-mix').textContent=`${m.label}；${n}題以${d.easy}題易、${d.medium}題中、${d.hard}題難為目標。${m.rule}組卷後顯示實際配比。`;};
