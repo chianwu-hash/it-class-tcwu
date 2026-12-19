@@ -9,7 +9,7 @@ import { renderContent as renderQuizContent } from './quiz-render.mjs?v=20261029
 import { mergeQuizSnapshot } from './quiz-state.mjs';
 import {createQuestionReport,mountQuestionReport} from './quiz-question-reports.mjs';
 import {createQuizStudy,studySourceLabel} from './quiz-study.mjs';
-import {renderExplanation,review8bExplanationLayout} from './quiz-explanation-render.mjs';
+import {renderExplanation,review8ExplanationLayout,review8ChoiceHint} from './quiz-explanation-render.mjs';
 import {renderFieldsInputs,fieldsResponseError,fieldsResponseSummary,fieldsAnswerSummary,fieldsAreSingleChoice,fieldsPromptPresentation} from './quiz-fields.mjs';
 import {readingPresentation} from './quiz-reading-presentation.mjs';
 import {readingWorkbenchSupported} from './quiz-reading-workbench.mjs';
@@ -149,7 +149,7 @@ export function initServerQuiz({ selectors, server }) {
     const studentExplanation=study.explanation(q.id);
     const explanation=make('section',undefined,'quiz-explanation-copy');
     if(studentExplanation?.origin==='ai'){explanation.classList.add('quiz-explanation-ai');explanation.append(make('strong','AI 解析','quiz-explanation-caption'));}
-    const inline=review8bExplanationLayout(q,review.explanation,studentExplanation);
+    const inline=review8ExplanationLayout(q,review.explanation,studentExplanation);
     if(inline){
       renderContent(explanation,inline.content);
       explanation.append(make('p',inline.reading,'helper'));
@@ -234,6 +234,8 @@ export function initServerQuiz({ selectors, server }) {
     if(readingWorkbenchSupported(q,readingLayout)){}
     else if(readingLayout&&!readingLayout.standalone){const promptHost=make('section',undefined,'quiz-question-prompt');promptHost.tabIndex=0;promptHost.setAttribute('aria-label','閱讀文章與補充說明');promptHost.append(make('h4','閱讀文章'),make('p','文章可向下捲動；各小題與選項在作答區。','helper'));renderContent(promptHost,fieldsPromptPresentation(q));article.append(promptHost);}
     else renderContent(article, fieldsPromptPresentation(q,{showGroupingBoard:true}));
+    const choiceHint=review8ChoiceHint(q);
+    if(choiceHint)article.append(make('p',choiceHint,'helper'));
     const inputs = make('fieldset');
     // 鎖住作答控制項，保留已作答選項內圖片的燈箱操作。
     const choicesLocked = saved || Boolean(pending) || busy || state.status === 'closed';

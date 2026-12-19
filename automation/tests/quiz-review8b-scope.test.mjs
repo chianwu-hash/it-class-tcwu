@@ -27,22 +27,22 @@ test('七個原版科別以課程識別，組卷後仍屬八下，拒絕不符�
    assert.equal(paperPracticeScope({generated:true,catalog:{...catalog,...wrong}}),'unknown');
   }
  }
- for(const scope of ['before','after','third','mixed','unknown','cap','mock-2']){
+ for(const scope of ['before','after','third','mixed','unknown','review8a','cap','mock-2']){
   assert.ok(!matchesPracticeScope(scope,'review8b'));
   assert.ok(!matchesPracticeScope('review8b',scope));
  }
  assert.ok(matchesPracticeScope('review8b','all'));
 });
 
-import {review8bExplanationLayout} from '../../shared/quiz-explanation-render.mjs';
+import {review8ExplanationLayout} from '../../shared/quiz-explanation-render.mjs';
 
 test('八下原書商詳解保留算式中間的圖片，既有題與不同版本仍使用固定解析',()=>{
  const q={id:'g9rv4_'+'a'.repeat(40),type:'single'};
  const source={text:'面積＝',media:[{kind:'image'}],layout:[{type:'paragraph',runs:[{type:'text',text:'面積＝'},{type:'image',media_index:0}]}]};
  const reading='相關閱讀（依書商單元）｜三角形';
  const study={origin:'publisher',text:source.text+'\n'+reading};
- assert.deepEqual(review8bExplanationLayout(q,source,study),{content:source,reading});
+ assert.deepEqual(review8ExplanationLayout(q,source,study),{content:source,reading});
  for(const args of [[q,undefined,study],[q,source,null],[{...q,id:'prior'},source,study],[q,source,{...study,origin:'ai'}],[q,{...source,text:'舊解析'},study],[q,{...source,media:[]},study]]){
-  assert.equal(review8bExplanationLayout(...args),null);
+  assert.equal(review8ExplanationLayout(...args),null);
  }
 });

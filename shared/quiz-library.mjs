@@ -53,7 +53,7 @@ el('cloud-library').querySelector('.filters').before(tabs);
 const scopeBox=document.createElement('section');scopeBox.id='practice-scope';scopeBox.className='practice-scope';
 scopeBox.innerHTML='<h2>選擇複習範圍</h2><div class="practice-scope-options" role="group" aria-label="複習範圍"></div><p>之前的卷仍可複習，已開始的練習可以繼續完成。</p>';
 let pastScope='all';
-let review8bSelected=false;
+let reviewScope=null;
 const separatePastScope=()=>pageGrade===9&&activeView==='past';
 function showScopeButtons(){
  const group=scopeBox.querySelector('.practice-scope-options');
@@ -62,7 +62,7 @@ function showScopeButtons(){
  const options=practiceScopeOptions(pageGrade,{past:separate,papers:pastPapers,compose});
  const key=options.map(([value])=>value).join(',');
  if(separate&&!options.some(([value])=>value===pastScope))pastScope='all';
- const selected=separate?pastScope:compose&&review8bSelected?'review8b':practiceScope;
+ const selected=separate?pastScope:compose&&reviewScope?reviewScope:practiceScope;
  if(group.dataset.past===String(separate)&&group.dataset.options===key){
   for(const button of group.children)button.setAttribute('aria-pressed',String(button.dataset.scope===selected));
   return;
@@ -77,8 +77,8 @@ function showScopeButtons(){
    if(separate)pastScope=value;
    else{
     if(composer.setPracticeScope(value)===false)return;
-    review8bSelected=value==='review8b';
-    if(!review8bSelected)practiceScope=value;
+    reviewScope=['review8b','review8a'].includes(value)?value:null;
+    if(!reviewScope)practiceScope=value;
    }
    for(const other of group.children)other.setAttribute('aria-pressed',String(other===button));
    render();
@@ -110,7 +110,7 @@ function render() {
   const shown = papers.filter(p => p.catalog?.volume?.startsWith(String(pageGrade)) && (!subject || p.catalog?.subject === subject));
   const filtered=shown.filter(p=>{
     const scope=paperPracticeScope(p);
-    if(p.generated&&review8bSelected)return scope==='review8b';
+    if(p.generated&&reviewScope)return scope===reviewScope;
     return matchesPracticeScope(scope,practiceScope)||scope==='unknown';
   });
   const scopeEmpty='這個範圍目前沒有已開放的卷，可以切換其他範圍複習。';
@@ -264,7 +264,7 @@ function handleSession(session, {force=false}={}) {
   showLock(session?.user?'正在確認學生資格，請稍候…':'請使用名冊中的學生帳號登入後開始練習。');
   reloadAfter=false;focusPaperId=null;
   generation++; busy = false; papers = []; pastPapers=[];pastCatalogError=false;el('cloud-papers').replaceChildren(); el('cloud-status').textContent = '';
-  practiceScope=pageGrade===9?'third':'after';pastScope='all';review8bSelected=false;
+  practiceScope=pageGrade===9?'third':'after';pastScope='all';reviewScope=null;
   studentView=false;el('my-papers').replaceChildren();clearPastPapers();ownSection.hidden=true;ownSection.dataset.enabled='false';continueBox.hidden=true;continueBox.replaceChildren();activeView=same?activeView:viewFromHash();el('subject-filter').value='';applyView();
   wrongQuestions.reset();
   composer?.reset();

@@ -63,7 +63,7 @@ export function matchesPastScope(p, selected) {
 export function practiceScopeOptions(grade,{past=false,papers=[],compose=false}={}){
  if(Number(grade)===9)return [
   ['third','第3次段考'],['after','第2次段考'],['before','第1次段考'],
-  ...(compose && !past ? [['review8b','八下複習']] : []),
+  ...(compose && !past ? [['review8b','八下複習'],['review8a','八上複習']] : []),
   ...(past ? [...new Set(papers.filter(p=>p.grade===9).map(p=>mockExamScope(p.catalog || p)).filter(Boolean))]
    .sort().map(scope=>[scope, scope==='mock'?'模擬考（考次待核）':'第'+scope.slice(5)+'次模擬考']) : []),
   ...(past && papers.some(p=>p.grade===9 && (p.catalog||p).examType==='cap') ? [['cap','歷屆會考']] : []),
@@ -123,7 +123,7 @@ export function scopeRule(c={}){
 }
 // The roster stays in grade nine. Only the approved fourth-volume courses
 // belong to this filter, including when the catalog omits publisher details.
-const review8bCourses = new Map([
+const review8Subjects = new Map([
  ['hanlin-chinese',['翰林','國文']],
  ['hanlin-math',['翰林','數學']],
  ['hanlin-science',['翰林','自然']],
@@ -131,15 +131,16 @@ const review8bCourses = new Map([
  ['kang-history',['康軒','歷史']],
  ['kang-geography',['康軒','地理']],
  ['kang-civics',['康軒','公民']],
-].map(([key,value])=>['115-1-g9-review8b-'+key,value]));
-export function isReview8bCourse(c){
- const rule=review8bCourses.get(c.course_id||c.id);
+]);
+export function review8Scope(c){
+ const match=/^115-1-g9-(review8[ab])-(.+)$/.exec(c.course_id||c.id);
+ const rule=match&&review8Subjects.get(match[2]);
  return Boolean(rule && c.subject===rule[1] && (c.publisher===undefined||c.publisher===rule[0])
   && (c.grade===undefined||Number(c.grade)===9) && (c.school_year===undefined||String(c.school_year)==='115')
-  && c.volume==='9年級上學期');
+  && c.volume==='9年級上學期')?match[1]:null;
 }
 export function unitPracticeScope(course,unit){
- if(isReview8bCourse(course))return 'review8b';
+ const review=review8Scope(course);if(review)return review;
  if(explicit(unit.practice_scope))return unit.practice_scope;
  const rule=scopeRule(course)||reviewedCourseRule(course);if(!rule)return 'unknown';const n=Number(unit.id);
  return rule.third?.includes(n)?'third':rule.before.includes(n)?'before':rule.after.includes(n)?'after':'unknown';
@@ -159,7 +160,7 @@ export function paperPracticeScope(p,{past=false}={}){
  const c=p.catalog||p;
  if(past && Number(p.grade??c.grade)===9 && c.examType==='cap')return 'cap';
  if(past && Number(p.grade??c.grade)===9 && c.examType==='mock')return mockExamScope(c);
- if(!past && p.generated && Number(p.grade??c.grade??9)===9 && isReview8bCourse(c))return 'review8b';
+ if(!past && p.generated && Number(p.grade??c.grade??9)===9){const review=review8Scope(c);if(review)return review;}
  const marked=explicit(c.practice_scope);if(marked)return marked;
  if(past){
   const exam=Number(c.exam);
@@ -185,8 +186,9 @@ export function paperPracticeScope(p,{past=false}={}){
  if(parts.includes('unknown'))return 'unknown';
  return new Set(parts).size>1?'mixed':parts[0];
 }
-export const matchesPracticeScope=(classification,selected)=>selected==='all'||classification===selected||(classification==='mixed'&&selected!=='review8b');
+export const matchesPracticeScope=(classification,selected)=>selected==='all'||classification===selected||(classification==='mixed'&&selected!=='review8b'&&selected!=='review8a');
 export function practiceScopeBadge(classification,{past=false,grade=3,basis=null}={}){
+ if(!past && Number(grade)===9 && classification==='review8a')return '八上複習';
  if(!past && Number(grade)===9 && classification==='review8b')return '八下複習';
  if(past && Number(grade)===9 && classification==='cap')return '歷屆會考';
  if(past && Number(grade)===9 && /^mock-[1-4]$/.test(classification))return '第'+classification.slice(5)+'次模擬考';
