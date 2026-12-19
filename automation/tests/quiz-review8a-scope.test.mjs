@@ -59,7 +59,7 @@ test('複習題的「以上」依整組選項解讀，維持伺服端順序與�
   assert.equal(review8ChoiceHint({...q,id:'other'}),'');
   assert.equal(review8ChoiceHint({...q,type:'fields'}),'');
   assert.equal(review8ChoiceHint({...q,options:q.options.slice(0,3)}),'');
-  for(const word of ['以上皆會。','以上皆對','以上皆否。','以上皆不可能。','以上都有可能。']){
+  for(const word of ['以上皆相同。','以上皆會。','以上皆對','以上皆否。','以上皆不可能。','以上都有可能。']){
    q.options[0].content.text=word;
    assert.match(review8ChoiceHint(q),/其餘三個選項/);
   }
