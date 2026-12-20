@@ -1,5 +1,7 @@
 ## 發布登記
 
+- 九年級自己組卷增補七下公民 [2 單元、43 題](quiz-g9-review7.md)，沿用既有程式與權限。開放狀態及驗收見[公民增補收據](https://github.com/chianwu-hash/it-class-tcwu/pull/800#issuecomment-7878794444)。
+
 - 九年級自己組卷增補七上、七下數學 [9 單元、554 題](quiz-g9-review7.md)，沿用既有程式與權限。開放狀態及驗收見[數學增補收據](https://github.com/chianwu-hash/it-class-tcwu/pull/799#issuecomment-7878593061)。
 
 - 九年級自己組卷增補七上、七下國英 [42 單元、305 題](quiz-g9-review7.md)，沿用既有程式與權限。開放狀態及驗收見[國英增補收據](https://github.com/chianwu-hash/it-class-tcwu/pull/798#issuecomment-7878370873)。
