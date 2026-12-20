@@ -1,5 +1,7 @@
 ## 發布登記
 
+- 九年級自己組卷增補七上、七下國英 [42 單元、305 題](quiz-g9-review7.md)，沿用既有程式與權限。開放狀態及驗收見[國英增補收據](https://github.com/chianwu-hash/it-class-tcwu/pull/798#issuecomment-7878370873)。
+
 - 九年級七上複習首批五科 [52 單元、7,988 題](quiz-g9-review7.md)，南一自然第一冊 194 頁，沿用既有程式與權限。開放狀態及驗收見[七上正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/797#issuecomment-7878170041)。
 
 - 九年級七下複習首批五科 [51 單元、6,810 題](quiz-g9-review7.md)，南一自然第二冊 212 頁，沿用既有程式與權限。開放狀態及驗收見[七下正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/796#issuecomment-7878066240)。
