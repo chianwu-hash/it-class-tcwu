@@ -4359,6 +4359,59 @@ revoke all on function public.quiz_math_answer_normalize(text) from public, anon
 grant execute on function public.quiz_math_answer_normalize(text) to postgres;
 grant execute on function public.quiz_math_answer_normalize(text) to service_role;
 
+-- quiz_math_display(uuid,uuid,text[])  md5=c1e66382fa8595eb93f44fa2288bba8e
+CREATE OR REPLACE FUNCTION public.quiz_math_display(p_attempt uuid, p_room uuid, p_urls text[])
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO ''
+AS $function$
+declare
+  u text;
+  v jsonb;
+  original text;
+  result jsonb := '{}';
+begin
+  if auth.uid() is null or (p_attempt is null) = (p_room is null)
+      or coalesce(cardinality(p_urls),0) not between 1 and 24 then
+    raise exception 'media_unavailable';
+  end if;
+  foreach u in array p_urls loop
+    if u is null or length(u)>150 then raise exception 'media_unavailable'; end if;
+    if p_room is null then
+      if u !~ '^https://quiz-media\.invalid/[0-9a-f-]{36}/[a-f0-9]{64}$' then
+        raise exception 'media_unavailable';
+      end if;
+      original := u;
+    else
+      if u !~ '^https://partner-media\.invalid/[a-f0-9]{64}$' then
+        raise exception 'media_unavailable';
+      end if;
+      select m.source_url into original
+        from partner_pilot.rooms r join partner_pilot.media_map m on m.paper_id=r.paper
+        where r.id=p_room and m.hash=right(u,64);
+    end if;
+    select presentation into v from public.quiz_math_displays where url=original and enabled;
+    if v is null then continue; end if;
+    -- Ask the existing authorization functions, including reveal state and
+    -- room membership. Never return media descriptors or a source URL.
+    begin
+      if p_room is null then
+        if public.quiz_media_access(u,p_attempt)->>'url' is distinct from original then continue; end if;
+      else
+        if public.quiz_partner_pilot_media_descriptor(p_room,right(u,64))->>'url' is distinct from original then continue; end if;
+      end if;
+    exception when raise_exception then
+      continue;
+    end;
+    result := result || jsonb_build_object(u,v);
+  end loop;
+  return result;
+end $function$;
+revoke all on function public.quiz_math_display(uuid,uuid,text[]) from public, anon, authenticated, service_role;
+grant execute on function public.quiz_math_display(uuid,uuid,text[]) to postgres;
+grant execute on function public.quiz_math_display(uuid,uuid,text[]) to authenticated;
+
 -- quiz_media_access(text,uuid)  md5=fecfabfd996fcc9d8518c9fdcc272e58
 CREATE OR REPLACE FUNCTION public.quiz_media_access(p_url text, p_attempt uuid DEFAULT NULL::uuid)
  RETURNS jsonb

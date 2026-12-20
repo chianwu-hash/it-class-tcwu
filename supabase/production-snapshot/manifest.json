@@ -1,9 +1,9 @@
 {
  "project": "upxgyusodibaqcrocdzj",
- "exportedAt": "2026-12-19T10:18:46.820Z",
+ "exportedAt": "2026-12-20T03:47:31.165Z",
  "counts": {
-  "functions": 182,
-  "tables": 113,
+  "functions": 183,
+  "tables": 114,
   "policies": 21,
   "triggers": 22
  },
@@ -523,6 +523,11 @@
    "securityDefiner": false,
    "acl": "{postgres=X/postgres,service_role=X/postgres}"
   },
+  "quiz_math_display(uuid,uuid,text[])": {
+   "md5": "c1e66382fa8595eb93f44fa2288bba8e",
+   "securityDefiner": true,
+   "acl": "{postgres=X/postgres,authenticated=X/postgres}"
+  },
   "quiz_media_access(text,uuid)": {
    "md5": "fecfabfd996fcc9d8518c9fdcc272e58",
    "securityDefiner": true,
@@ -919,5 +924,5 @@
    "acl": "{postgres=X/postgres,service_role=X/postgres,anon=X/postgres,authenticated=X/postgres}"
   }
  },
- "fileSha256": "9e5f1e09d8c186eb4836cf9ae4b61b1d64757540ac46783e519f75d7ed72ec50"
+ "fileSha256": "9960fe66c455ee189fb42f8df483f8932fa2b4e2ed614543f8dfa89259278b9d"
 }

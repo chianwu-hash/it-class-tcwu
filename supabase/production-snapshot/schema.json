@@ -5320,6 +5320,58 @@
    "view_def": null
   },
   {
+   "acl": "{postgres=arwdDxtm/postgres}",
+   "columns": [
+    {
+     "default": null,
+     "generated": "",
+     "identity": "",
+     "name": "url",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "default": null,
+     "generated": "",
+     "identity": "",
+     "name": "presentation",
+     "not_null": true,
+     "type": "jsonb"
+    },
+    {
+     "default": "false",
+     "generated": "",
+     "identity": "",
+     "name": "enabled",
+     "not_null": true,
+     "type": "boolean"
+    }
+   ],
+   "constraints": [
+    {
+     "def": "PRIMARY KEY (url)",
+     "name": "quiz_math_displays_pkey"
+    },
+    {
+     "def": "CHECK (((jsonb_typeof(presentation) = 'object'::text) AND (presentation ? 'text'::text) AND (jsonb_typeof((presentation -> 'text'::text)) = 'string'::text) AND ((length((presentation ->> 'text'::text)) >= 1) AND (length((presentation ->> 'text'::text)) <= 6000)) AND ((presentation - ARRAY['text'::text, 'crops'::text, 'options'::text]) = '{}'::jsonb) AND (octet_length((presentation)::text) <= 32000)))",
+     "name": "quiz_math_displays_presentation_check"
+    },
+    {
+     "def": "FOREIGN KEY (url) REFERENCES quiz_media_assets(url)",
+     "name": "quiz_math_displays_url_fkey"
+    }
+   ],
+   "force_rls": false,
+   "indexes": [
+    "CREATE UNIQUE INDEX quiz_math_displays_pkey ON public.quiz_math_displays USING btree (url)"
+   ],
+   "kind": "r",
+   "name": "quiz_math_displays",
+   "rls": true,
+   "schema": "public",
+   "view_def": null
+  },
+  {
    "acl": "{postgres=arwdDxtm/postgres,service_role=arwdDxtm/postgres}",
    "columns": [
     {
