@@ -1,5 +1,7 @@
 ## 發布登記
 
+- 九年級自己組卷八年級數學公式改版。八上 826 題、八下 980 題採新版替換，題數及歷史卷維持原狀。只更新題庫資料與離線工具。進度與讀回見[PR #794 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/794#issuecomment-7877519671)。
+
 - 九年級自己組卷八下及八上原版五科共新增 93 題，同章同題 14 組各保留一題，八下共 10,658 筆，八上共 11,047 筆。兩冊 108 單元，沿用原程式、權限及教材，保留既有成績。詳見[PR #793 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/793#issuecomment-7876510758)。
 
 - 九年級自己組卷兩冊共增補翰林自然、數學 75 題，核對表格 31 個、儲存格 437 個及算式與符號 409 處。未改網站、資料庫函式或權限。詳見[PR #792 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/792#issuecomment-7876292175)。
