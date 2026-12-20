@@ -1,5 +1,7 @@
 ## 發布登記
 
+- 九年級七上複習首批五科 [52 單元、7,988 題](quiz-g9-review7.md)，南一自然第一冊 194 頁，沿用既有程式與權限。開放狀態及驗收見[七上正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/797#issuecomment-7878170041)。
+
 - 九年級七下複習首批五科 [51 單元、6,810 題](quiz-g9-review7.md)，南一自然第二冊 212 頁，沿用既有程式與權限。開放狀態及驗收見[七下正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/796#issuecomment-7878066240)。
 
 - codex-g7-1220 已從 main 更新九年級自己組卷的[七下及七上複習](quiz-g9-review7.md)與八年級數學公式版解析。僅在正式目錄已有題目時列出七年級按鈕。程式發布結果見[PR #795 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/795#issuecomment-7877662948)。
