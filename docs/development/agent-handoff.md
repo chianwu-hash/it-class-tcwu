@@ -1,6 +1,6 @@
 ## 發布登記
 
-- 發布中。codex-g7-1220 從 main 更新九年級自己組卷的[七下及七上複習](quiz-g9-review7.md)與八年級數學公式版解析。僅在正式目錄已有題目時列出七年級按鈕。程式發布結果見七年級固定收據。
+- 發布中。codex-g7-1220 從 main 更新九年級自己組卷的[七下及七上複習](quiz-g9-review7.md)與八年級數學公式版解析。僅在正式目錄已有題目時列出七年級按鈕。程式發布結果見[PR #795 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/795#issuecomment-7877662948)。
 
 - 九年級自己組卷八年級數學公式改版。八上 826 題、八下 980 題採新版替換，題數及歷史卷維持原狀。只更新題庫資料與離線工具。進度與讀回見[PR #794 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/794#issuecomment-7877519671)。
 
