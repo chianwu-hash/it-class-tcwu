@@ -16,7 +16,8 @@ export function initPastExam({selectors,server}){
  async function rpc(action,data={}){if(!transport)throw Error('請先登入。');try{return await transport('/rest/v1/rpc/quiz_past_action',{p_action:action,p_data:{paper_id:server.paperId,...data}});}catch(e){if(e.code==='invalid_response'||e.message==='invalid_response')e.code='invalid_response';e.message=messages[e.code]||messages[e.message]||'資料尚未確認，請更新或用同一份答案重試。';throw e;}}
  const clear=()=>{stopPastFlowerCelebration();generation++;scope?.dispose();scope=null;ui?.clear();ui=null;state=null;viewed.clear();document.getElementById('lightbox-close')?.click();root.replaceChildren();content.hidden=true;lock.hidden=false;};
  const onView=gid=>{if(!state||viewed.has(gid))return;const token=generation;const promise=rpc('view',{attempt_id:state.attemptId,group_id:gid}).catch(e=>{if(token===generation){viewed.delete(gid);root.querySelector('#status').textContent=e.message;}});viewed.set(gid,promise);};
- const updateScope=()=>{scope?.dispose();const token=generation,aid=state.attemptId;scope=createMediaScope({context:{user:user.user.id,attempt:aid},valid:()=>generation===token&&state?.attemptId===aid,read:async url=>transport('/functions/v1/quiz-media',{action:'read',url,attempt_id:aid})});const current=attemptMathLookup(scope,transport,aid);configureQuizMedia(url=>current.resolve(url));};
+ const updateScope=()=>{scope?.dispose();const token=generation,aid=state.attemptId;scope=createMediaScope({context:{user:user.user.id,attempt:aid},valid:()=>generation===token&&state?.attemptId===aid,read:async url=>transport('/functions/v1/quiz-media',{action:'read',url,attempt_id:aid})});scope.science = state.title?.includes('自然');
+ const current=attemptMathLookup(scope,transport,aid);configureQuizMedia(url=>current.resolve(url));};
  const request=async(route,packet)=>{
   const token=generation;let next;
   if(route==='/api/draft'){

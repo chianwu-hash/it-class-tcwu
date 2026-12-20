@@ -2,7 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {PGlite, studentId} from '../lib/quiz-local-db.mjs';
-import {createMathLookup,attemptMathLookup} from '../../shared/quiz-math-display.mjs';
+import {createMathLookup,attemptMathLookup,appendQuizText} from '../../shared/quiz-math-display.mjs';
 
 const img = n => ({kind:'image',alt:'書商原圖',url:'https://quiz-media.invalid/'+studentId(8)+'/'+String(n).padStart(64,'0')});
 const source = img(1).url, alias = 'https://partner-media.invalid/'+'f'.repeat(64);
@@ -73,4 +73,21 @@ test('私有對照只在同一原圖已授權時讀取，未啟用、匿名、�
     await assert.rejects(run(attempt,null,Array(25).fill(source)),/media_unavailable/);
     await assert.rejects(run(attempt,null,[alias]),/media_unavailable/);
   } finally { await db.close(); }
+});
+
+test('自然科文字保留原始字串，只在九年級自然題目加下標', t => {
+  const location=globalThis.location, doc=globalThis.document;
+  t.after(()=>{
+    if (location === undefined) delete globalThis.location; else globalThis.location=location;
+    if (doc === undefined) delete globalThis.document; else globalThis.document=doc;
+  });
+  globalThis.document={createTextNode:textContent=>({textContent}),createElement:tag=>({tag})};
+  const source='2 CO2、H2O、C6H12O6、MnO2、NH4⁺、F2、O₂、PM2.5、A4、A18、H1N1、FGFR3、pH3、https://example.org/A1';
+  for (const [grade,science,expected] of [[9,true,['2','2','6','12','6','2','4','2']],[9,false,[]],[6,true,[]]]) {
+    globalThis.location={pathname:'/grade'+grade+'/115-1/quiz.html'};
+    const nodes=[];
+    appendQuizText({append:(...items)=>nodes.push(...items)},source,{science});
+    assert.equal(nodes.map(n=>n.textContent).join(''),source);
+    assert.deepEqual(nodes.filter(n=>n.tag==='sub').map(n=>n.textContent),expected);
+  }
 });

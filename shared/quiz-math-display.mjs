@@ -22,7 +22,7 @@ export function createMathLookup(read, active) {
   }
   return media => {
     if (!active() || media?.kind !== 'image' || media.viewBox ||
-        !/^(圖片|書商原圖|原卷圖形或證明資料|數學參考公式|.{1,32}（第 \d+ 頁）)$/.test(media.alt)) return null;
+        !/^(圖片|書商原圖|原卷圖表|原卷圖形或證明資料|數學參考公式|.{1,32}（第 \d+ 頁）)$/.test(media.alt)) return null;
     const url = media.url;
     if (!/^https:\/\/(?:quiz-media\.invalid\/[a-f0-9-]{36}|partner-media\.invalid)\/[a-f0-9]{64}$/.test(url)) return null;
     if (!cache.has(url)) {
@@ -103,4 +103,27 @@ export async function showMath({lookup, figure, element, scope, render, resolve}
   }
   figure.replaceWith(node);
   return true;
+}
+
+// Only the science paper's plain text reaches this allowlist. Keep the
+// underlying text, including the digits, intact for selection and copying.
+export function appendQuizText(box, text, scope) {
+  if (!scope?.science || !globalThis.location?.pathname?.startsWith('/grade9/')) {
+    box.append(document.createTextNode(text));
+    return;
+  }
+  // No generic letter+digit rule. Gene names, A4, PM2.5, pH, plate numbers,
+  // URLs and handwritten answers must not be interpreted as chemistry.
+  const tokens = /(?<![A-Za-z0-9_./=])(?:C6H(?:12O6|₁₂O₆)|CO2|CH4|H2O|MnO2|NH4(?=⁺)|NO2|O[23]|N2|[XLRVAMIF][12]|[RVAIM]3|[VM]4|F[57])(?![A-Za-z0-9_/])/g;
+  let start = 0;
+  for (const match of text.matchAll(tokens)) {
+    for (const digits of match[0].matchAll(/\d+/g)) {
+      const pos = match.index + digits.index;
+      const sub = document.createElement('sub');
+      sub.textContent = digits[0];
+      box.append(document.createTextNode(text.slice(start,pos)),sub);
+      start = pos + digits[0].length;
+    }
+  }
+  box.append(document.createTextNode(text.slice(start)));
 }
