@@ -9,7 +9,7 @@ import {difficultyAdjustment} from './quiz-difficulty.mjs';
 import {createPastCatalogReader,pastPaperDisplays} from './quiz-past-catalog.mjs?v=20261128-catalog-titles';
 import { onTestIdentityChange } from './test-identity-state.mjs?v=20261030-identity-sync';
 import {workshopCourse} from './quiz-workshop-config.mjs';
-import {matchesPastScope,practiceScopeOptions,paperPracticeScope,paperPracticeScopeBasis,matchesPracticeScope,practiceScopeBadge} from './quiz-practice-scope.mjs';
+import {isReviewScope,matchesPastScope,practiceScopeOptions,paperPracticeScope,paperPracticeScopeBasis,matchesPracticeScope,practiceScopeBadge} from './quiz-practice-scope.mjs';
 import {initLibraryHome,groupLibraryCards} from './quiz-library-home.mjs';
 import {subjectMark,decorateSubjectCards} from './quiz-subject-visual.mjs';
 
@@ -59,7 +59,8 @@ function showScopeButtons(){
  const group=scopeBox.querySelector('.practice-scope-options');
  const separate=separatePastScope();
  const compose=activeView==='mine';
- const options=practiceScopeOptions(pageGrade,{past:separate,papers:pastPapers,compose});
+ const options=practiceScopeOptions(pageGrade,{past:separate,papers:pastPapers,compose})
+  .filter(([value])=>!value.startsWith('review7')||composer.hasReview(value));
  const key=options.map(([value])=>value).join(',');
  if(separate&&!options.some(([value])=>value===pastScope))pastScope='all';
  const selected=separate?pastScope:compose&&reviewScope?reviewScope:practiceScope;
@@ -77,7 +78,7 @@ function showScopeButtons(){
    if(separate)pastScope=value;
    else{
     if(composer.setPracticeScope(value)===false)return;
-    reviewScope=['review8b','review8a'].includes(value)?value:null;
+    reviewScope=isReviewScope(value)?value:null;
     if(!reviewScope)practiceScope=value;
    }
    for(const other of group.children)other.setAttribute('aria-pressed',String(other===button));
@@ -90,7 +91,9 @@ showScopeButtons();
 tabs.before(scopeBox);composer.setPracticeScope(practiceScope);
 const continueBox=document.createElement('section');continueBox.id='continue-practice';continueBox.className='continue-practice';continueBox.hidden=true;el('compose-entry').before(continueBox);
 const home=initLibraryHome({tabs,scopeBox,ownSection,continueBox});
-function applyView(){showScopeButtons();ownSection.hidden=activeView!=='mine'||!studentView;presetSection.hidden=activeView!=='preset';pastSection.hidden=activeView!=='past'||!studentView;el('wrong-panel').hidden=activeView==='wrong'?false:true;scopeBox.hidden=activeView==='wrong';el('cloud-library').querySelector('.filters').hidden=activeView==='wrong';el('cloud-status').hidden=activeView==='wrong';for(const b of tabs.children){const selected=b.dataset.view===activeView;b.setAttribute('aria-selected',String(selected));b.tabIndex=selected?0:-1;}}
+function applyView(){
+ if(activeView==='mine'&&studentView&&Number(pageGrade)===9)composer.ensureCatalog().then(showScopeButtons);
+ showScopeButtons();ownSection.hidden=activeView!=='mine'||!studentView;presetSection.hidden=activeView!=='preset';pastSection.hidden=activeView!=='past'||!studentView;el('wrong-panel').hidden=activeView==='wrong'?false:true;scopeBox.hidden=activeView==='wrong';el('cloud-library').querySelector('.filters').hidden=activeView==='wrong';el('cloud-status').hidden=activeView==='wrong';for(const b of tabs.children){const selected=b.dataset.view===activeView;b.setAttribute('aria-selected',String(selected));b.tabIndex=selected?0:-1;}}
 function showView(view){activeView=views.some(v=>v[0]===view)?view:'preset';history.replaceState(null,'',location.pathname+location.search+(activeView==='wrong'?'#wrong':activeView==='mine'?'#mine':activeView==='past'?'#past-exams':''));applyView();wrongQuestions.activate(activeView==='wrong');}
 function focusOwnPaper(){if(activeView!=='mine'||!focusPaperId)return;const card=[...el('my-papers').querySelectorAll('[data-session-id]')].find(n=>n.dataset.sessionId===focusPaperId);if(card){const folder=card.closest('details');if(folder)folder.open=true;card.querySelector('.paper-start').focus();focusPaperId=null;}}
 document.addEventListener('quiz-show-own',e=>{el('subject-filter').value='';showView('mine');scopeBox.querySelector('[data-scope="all"]').click();render();focusPaperId=e.detail.sessionId;el('my-papers-title').focus();focusOwnPaper();el('cloud-status').textContent='已切到全部範圍與全部科目，方便找到剛儲存的自組卷。';});
@@ -236,8 +239,8 @@ async function load({refreshComposer=true,refreshWrong=true}={}) {
     if(!localContext)provideNavIdentity({userId:currentSession.user.id,email:currentSession.user.email,row:data.identity});
     studentView=data.role==='student';
     el('cloud-identity').textContent = localContext ? `本機合成學生 ${localContext.student}｜進度存於本機測試資料庫，尚未同步雲端` : data.role === 'teacher' ? '教師試答｜可切換年級檢視' : '學生練習｜進度已從雲端讀取';
+    if(refreshComposer)composer?.ready({student:studentView});
     render();
-    if(refreshComposer)await composer?.ready({student:data.role==='student'});
     // Saving a paper updates the cards, while the current wrong-answer explanation stays open.
     if(refreshWrong){wrongQuestions.ready();if(activeView==='wrong')wrongQuestions.activate(true);}
   } catch (e) { if (token === generation) {studentView=false;papers=[];composer.reset();wrongQuestions.reset();el('cloud-papers').replaceChildren();el('my-papers').replaceChildren();clearPastPapers();continueBox.replaceChildren();continueBox.hidden=true;el('cloud-identity').textContent='尚未取得學生使用資格';showLock(['student_required','roster_required','login_required','server_busy'].includes(e.code)?e.message:'暫時無法確認學生資格，請稍後重新整理。');} }

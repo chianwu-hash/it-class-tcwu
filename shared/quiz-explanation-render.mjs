@@ -51,17 +51,21 @@ export function renderExplanation(container,text,question){
  return box;
 }
 
-// 八年級原書商的公式與圖表依版面逐行排列。只採用與固定解析相同的已揭答內容。
+// 複習版只使用揭答後與固定解析相同的原文。已轉成公式的版本不再猜測數字邊界。
+const typesetReview = id=>/^g9(?:fx|rv[12])_[a-f0-9]{40}$/.test(id);
+const originalReview = id=>/^g9rv[34]_[a-f0-9]{40}$/.test(id);
 // The server shuffles options. Preserve the publisher's words and every option ID.
 export function review8ChoiceHint(question){
- if(question?.type!=='single'||!/^g9rv[34]_[a-f0-9]{40}$/.test(question.id)||question.options?.length!==4)return '';
+ if(question?.type!=='single'||!(originalReview(question.id)||typesetReview(question.id))||question.options?.length!==4)return '';
  const matches=question.options.filter(o=>/^以上(?:皆|都|全)(?:是|非|否|對|會|有可能|可|正確|可以|不對|不正確|錯誤|不可能|不影響|相同)[。！.]?$/u.test(o.content?.text?.trim()));
  return matches.length===1?'選項順序會變動。選項中的「以上」指其餘三個選項。':'';
 }
 
 export function review8ExplanationLayout(question,source,study){
- if(question?.type!=='single'||!/^g9rv[34]_[a-f0-9]{40}$/.test(question.id)||study?.origin!=='publisher')return null;
- if(!source?.layout?.length||!source.media?.length||typeof study.text!=='string')return null;
+ if(question?.type!=='single'||typeof source?.text!=='string'||typeof study?.text!=='string')return null;
+ if(typesetReview(question.id)){
+  if(!['publisher','ai'].includes(study.origin)||!source.text.trim())return null;
+ }else if(!originalReview(question.id)||study.origin!=='publisher'||!source.layout?.length||!source.media?.length)return null;
  const original=source.text?.trim()||'請參閱書商圖解。';
  const suffix=study.text.slice(original.length);
  if(!study.text.startsWith(original)||!/^\n相關閱讀（依書商單元）｜[^\n]+$/u.test(suffix))return null;

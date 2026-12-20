@@ -1,6 +1,6 @@
 import {grade3MathUnits} from './quiz-paper-display.mjs';
 import {difficultyModes,difficultyTarget,difficultyAdjustment} from './quiz-difficulty.mjs';
-import {review8Scope,practiceScopeBadge,unitPracticeScope,matchesPracticeScope} from './quiz-practice-scope.mjs';
+import {reviewCourseScope,isReviewScope,practiceScopeBadge,unitPracticeScope,matchesPracticeScope} from './quiz-practice-scope.mjs';
 const make=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
 export function localPoolContext(){
  if(!['localhost','127.0.0.1'].includes(location.hostname)||document.querySelector('meta[name="quiz-pool-local"]')?.content!=='1'||new URLSearchParams(location.search).get('local')!=='1')return null;
@@ -22,17 +22,17 @@ export function initComposer({request,context}){
  toggle.addEventListener('click',async()=>{if(!studentEnabled||busy)return;if(!expanded&&!await ensureCatalog())return;expanded=!expanded;sync();if(expanded)(settings.hidden?status:settings.querySelector('h2')).focus();else toggle.focus();});status.tabIndex=-1;
  function fillUnits(keep=false){
   const old=courseSelect.value,eligible=courses.filter(c=>(c.units||[]).some(u=>matchesPracticeScope(unitPracticeScope(c,u),practiceScope)));
-  courseSelect.replaceChildren(...eligible.map(c=>new Option(c.subject+(review8Scope(c)?'・'+practiceScopeBadge(review8Scope(c),{grade:9}):/^115-1-g9-publisher-third-/.test(c.id)?'・三段書商':/^115-1-g9-third-/.test(c.id)?'・三段考古選練':''),c.id)));
+  courseSelect.replaceChildren(...eligible.map(c=>new Option(c.subject+(reviewCourseScope(c)?'・'+practiceScopeBadge(reviewCourseScope(c),{grade:9}):/^115-1-g9-publisher-third-/.test(c.id)?'・三段書商':/^115-1-g9-third-/.test(c.id)?'・三段考古選練':''),c.id)));
   if(eligible.some(c=>c.id===old))courseSelect.value=old;
   const selected=keep&&old===courseSelect.value?new Set([...el('compose-units').querySelectorAll('input:checked')].map(n=>n.value)):new Set(),c=courses.find(c=>c.id===courseSelect.value),box=el('compose-units');
-  if(grade9Intro)grade9Intro.textContent=c&&review8Scope(c)
+  if(grade9Intro)grade9Intro.textContent=c&&reviewCourseScope(c)
    ?'選擇想複習的章節。單一章節題數較少時，可以多選幾章一起練習。'
    :'依歷年段考範圍與對應書商單元整理，供複習參考。';
   box.replaceChildren(make('legend','選擇單元（可複選）'));let count=0;
-  for(const u of c?.units||[]){if(!matchesPracticeScope(unitPracticeScope(c,u),practiceScope))continue;const label=make('label'),input=make('input'),title=u.title||grade3MathUnits[u.id-1]||'單元';input.type='checkbox';input.value=u.id;input.checked=selected.has(String(u.id));label.append(input,make('span',`${review8Scope(c)||/^115-1-g9-publisher-third-/.test(c.id)?title:u.id+'. '+title}（${u.count}題）`));box.append(label);count++;}
+  for(const u of c?.units||[]){if(!matchesPracticeScope(unitPracticeScope(c,u),practiceScope))continue;const label=make('label'),input=make('input'),title=u.title||grade3MathUnits[u.id-1]||'單元';input.type='checkbox';input.value=u.id;input.checked=selected.has(String(u.id));label.append(input,make('span',`${reviewCourseScope(c)||/^115-1-g9-publisher-third-/.test(c.id)?title:u.id+'. '+title}（${u.count}題）`));box.append(label);count++;}
   if(!count)box.append(make('p','這個科目在所選範圍尚無已核定單元；可切換「全部」自行選擇。'));
  }
- function setPracticeScope(value){if(busy)return false;practiceScope=['before','after','third','review8b','review8a','all'].includes(value)?value:'after';pending=null;fillUnits(true);result.replaceChildren();settings.hidden=false;status.textContent='';return true;}
+ function setPracticeScope(value){if(busy)return false;practiceScope=isReviewScope(value)||['before','after','third','all'].includes(value)?value:'after';pending=null;fillUnits(true);result.replaceChildren();settings.hidden=false;status.textContent='';return true;}
  function fillCharacters(keep=false){const old=keep?character.value:'';character.replaceChildren(new Option('系統隨機',''),...people.filter(p=>p.work===work.value).map(p=>new Option(p.character,p.id)));if([...character.options].some(o=>o.value===old))character.value=old;character.disabled=!work.value||busy;}
  courseSelect.addEventListener('change',()=>fillUnits());work.addEventListener('change',()=>fillCharacters());
  const updateMix=()=>{const n=Number(el('compose-count').value),m=difficultyModes[difficulty.value],d=difficultyTarget(difficulty.value,n);el('compose-mix').textContent=`${m.label}；${n}題以${d.easy}題易、${d.medium}題中、${d.hard}題難為目標。${m.rule}組卷後顯示實際配比。`;};
@@ -52,5 +52,5 @@ export function initComposer({request,context}){
   }catch(e){if(g===generation)status.textContent=e.message;}
   finally{if(g===generation){busy=false;form.querySelectorAll('button,input,select').forEach(n=>n.disabled=false);character.disabled=!work.value;sync();}}
  });
- return {ready,ensureCatalog,setPracticeScope,async canExtend(catalog){await ensureCatalog();return !catalogLoaded||courses.some(c=>c.subject===catalog?.subject&&String(c.grade||3)===String(catalog?.volume||'').slice(0,1)&&c.extension_available!==false);},reset(){generation++;catalogLoaded=false;catalogPromise=null;studentEnabled=false;busy=false;pending=null;courses=[];people=[];expanded=false;available=false;loading=false;panel.dataset.available='false';form.reset();courseSelect.replaceChildren();el('compose-units').replaceChildren(make('legend','選擇單元（可複選）'));work.replaceChildren(new Option('系統隨機',''));fillCharacters();settings.hidden=false;updateMix();result.replaceChildren();status.textContent='';hint.textContent='正在準備可選範圍…';sync();},async extend(item){const r=await request('compose',{kind:'extension',count:3,request_id:item.request_id,attempt_id:item.attempt_id,question_id:item.question_id});document.dispatchEvent(new CustomEvent('quiz-paper-saved',{detail:{paper:r.paper}}));return {...r,url:paperUrl(r.session_id,context)};}};
+ return {ready,ensureCatalog,setPracticeScope,hasReview:scope=>courses.some(c=>reviewCourseScope(c)===scope&&c.units?.some(u=>u.count>0)),async canExtend(catalog){await ensureCatalog();return !catalogLoaded||courses.some(c=>c.subject===catalog?.subject&&String(c.grade||3)===String(catalog?.volume||'').slice(0,1)&&c.extension_available!==false);},reset(){generation++;catalogLoaded=false;catalogPromise=null;studentEnabled=false;busy=false;pending=null;courses=[];people=[];expanded=false;available=false;loading=false;panel.dataset.available='false';form.reset();courseSelect.replaceChildren();el('compose-units').replaceChildren(make('legend','選擇單元（可複選）'));work.replaceChildren(new Option('系統隨機',''));fillCharacters();settings.hidden=false;updateMix();result.replaceChildren();status.textContent='';hint.textContent='正在準備可選範圍…';sync();},async extend(item){const r=await request('compose',{kind:'extension',count:3,request_id:item.request_id,attempt_id:item.attempt_id,question_id:item.question_id});document.dispatchEvent(new CustomEvent('quiz-paper-saved',{detail:{paper:r.paper}}));return {...r,url:paperUrl(r.session_id,context)};}};
 }
