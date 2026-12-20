@@ -175,7 +175,10 @@ export function initServerQuiz({ selectors, server }) {
     const view=state&&`${generation}:${state.attempt_id}:${state.version_id}:${showFullReview?'all':state.document.questions[Math.min(cursor,state.document.questions.length-1)]?.id}`;
     const changed=view!==mediaView;
     if(changed){stopAudio();mediaScope?.dispose();contentCache.clear();mediaView=view;
-      mediaScope=state?server.request.createMediaScope?.({user_id:userId,session_id:server.sessionId,attempt_id:state.attempt_id,version_id:state.version_id,generation,view}):null;}
+      mediaScope=state?server.request.createMediaScope?.({user_id:userId,session_id:server.sessionId,attempt_id:state.attempt_id,version_id:state.version_id,generation,view}):null;
+      if (mediaScope) mediaScope.science = state.document.catalog?.subject === '自然' ||
+        (!state.document.catalog?.subject && state.document.title?.includes('自然'));
+    }
     contentUses.clear();
     root.querySelectorAll('.quiz-open-inputs,.quiz-fields').forEach(group=>group.sketchEditors?.forEach(editor=>editor.destroy()));
     workspace.reset();

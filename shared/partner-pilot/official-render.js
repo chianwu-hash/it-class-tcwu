@@ -1,4 +1,4 @@
-import {showMath, typesetChoice} from '../quiz-math-display.mjs';
+import {showMath, typesetChoice, appendQuizText} from '../quiz-math-display.mjs';
 import { resolveQuizMedia, bindQuizMedia } from './bank-media.js';
 import {fieldsAnswerSummary} from '../quiz-fields.mjs';
 import {renderSourceText} from '../quiz-source-box-render.mjs';
@@ -44,7 +44,7 @@ export function renderContent(container, content, { strict = false, loadMedia = 
   const text = content?.text || ''; let end = 0;
   const expressions = /\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g;
   for (const match of text.matchAll(expressions)) {
-    box.append(document.createTextNode(text.slice(end, match.index)));
+    appendQuizText(box, text.slice(end, match.index), mediaScope);
     const span = document.createElement('span');
     try {
       if (!window.katex) throw new Error('公式元件尚未載入，請重新整理。');
@@ -59,7 +59,7 @@ export function renderContent(container, content, { strict = false, loadMedia = 
     }
     box.append(span); end = match.index + match[0].length;
   }
-  box.append(document.createTextNode(text.slice(end)));
+  appendQuizText(box, text.slice(end), mediaScope);
   for (const media of content?.media || []) {
     const figure = document.createElement('figure');
     let url; try { url = new URL(media.url); } catch { throw new Error('請輸入完整的 HTTPS 圖片或音檔網址。'); }
