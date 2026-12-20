@@ -1,3 +1,4 @@
+import {attemptMathLookup} from './quiz-math-display.mjs';
 import {celebratePastFlower,stopPastFlowerCelebration} from './past-flower-celebration.mjs';
 import {afterGardenReward} from './garden-unlock-notice.mjs?v=20261102-grade9-release';
 import {initPastExamUI} from './quiz-past-ui.mjs?v=20261107-boolean-choice';
@@ -15,7 +16,7 @@ export function initPastExam({selectors,server}){
  async function rpc(action,data={}){if(!transport)throw Error('請先登入。');try{return await transport('/rest/v1/rpc/quiz_past_action',{p_action:action,p_data:{paper_id:server.paperId,...data}});}catch(e){if(e.code==='invalid_response'||e.message==='invalid_response')e.code='invalid_response';e.message=messages[e.code]||messages[e.message]||'資料尚未確認，請更新或用同一份答案重試。';throw e;}}
  const clear=()=>{stopPastFlowerCelebration();generation++;scope?.dispose();scope=null;ui?.clear();ui=null;state=null;viewed.clear();document.getElementById('lightbox-close')?.click();root.replaceChildren();content.hidden=true;lock.hidden=false;};
  const onView=gid=>{if(!state||viewed.has(gid))return;const token=generation;const promise=rpc('view',{attempt_id:state.attemptId,group_id:gid}).catch(e=>{if(token===generation){viewed.delete(gid);root.querySelector('#status').textContent=e.message;}});viewed.set(gid,promise);};
- const updateScope=()=>{scope?.dispose();const token=generation,aid=state.attemptId;scope=createMediaScope({context:{user:user.user.id,attempt:aid},valid:()=>generation===token&&state?.attemptId===aid,read:async url=>transport('/functions/v1/quiz-media',{action:'read',url,attempt_id:aid})});const current=scope;configureQuizMedia(url=>current.resolve(url));};
+ const updateScope=()=>{scope?.dispose();const token=generation,aid=state.attemptId;scope=createMediaScope({context:{user:user.user.id,attempt:aid},valid:()=>generation===token&&state?.attemptId===aid,read:async url=>transport('/functions/v1/quiz-media',{action:'read',url,attempt_id:aid})});const current=attemptMathLookup(scope,transport,aid);configureQuizMedia(url=>current.resolve(url));};
  const request=async(route,packet)=>{
   const token=generation;let next;
   if(route==='/api/draft'){
@@ -44,7 +45,7 @@ export function initPastExam({selectors,server}){
    if(root.querySelector('#paper-policy')&&next.policy){const p=next.policy;root.querySelector('#paper-policy').textContent=p.automaticPoints===0?"本卷採保存作答與官方參考自我核對，不自動計分或開出考古花。":`本卷自動核對共${p.automaticPoints}分；單次完整作答達60%，同卷同學期首次達標開出1朵考古花。`;root.querySelector('#paper-exclusions').textContent=`開放作答與畫圖題共${p.manualPoints}分採自我核對，不列入自動分數；${p.blockedFields}個暫停欄位共${p.blockedPoints}分不影響完成。`;}
    document.title=next.title+'・考前練功坊';
    const reportRequest=async(_action,data)=>{try{const result=await transport('/rest/v1/rpc/quiz_question_report',{p_data:data});if(token!==generation)throw Error('登入身分已變更。');return result;}catch(e){if(e.code)e.message=quizError(e.code);throw e;}};
-   ui=initPastExamUI({root,request,resolveAsset:url=>scope.resolve(url),resolveTextbook:async url=>{
+   ui=initPastExamUI({root,request,getMediaScope:()=>scope,resolveAsset:url=>scope.resolve(url),resolveTextbook:async url=>{
     const aid=state.attemptId,version=state.version,context=generation;
     const result=await transport('/functions/v1/quiz-media',{action:'textbook',url,kind:'past',attempt_id:aid,version_id:version});
     if(context!==generation||state?.attemptId!==aid||state?.version!==version)throw Error('登入身分或題目已變更。');

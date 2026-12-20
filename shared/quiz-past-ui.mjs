@@ -20,10 +20,10 @@ import {choiceReviewModel,decorateFieldReviewOption} from './quiz-review-choices
 import {pastCorrectionPrompt,pastCorrectionFieldLabel} from './quiz-correction-presentation.mjs';
 import {pastMatchingPresentation} from './quiz-matching-past.mjs';
 import {renderMatchingBoard} from './quiz-matching.mjs';
-export function initPastExamUI({root,request,resolveAsset,resolveTextbook,onView,reportRequest,onPractice}){
+export function initPastExamUI({root,request,getMediaScope,resolveAsset,resolveTextbook,onView,reportRequest,onPractice}){
 let active=true;
 const mediaScope={resolve:resolveAsset,active:()=>active};
-const renderLocalContent=(host,content)=>renderScopedContent(host,content,{mediaScope,imageLoading:'eager'});
+const renderLocalContent=(host,content,choicePrompt)=>renderScopedContent(host,content,{mediaScope:getMediaScope?.()??mediaScope,choicePrompt,imageLoading:'eager'});
 const $=s=>root.querySelector(s),el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const workspace=createQuizWorkspace($('#workspace'),{scratchpaper:true}),statusElement=$('#status');
 const onToolsToggle=()=>{if(active)workspace.refresh();};
@@ -105,7 +105,7 @@ function render(){if(!active)return;publisherTextbook?.close();study.refresh();
    const result=saved?.results?.[0];
    appendSingleChoiceOptions(choices,{name:'single',options:g.choices.map(c=>({...c,value:c.id})),selected:values[0],locked,
     onSelect:value=>{draft(g)[0]=value;},badgeForOption:(_c,i)=>display?.[i].badge??g.choices[i].id,
-    renderBody:(body,c,i)=>{if(display)body.textContent=display[i].text;else renderLocalContent(body,c.content);},
+    renderBody:(body,c,i)=>{if(display)body.textContent=display[i].text;else renderLocalContent(body,c.content,g.promptContent?.media?.[0]);},
     result:result?{chosen:values[0],correct:result.official,chosenCorrect:result.correct}:null});
    for(const row of choices.children)row.classList.add('choice-row');
    right.append(choices);

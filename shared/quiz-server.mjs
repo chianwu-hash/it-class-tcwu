@@ -150,7 +150,14 @@ export function initServerQuiz({ selectors, server }) {
     const explanation=make('section',undefined,'quiz-explanation-copy');
     if(studentExplanation?.origin==='ai'){explanation.classList.add('quiz-explanation-ai');explanation.append(make('strong','AI 解析','quiz-explanation-caption'));}
     const inline=review8ExplanationLayout(q,review.explanation,studentExplanation);
-    if(inline){
+    // The publisher text omits image runs. Keep the exact layout only after
+    // reveal and only when it matches the approved study copy.
+    const sameLayout = /^g9(?:pub)?_[a-f0-9]{40}$/.test(q.id) && studentExplanation?.origin==='publisher' &&
+      review.explanation?.layout?.length && review.explanation?.media?.length &&
+      review.explanation.text?.trim() === studentExplanation.text?.trim();
+    if(sameLayout){
+      renderContent(explanation,review.explanation);
+    }else if(inline){
       renderContent(explanation,inline.content);
       explanation.append(make('p',inline.reading,'helper'));
     }else if(studentExplanation){

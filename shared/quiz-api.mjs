@@ -1,3 +1,4 @@
+import {attemptMathLookup} from './quiz-math-display.mjs';
 import { createAuthenticatedTransport } from './quiz-transport.mjs?v=20261029-batch4';
 import { configureQuizMedia, createMediaScope } from './quiz-media.mjs?v=20261029-load-batch1';
 import { testIdentityRevision } from './test-identity-state.mjs?v=20261030-identity-sync';
@@ -85,8 +86,9 @@ export async function createQuizRequest({ getSession, localStudent = null, local
   request.createMediaScope = (context, options={}) => {
     const revision = testIdentityRevision(context.user_id);
     const {valid=()=>true,...rest}=options;
-    return createMediaScope({context,read:readMedia,...rest,
+    const scope = createMediaScope({context,read:readMedia,...rest,
       valid:()=>valid() && (local || (getSession?.()?.user?.id===context.user_id && testIdentityRevision(context.user_id)===revision))});
+    return local ? scope : attemptMathLookup(scope,transport,context.attempt_id);
   };
   request.resolveStudyPage=async(url,context)=>{
     const revision=testIdentityRevision(getSession?.()?.user?.id),user=getSession?.()?.user?.id;
