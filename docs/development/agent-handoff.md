@@ -1,6 +1,8 @@
 ## 發布登記
 
-- 發布中。codex-g7-1220 從 main 更新九年級自己組卷的[七下及七上複習](quiz-g9-review7.md)與八年級數學公式版解析。僅在正式目錄已有題目時列出七年級按鈕。程式發布結果見[PR #795 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/795#issuecomment-7877662948)。
+- 九年級七下複習首批五科 [51 單元、6,810 題](quiz-g9-review7.md)，南一自然第二冊 212 頁，沿用既有程式與權限。開放狀態及驗收見本次 PR 固定評論。
+
+- codex-g7-1220 已從 main 更新九年級自己組卷的[七下及七上複習](quiz-g9-review7.md)與八年級數學公式版解析。僅在正式目錄已有題目時列出七年級按鈕。程式發布結果見[PR #795 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/795#issuecomment-7877662948)。
 
 - 九年級自己組卷八年級數學公式改版。八上 826 題、八下 980 題採新版替換，題數及歷史卷維持原狀。只更新題庫資料與離線工具。進度與讀回見[PR #794 正式收據](https://github.com/chianwu-hash/it-class-tcwu/pull/794#issuecomment-7877519671)。
 
@@ -108,6 +110,7 @@
 
 | 狀態 | agent | 日期 | main來源 | 基準正式 | 變更 | 結果 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 已完成 | codex-g7-1220 | 2026-12-20T00:43:23.035Z | `745fa92` | `dpl_5ZrwFygy6fUt2FUzZLSPfHFnQorx` | grade3/115-1/partner-practice.html、grade3/115-1/past-exam.html、grade3/115-1/quiz-library.html、grade3/115-1/quiz.html、grade4/115-1/partner-practice.html、grade4/115-1/past-exam.html、grade4/115-1/quiz-library.html、grade4/115-1/quiz.html、grade6/115-1/partner-practice.html、grade6/115-1/past-exam.html、grade6/115-1/quiz-library.html、grade6/115-1/quiz.html、grade9/115-1/partner-practice.html、grade9/115-1/past-exam.html、grade9/115-1/quiz-library.html、grade9/115-1/quiz.html、shared/quiz-compose.mjs、shared/quiz-explanation-render.mjs、shared/quiz-library.mjs、shared/quiz-practice-scope.mjs、shared/quiz-workshop/generated/assets.json | `dpl_HMedJHRrtVGa4sfYi3LPUB1g419e`／回滾 `dpl_5ZrwFygy6fUt2FUzZLSPfHFnQorx`（eolOnly 0） |
 | 已完成 | AGY-pdf-zoom | 2026-12-18T07:57:50.256Z | `747b3fb` | `dpl_F6JkYnhoCLSDiUZfV2iCXr2S53VZ` | admin-homework.html、grade6/115-1/homework.html、shared/homework-gallery.css、shared/homework-review-ui.js、shared/homework-student.js、shared/homework-teacher.js、shared/homework-thumbnails.js | `dpl_9Lu9ysD9Pck12BsbSqRELXPx6Cc5`／回滾 `dpl_F6JkYnhoCLSDiUZfV2iCXr2S53VZ`（eolOnly 0） |
 | 已完成 | AGY-pdf-modal | 2026-12-18T04:36:39.462Z | `0db5c2e` | `dpl_N8Cv53PjcWKgGu1G99efvh1ckodu` | admin-homework.html、grade6/115-1/homework.html、shared/homework-review-ui.js、shared/homework-student.js、shared/homework-teacher.js、shared/homework-thumbnails.js（另同步部署 Edge Function `homework`） | `dpl_F6JkYnhoCLSDiUZfV2iCXr2S53VZ`／回滾 `dpl_N8Cv53PjcWKgGu1G99efvh1ckodu`（eolOnly 0） |
 | 已完成 | AGY-admin-hw-ux-fix | 2026-12-18T04:04:34.774Z | `285d8da` | `dpl_9qFEbne5K72p66ah3BpX3C5mHycs` | admin-homework.html、shared/homework-teacher.js | `dpl_N8Cv53PjcWKgGu1G99efvh1ckodu`／回滾 `dpl_9qFEbne5K72p66ah3BpX3C5mHycs`（eolOnly 0） |
