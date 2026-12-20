@@ -1,7 +1,8 @@
+import {showMath, typesetChoice} from '../quiz-math-display.mjs';
 import { resolveQuizMedia, bindQuizMedia } from './bank-media.js';
 import {fieldsAnswerSummary} from '../quiz-fields.mjs';
 import {renderSourceText} from '../quiz-source-box-render.mjs';
-export function renderContent(container, content, { strict = false, loadMedia = true, imageLoading = 'lazy', mediaScope = null, deferMedia = false } = {}) {
+export function renderContent(container, content, { strict = false, loadMedia = true, imageLoading = 'lazy', mediaScope = null, deferMedia = false, choicePrompt = null } = {}) {
   const box = document.createElement('div'); box.className = 'preview-content';
   if (content?.layout) {
     box.classList.add('quiz-rich-content');
@@ -39,6 +40,7 @@ export function renderContent(container, content, { strict = false, loadMedia = 
     if(audios.length)renderContent(box,{text:'',media:audios},{strict,loadMedia,imageLoading,mediaScope,deferMedia});
     container.append(box); return box;
   }
+  if (choicePrompt) typesetChoice(box,content,choicePrompt,mediaScope,renderContent);
   const text = content?.text || ''; let end = 0;
   const expressions = /\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g;
   for (const match of text.matchAll(expressions)) {
@@ -91,7 +93,21 @@ export function renderContent(container, content, { strict = false, loadMedia = 
     const caption = document.createElement('figcaption'); caption.textContent = media.alt;
     figure.append(element, caption); box.append(figure);
     // 不把短效下載網址寫回草稿／固定版本。移除的題目不再啟動媒體。
-    const begin=()=>resolve(url.href).then(src => { if (figure.isConnected&&(!mediaScope||mediaScope.active())) element.src = src; }).catch(()=>{if(figure.isConnected&&(!mediaScope||mediaScope.active()))failed();});
+    const begin=async()=>{
+      if (mediaScope?.math) {
+        const lookup = mediaScope.math(media);
+        try {
+          if (lookup && await showMath({lookup,figure,element,scope:mediaScope,render:renderContent,resolve})) return;
+        } catch { /* Preserve the authorized source if rendering fails. */ }
+        if (lookup && (!figure.isConnected || !mediaScope.active())) return;
+      }
+      try {
+        const src = await resolve(url.href);
+        if (figure.isConnected && (!mediaScope || mediaScope.active())) element.src = src;
+      } catch {
+        if (figure.isConnected && (!mediaScope || mediaScope.active())) failed();
+      }
+    };
     if(deferMedia&&mediaScope)mediaScope.observe(figure,begin);else begin();
   }
   container.append(box); return box;

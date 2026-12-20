@@ -10,6 +10,7 @@ async function loadRichContent(){
  try{
   const source=fileURLToPath(new URL('../../shared/',import.meta.url));
   for(const name of await fs.readdir(source))if(/\.(?:js|mjs)$/.test(name))await fs.copyFile(path.join(source,name),path.join(dir,name));
+  await fs.cp(path.join(source,'sketch'),path.join(dir,'sketch'),{recursive:true});
   await fs.mkdir(path.join(dir,'partner-pilot'));
   for(const name of await fs.readdir(path.join(source,'partner-pilot')))if(/\.(?:js|mjs)$/.test(name))await fs.copyFile(path.join(source,'partner-pilot',name),path.join(dir,'partner-pilot',name));
   await fs.writeFile(path.join(dir,'package.json'),'{"type":"module"}');

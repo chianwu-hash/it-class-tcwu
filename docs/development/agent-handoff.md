@@ -1,5 +1,7 @@
 ## 發布登記
 
+- [九上數學公式顯示](quiz-g9-math-display.md) 已核准。發布中（codex-g9-math-1220）。正式資料已停用暫存並讀回，發布完成與個人、夥伴驗收狀態見[同批固定收據](https://github.com/chianwu-hash/it-class-tcwu/pull/801#issuecomment-7879961825)。
+
 - 九年級自己組卷增補七下公民 [2 單元、43 題](quiz-g9-review7.md)，沿用既有程式與權限。開放狀態及驗收見[公民增補收據](https://github.com/chianwu-hash/it-class-tcwu/pull/800#issuecomment-7878794444)。
 
 - 九年級自己組卷增補七上、七下數學 [9 單元、554 題](quiz-g9-review7.md)，沿用既有程式與權限。開放狀態及驗收見[數學增補收據](https://github.com/chianwu-hash/it-class-tcwu/pull/799#issuecomment-7878593061)。
