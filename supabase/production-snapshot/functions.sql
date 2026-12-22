@@ -1728,7 +1728,7 @@ revoke all on function public.garden_convert_quiz_snapshot(jsonb,jsonb,text) fro
 grant execute on function public.garden_convert_quiz_snapshot(jsonb,jsonb,text) to postgres;
 grant execute on function public.garden_convert_quiz_snapshot(jsonb,jsonb,text) to service_role;
 
--- garden_growth(text,text)  md5=31aba33bcf3716c18bc183e7c3cdb754
+-- garden_growth(text,text)  md5=92f5936d9f29887aaf806d282fa223ec
 CREATE OR REPLACE FUNCTION public.garden_growth(p_course_id text, p_action text DEFAULT 'get'::text)
  RETURNS jsonb
  LANGUAGE plpgsql
@@ -1794,7 +1794,7 @@ begin
    end loop;
   end loop;
  end if;
- if p_course_id='grade6-115-1' then
+ if p_course_id in ('grade3-115-1','grade6-115-1') then
   j:=public.homework_action('list','{}');
   for a in select value from jsonb_array_elements(j->'assignments') loop
    if a->>'course_id'=p_course_id and jsonb_typeof(a->'submission')='object' then
@@ -1803,6 +1803,8 @@ begin
     if a->'submission'->>'status'='passed' then result:=result||jsonb_build_array(jsonb_build_object('id',prefix||'2','kind','homework-leaf'));end if;
    end if;
   end loop;
+ end if;
+ if p_course_id='grade6-115-1' then
   j:=public.reading_action('list','{}');
   for a in select value from jsonb_array_elements(j->'periods') loop
    if a->>'course_id'=p_course_id and jsonb_typeof(a->'submission')='object' then
@@ -2251,7 +2253,7 @@ end $function$;
 revoke all on function partner_pilot.guard_allocation_source() from public, anon, authenticated, service_role;
 grant execute on function partner_pilot.guard_allocation_source() to postgres;
 
--- homework_action(text,jsonb)  md5=abfe6f270daa5356642b35c09788c573
+-- homework_action(text,jsonb)  md5=be1c78b810e8943e9dc09f194add6a28
 CREATE OR REPLACE FUNCTION public.homework_action(p_action text, p_data jsonb DEFAULT '{}'::jsonb)
  RETURNS jsonb
  LANGUAGE plpgsql
@@ -2261,12 +2263,21 @@ AS $function$
 #variable_conflict use_column
 declare
  uid uuid:=auth.uid(); teacher boolean:=coalesce(public.is_teacher(),false);
- v_email text; cls text; a public.homework_assignments; s public.homework_submissions; result jsonb;
+ v_email text; cls text; student_course text; v_course text;
+ a public.homework_assignments; s public.homework_submissions; result jsonb;
 begin
  if uid is null then raise exception 'login_required'; end if;
  select lower(u.email) into v_email from auth.users u where u.id=uid and u.email_confirmed_at is not null;
  if v_email is null then raise exception 'login_required'; end if;
- select e.class_code into cls from public.student_enrollments e where e.school_year=115 and e.email=v_email and e.class_code like '6%';
+ select e.class_code into cls
+   from public.student_enrollments e
+   where e.school_year=115 and e.email=v_email and (e.class_code like '3%' or e.class_code like '6%')
+   order by e.class_code desc limit 1;
+ student_course := case
+   when cls like '3%' then 'grade3-115-1'
+   when cls like '6%' then 'grade6-115-1'
+   else null
+ end;
  if p_action='list' then
    if not teacher and cls is null then raise exception 'roster_required'; end if;
    select coalesce(jsonb_agg(jsonb_build_object('id',a.id,'title',a.title,'instructions',a.instructions,
@@ -2274,22 +2285,23 @@ begin
      'submission',(select jsonb_build_object('upload_id',s.upload_id,'status',s.status,'feedback',s.feedback,
        'submitted_at',s.submitted_at,'reviewed_at',s.reviewed_at,'file_name',u.file_name)
        from public.homework_submissions s join public.homework_uploads u on u.id=s.upload_id where s.assignment_id=a.id and s.user_id=uid)
-     ) order by a.week_code,a.created_at),'[]') into result
+     ) order by a.course_id,a.week_code,a.created_at),'[]') into result
    from public.homework_assignments a where (teacher and a.owner_user_id=uid) or
-     (not teacher and a.state<>'draft' and a.class_code in ('*',cls));
-   return jsonb_build_object('assignments',result,'teacher',teacher,'class_code',cls,'max_file_bytes',(select max_file_bytes from public.homework_settings where id));
+     (not teacher and a.state<>'draft' and a.course_id=student_course and a.class_code in ('*',cls));
+   return jsonb_build_object('assignments',result,'teacher',teacher,'class_code',cls,'course_id',student_course,'max_file_bytes',(select max_file_bytes from public.homework_settings where id));
  end if;
  if p_action='create' then
    if not teacher then raise exception 'teacher_required'; end if;
    if not exists(select 1 from public.drive_connections where owner_user_id=uid) then raise exception 'drive_required'; end if;
-   insert into public.homework_assignments(owner_user_id,week_code,title,instructions,class_code)
-     values(uid,p_data->>'week_code',trim(p_data->>'title'),coalesce(p_data->>'instructions',''),p_data->>'class_code') returning * into a;
+   v_course := coalesce(nullif(p_data->>'course_id',''), 'grade6-115-1');
+   insert into public.homework_assignments(owner_user_id,course_id,week_code,title,instructions,class_code)
+     values(uid,v_course,p_data->>'week_code',trim(p_data->>'title'),coalesce(p_data->>'instructions',''),p_data->>'class_code') returning * into a;
    return to_jsonb(a);
  end if;
  select * into a from public.homework_assignments where id=(p_data->>'assignment_id')::uuid for update;
  if a.id is null then raise exception 'assignment_unavailable'; end if;
  if p_action='upload_context' then
-   if cls is null or a.class_code not in ('*',cls) or a.state<>'open' or a.drive_folder_id is null then raise exception 'assignment_unavailable'; end if;
+   if cls is null or a.course_id is distinct from student_course or a.class_code not in ('*',cls) or a.state<>'open' or a.drive_folder_id is null then raise exception 'assignment_unavailable'; end if;
    return to_jsonb(a) || jsonb_build_object('max_file_bytes',(select max_file_bytes from public.homework_settings where id));
  end if;
  if not teacher or a.owner_user_id<>uid then raise exception 'teacher_required'; end if;
@@ -2307,7 +2319,9 @@ begin
    from public.student_enrollments e left join auth.users u on lower(u.email)=e.email
    left join public.homework_submissions s on s.user_id=u.id and s.assignment_id=a.id
    left join public.homework_uploads f on f.id=s.upload_id
-   where e.school_year=115 and e.class_code like '6%' and a.class_code in ('*',e.class_code);
+   where e.school_year=115
+     and e.class_code like (case when a.course_id='grade3-115-1' then '3%' else '6%' end)
+     and a.class_code in ('*',e.class_code);
    return jsonb_build_object('assignment',to_jsonb(a),'students',result);
  end if;
  if p_action='review' then
@@ -2328,14 +2342,14 @@ grant execute on function public.homework_action(text,jsonb) to postgres;
 grant execute on function public.homework_action(text,jsonb) to authenticated;
 grant execute on function public.homework_action(text,jsonb) to service_role;
 
--- homework_finalize(uuid,uuid)  md5=bc701d692d55c06d0469cb9522094c85
+-- homework_finalize(uuid,uuid)  md5=0eb9d94e1cbaf1aa4132fc4142de5e49
 CREATE OR REPLACE FUNCTION public.homework_finalize(p_user uuid, p_id uuid)
  RETURNS jsonb
  LANGUAGE plpgsql
  SECURITY DEFINER
  SET search_path TO ''
 AS $function$
-declare u public.homework_uploads; a public.homework_assignments; cls text;
+declare u public.homework_uploads; a public.homework_assignments; cls text; student_course text;
 begin
  select * into u from public.homework_uploads where id=p_id and user_id=p_user;
  if u.id is null then raise exception 'upload_unavailable'; end if;
@@ -2343,8 +2357,10 @@ begin
  select * into u from public.homework_uploads where id=p_id for update;
  if u.submitted_at is not null then return jsonb_build_object('ok',true); end if;
  select e.class_code into cls from public.student_enrollments e join auth.users x on lower(x.email)=e.email
-   where x.id=p_user and e.school_year=115 and e.class_code like '6%';
- if cls is null or a.class_code not in ('*',cls) or a.state<>'open' or u.expires_at<=now() then raise exception 'upload_expired'; end if;
+   where x.id=p_user and e.school_year=115 and (e.class_code like '3%' or e.class_code like '6%')
+   order by e.class_code desc limit 1;
+ student_course := case when cls like '3%' then 'grade3-115-1' when cls like '6%' then 'grade6-115-1' else null end;
+ if cls is null or a.course_id is distinct from student_course or a.class_code not in ('*',cls) or a.state<>'open' or u.expires_at<=now() then raise exception 'upload_expired'; end if;
  update public.homework_uploads set submitted_at=now() where id=p_id;
  insert into public.homework_submissions(assignment_id,user_id,upload_id,status,submitted_at)
    values(u.assignment_id,p_user,p_id,'submitted',now()) on conflict(assignment_id,user_id)
@@ -2356,20 +2372,22 @@ revoke all on function public.homework_finalize(uuid,uuid) from public, anon, au
 grant execute on function public.homework_finalize(uuid,uuid) to postgres;
 grant execute on function public.homework_finalize(uuid,uuid) to service_role;
 
--- homework_reserve(uuid,uuid,uuid,text,text,integer,text)  md5=0f4397a887fbda587b363bd0b014e2f0
+-- homework_reserve(uuid,uuid,uuid,text,text,integer,text)  md5=f6b694da9c12fd38851bfcb4c768bcf2
 CREATE OR REPLACE FUNCTION public.homework_reserve(p_user uuid, p_assignment uuid, p_id uuid, p_drive_id text, p_name text, p_size integer, p_sha256 text)
  RETURNS jsonb
  LANGUAGE plpgsql
  SECURITY DEFINER
  SET search_path TO ''
 AS $function$
-declare a public.homework_assignments; u public.homework_uploads; cls text;
+declare a public.homework_assignments; u public.homework_uploads; cls text; student_course text;
 begin
  if p_size>(select max_file_bytes from public.homework_settings where id) then raise exception 'file_size'; end if;
  select * into a from public.homework_assignments where id=p_assignment for update;
  select e.class_code into cls from public.student_enrollments e join auth.users x on lower(x.email)=e.email
-   where x.id=p_user and x.email_confirmed_at is not null and e.school_year=115 and e.class_code like '6%';
- if cls is null or a.id is null or a.state<>'open' or a.drive_folder_id is null or a.class_code not in ('*',cls) then raise exception 'assignment_unavailable'; end if;
+   where x.id=p_user and x.email_confirmed_at is not null and e.school_year=115 and (e.class_code like '3%' or e.class_code like '6%')
+   order by e.class_code desc limit 1;
+ student_course := case when cls like '3%' then 'grade3-115-1' when cls like '6%' then 'grade6-115-1' else null end;
+ if cls is null or a.id is null or a.course_id is distinct from student_course or a.state<>'open' or a.drive_folder_id is null or a.class_code not in ('*',cls) then raise exception 'assignment_unavailable'; end if;
  select * into u from public.homework_uploads where id=p_id;
  if u.id is not null then
    if u.user_id<>p_user or u.assignment_id<>p_assignment or u.sha256<>p_sha256 or u.file_name<>p_name or u.file_size<>p_size then raise exception 'upload_conflict'; end if;
@@ -2386,7 +2404,7 @@ revoke all on function public.homework_reserve(uuid,uuid,uuid,text,text,integer,
 grant execute on function public.homework_reserve(uuid,uuid,uuid,text,text,integer,text) to postgres;
 grant execute on function public.homework_reserve(uuid,uuid,uuid,text,text,integer,text) to service_role;
 
--- homework_review(text,jsonb)  md5=d37028e1005a15bdebc20f5862034f94
+-- homework_review(text,jsonb)  md5=159cea4023503ef83d9e9aa78848d392
 CREATE OR REPLACE FUNCTION public.homework_review(p_action text, p_data jsonb DEFAULT '{}'::jsonb)
  RETURNS jsonb
  LANGUAGE plpgsql
@@ -2396,7 +2414,7 @@ AS $function$
 declare
  uid uuid:=auth.uid(); teacher boolean:=coalesce(public.is_teacher(),false);
  a public.homework_assignments; u public.homework_uploads; s public.homework_submissions;
- target uuid; cls text; result jsonb; lines jsonb; line jsonb; pt jsonb;
+ target uuid; cls text; student_course text; result jsonb; lines jsonb; line jsonb; pt jsonb;
  v_feedback text; newstatus text;
 begin
  if uid is null or not exists(select 1 from auth.users where id=uid and email_confirmed_at is not null) then raise exception 'login_required'; end if;
@@ -2408,8 +2426,11 @@ begin
  else
   target:=uid;
   if p_data ? 'user_id' and (p_data->>'user_id')::uuid<>uid then raise exception 'teacher_required'; end if;
-  select e.class_code into cls from public.student_enrollments e join auth.users x on lower(x.email)=e.email where x.id=uid and e.school_year=115;
-  if cls is null or cls not like '6%' or a.class_code not in ('*',cls) or a.state='draft' then raise exception 'assignment_unavailable'; end if;
+  select e.class_code into cls from public.student_enrollments e join auth.users x on lower(x.email)=e.email
+    where x.id=uid and e.school_year=115 and (e.class_code like '3%' or e.class_code like '6%')
+    order by e.class_code desc limit 1;
+  student_course := case when cls like '3%' then 'grade3-115-1' when cls like '6%' then 'grade6-115-1' else null end;
+  if cls is null or a.course_id is distinct from student_course or a.class_code not in ('*',cls) or a.state='draft' then raise exception 'assignment_unavailable'; end if;
  end if;
  if p_action='history' then
   select coalesce(jsonb_agg(v order by v->>'submitted_at',v->>'id'),'[]') into result from (
@@ -2467,7 +2488,7 @@ grant execute on function public.homework_review(text,jsonb) to postgres;
 grant execute on function public.homework_review(text,jsonb) to authenticated;
 grant execute on function public.homework_review(text,jsonb) to service_role;
 
--- homework_thumbnail_access(text,boolean)  md5=7ef306d68dcc95d6e5186ecdfda92335
+-- homework_thumbnail_access(text,boolean)  md5=18983e994e7d0eb710b0ea9e296b9b22
 CREATE OR REPLACE FUNCTION public.homework_thumbnail_access(object_name text, writing boolean DEFAULT false)
  RETURNS boolean
  LANGUAGE sql
@@ -2484,7 +2505,8 @@ AS $function$
    (coalesce(public.is_teacher(),false) and a.owner_user_id=x.id)
    or (not coalesce(public.is_teacher(),false) and u.user_id=x.id and a.state<>'draft'
     and exists(select 1 from public.student_enrollments e where e.school_year=115 and e.email=lower(x.email)
-     and e.class_code like '6%' and a.class_code in ('*',e.class_code))
+     and e.class_code like (case when a.course_id='grade3-115-1' then '3%' else '6%' end)
+     and a.class_code in ('*',e.class_code))
     and (not writing or exists(select 1 from public.homework_submissions s where s.upload_id=u.id and s.status='submitted')))
   )
  );

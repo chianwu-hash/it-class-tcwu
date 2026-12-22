@@ -2458,11 +2458,11 @@
    ],
    "constraints": [
     {
-     "def": "CHECK (((class_code = '*'::text) OR (class_code ~ '^6[0-9]{2}$'::text)))",
+     "def": "CHECK ((((course_id = 'grade6-115-1'::text) AND ((class_code = '*'::text) OR (class_code ~ '^6[0-9]{2}$'::text))) OR ((course_id = 'grade3-115-1'::text) AND ((class_code = '*'::text) OR (class_code ~ '^3[0-9]{2}$'::text)))))",
      "name": "homework_assignments_class_code_check"
     },
     {
-     "def": "CHECK ((course_id = 'grade6-115-1'::text))",
+     "def": "CHECK ((course_id = ANY (ARRAY['grade3-115-1'::text, 'grade6-115-1'::text])))",
      "name": "homework_assignments_course_id_check"
     },
     {

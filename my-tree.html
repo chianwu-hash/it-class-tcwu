@@ -510,7 +510,7 @@
         import { createFullCompletionRows, deriveRewardTreeModel } from "./shared/reward-tree-model.js?v=20261110-week11";
         import { renderRewardTree, selectReward } from "./shared/reward-tree-renderer.js?v=20261106-keepsake";
         import { readingRequest, readingTreeData } from './shared/reading-api.js';
-        import { homeworkRequest, homeworkTreeData } from "./shared/homework-api.js";
+        import { homeworkRequest, homeworkTreeData } from "./shared/homework-api.js?v=20261222-g3";
         import {quizTreeData} from './shared/quiz-rewards.mjs?v=20261104-partner';
         import {createQuizEffortHelp} from './shared/quiz-effort-help.mjs?v=20261113-effort-help';
         import {createQuizRequest} from './shared/quiz-api.mjs?v=20261102-learning';
@@ -874,14 +874,16 @@
                 if (['grade3-115-1','grade4-115-1','grade6-115-1','grade9-115-1'].includes(loadingCourse) && currentSession?.user && !mockMode) {
                     try {const quiz=await quizTreeData(currentSession,loadingCourse);if(version!==treeLoadVersion||selectedCourseId!==loadingCourse||currentSession?.user?.id!==loadingUser)return;effortHelp.setSummary({courseId:loadingCourse,userId:loadingUser,summary:quiz.learning});activities.push(...quiz.activities);rows.push(...quiz.rows);}catch(error){showNotice(`考前練功成果暫時無法讀取：${error.message}`,'info');}
                 }
-                if (loadingCourse === 'grade6-115-1' && currentSession?.user && !mockMode) {
+                if (['grade3-115-1', 'grade6-115-1'].includes(loadingCourse) && currentSession?.user && !mockMode) {
                     try {
                         const data = await homeworkRequest(currentSession, 'list');
-                        const homework = homeworkTreeData(data.assignments.filter(a => a.state !== 'draft'));
+                        const homework = homeworkTreeData(data.assignments.filter(a => a.state !== 'draft' && a.course_id === loadingCourse));
                         activities.push(...homework.activities); rows.push(...homework.rows);
                     } catch (error) {
                         showNotice(`作業紀錄暫時無法讀取：${error.message} 其他闖關成果仍會顯示。`, 'info');
                     }
+                }
+                if (loadingCourse === 'grade6-115-1' && currentSession?.user && !mockMode) {
                     try { const reading=readingTreeData((await readingRequest(currentSession,'list')).periods); activities.push(...reading.activities); rows.push(...reading.rows); } catch(error) { showNotice(`閱讀紀錄暫時無法讀取：${error.message}`, 'info'); }
                 }
                 if (version !== treeLoadVersion || selectedCourseId !== loadingCourse || currentSession?.user?.id !== loadingUser) return;

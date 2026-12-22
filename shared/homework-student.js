@@ -3,12 +3,13 @@ import { createHomeworkDropzone } from './homework-dropzone.js';
 import { makeHomeworkThumbnail } from './homework-thumbnails.js?v=20261218-pdf-grid4';
 import { initNavbarAuth } from './navbar-auth.js';
 import { isTeacher } from './auth.js';
-import { homeworkRequest, homeworkStatus } from './homework-api.js?v=20260910-stored';
+import { homeworkRequest, homeworkStatus } from './homework-api.js?v=20261222-g3';
 import { createHomeworkReview } from './homework-review-ui.js?v=20261218-zoom';
 const status = document.getElementById('homework-status');
 const list = document.getElementById('homework-list');
 const refresh = document.getElementById('refresh-homework');
-const reading=initReading({root:document.getElementById('reading-body')});
+const readingRoot = document.getElementById('reading-body');
+const reading = readingRoot ? initReading({ root: readingRoot }) : null;
 let session = null, busy = false, generation = 0, maxSize = 104857600, pendingStorageKey = null;
 const reviewUI=createHomeworkReview({request:async(action,data,edge,review)=>{const g=generation;const r=await homeworkRequest(session,action,data,edge,review);if(g!==generation)throw new Error('登入帳號已變更');return r;},isTeacher:()=>false});
 function el(tag, text, cls) { const n = document.createElement(tag); if (text) n.textContent = text; if (cls) n.className = cls; return n; }
@@ -31,7 +32,7 @@ async function call(action, data, edge, g) {
 async function load(g) {
   const data = await call('list', {}, false, g); maxSize = data.max_file_bytes;
   list.replaceChildren();
-  status.textContent = data.assignments.length ? `每份作業一個檔案，最多 ${Math.floor(maxSize/1048576)} MB。可交 Canva 影片、圖片、文件或 Scratch。` : '目前還沒有老師開放的作業。';
+  status.textContent = data.assignments.length ? `每份作業一個檔案，最多 ${Math.floor(maxSize/1048576)} MB。可交圖片、影片、文件或 Scratch。` : '目前還沒有老師開放的作業。';
   if (data.teacher) status.textContent = '你目前是老師帳號；請至收件後台管理作業。學生使用名冊中的學校帳號交件。';
   const ordered = [...data.assignments].sort((x, y) => {
     const xNeeds = (x.state === 'open' && !x.submission) ? 0 : 1;
@@ -110,13 +111,13 @@ async function load(g) {
   }
   lock();
 }
-refresh.addEventListener('click', () => {run(load);reading.refresh();});
+refresh.addEventListener('click', () => {run(load);reading?.refresh();});
 initNavbarAuth({ onSessionResolved(next) {
   const changed = session?.user?.id !== next?.user?.id; session = next;
   if(changed)reviewUI.reset();
   document.getElementById('teacher-homework').classList.toggle('hidden',!isTeacher(session));
   if (changed) { generation++; list.replaceChildren(); }
-  if (changed || !session?.user) reading.setSession(isTeacher(session)?null:session);
+  if (changed || !session?.user) reading?.setSession(isTeacher(session)?null:session);
   lock();
   if (!session?.user) { status.textContent = '請先登入學校 Google 帳號。'; return; }
   if (changed) setTimeout(() => run(load),0);

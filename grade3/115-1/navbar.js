@@ -20,7 +20,7 @@
         `<span title="${full}" class="inline-flex items-center gap-1"><i class="${iconClass}" aria-hidden="true"></i><span aria-hidden="true">${short}</span><span class="sr-only">${full}</span></span>`;
 
     const navConfig = {
-        activeWeeks: quizMode ? [] : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+        activeWeeks: quizMode ? [] : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
         gradeLabel: quizMode ? (workshopNav?.gradeLabel || "考前練功坊｜三年級") : "三年級資訊課｜115-1",
         titleIconClass: "fa-solid fa-rocket text-cyan-600",
         titleClassName: "font-black text-gray-800 flex items-center text-lg tracking-wide whitespace-nowrap",
@@ -36,6 +36,7 @@
             { href: '/my-tree.html?course=grade3-115-1', label: '努力樹', iconClass: 'fa-solid fa-tree' },
             { href: 'index.html', label: '課程首頁' }
         ]) : [
+            { href: 'homework.html', label: iconLabel('fa-solid fa-cloud-arrow-up', '交', '交作業') },
             { href: 'quiz-library.html', label: iconLabel('fa-solid fa-dumbbell', '練功', '考前練功坊') },
             { href: 'typing-foundation.html', label: iconLabel('fa-solid fa-keyboard', '英', '英打基礎') },
             { href: 'zhuyin-foundation.html', label: iconLabel('fa-solid fa-keyboard', '中', '中打基礎') },

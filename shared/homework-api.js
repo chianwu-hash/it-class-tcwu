@@ -5,7 +5,7 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY, getStoredAccessToken } from './auth.js
 export const homeworkStatus = { missing: '未繳交', submitted: '已繳交・待評', passed: '過關', needs_revision: '再努力' };
 const messages = {
   login_required: '請先登入學校 Google 帳號。', teacher_required: '此功能只供作業老師使用。',
-  roster_required: '這個帳號尚未列入 115 學年度六年級名冊，請老師確認登入信箱。',
+  roster_required: '這個帳號尚未列入 115 學年度三年級或六年級名冊，請老師確認登入信箱。',
   drive_required: '學校 Drive 授權需要老師重新連接。', assignment_unavailable: '這份作業尚未開放、已關閉，或不屬於你的班級。',
   version_changed: '學生已重交新版本。請更新收件名單後再評比。', upload_conflict: '接續檔案與原檔不一致，請重新選檔。',
   upload_expired: '這次上傳已逾期或被新上傳取代。請重新選檔上傳。', upload_limit: '上傳次數較多，請稍後再試。',
@@ -45,7 +45,7 @@ export async function homeworkRequest(session, action, data = {}, edge = false, 
 export function homeworkTreeData(assignments) {
   return {
     activities: assignments.map(a => ({ courseId: a.course_id, weekCode: a.week_code, activityKey: `homework_${a.id}`,
-      type: 'homework', label: a.title, pageHref: '/grade6/115-1/homework.html' })),
+      type: 'homework', label: a.title, pageHref: a.course_id === 'grade3-115-1' ? '/grade3/115-1/homework.html' : '/grade6/115-1/homework.html' })),
     rows: assignments.filter(a => a.submission).map(a => ({ course_id: a.course_id, week_code: a.week_code,
       activity_key: `homework_${a.id}`, submitted: true, completed: a.submission.status === 'passed',
       feedback: a.submission.feedback, updated_at: a.submission.reviewed_at || a.submission.submitted_at })),
