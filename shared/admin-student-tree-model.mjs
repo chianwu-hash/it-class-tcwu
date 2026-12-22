@@ -14,7 +14,8 @@ export function teacherTreeModel(data,course){
  const add=part=>{activities.push(...part.activities);rows.push(...part.rows);};
  if(['grade3-115-1','grade6-115-1'].includes(course))add(foundationTreeData(data.foundation,course));
  add(quizRewardTreeData(data.quiz,course));
- if(course==='grade6-115-1'){add(homeworkTreeData(data.assignments));add(readingTreeData(data.periods));}
+ if(['grade3-115-1','grade6-115-1'].includes(course))add(homeworkTreeData(data.assignments.filter(a=>a.course_id===course)));
+ if(course==='grade6-115-1')add(readingTreeData(data.periods));
  return appendGardenTestRewards(deriveRewardTreeModel(rows,activities),data.rehearsal,course);
 }
 

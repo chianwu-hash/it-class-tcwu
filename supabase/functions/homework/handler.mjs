@@ -150,7 +150,8 @@ export function createHandler({ env, fetcher = fetch }) {
           const rows = await db(`homework_assignments?id=eq.${assignment.id}&drive_folder_id=is.null`, { drive_folder_id: folder }, 'PATCH');
           if (!rows.length) folder = (await rpc('context', { assignment_id: assignment.id })).drive_folder_id;
         }
-        const r = await drive('drive/v3/files?fields=id', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: folder, name: `115上六年級_第${assignment.week_code}週_${assignment.title}`, mimeType: 'application/vnd.google-apps.folder', appProperties: { homeworkAssignment: assignment.id } }) });
+        const gradeLabel = assignment.course_id === 'grade3-115-1' ? '三年級' : '六年級';
+        const r = await drive('drive/v3/files?fields=id', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: folder, name: `115上${gradeLabel}_第${assignment.week_code}週_${assignment.title}`, mimeType: 'application/vnd.google-apps.folder', appProperties: { homeworkAssignment: assignment.id } }) });
         if (!r.ok && r.status !== 409) fail('drive_unavailable', 502);
         const check = await drive(`drive/v3/files/${folder}?fields=id,trashed,mimeType,appProperties`);
         const data = check.ok ? await check.json() : null;

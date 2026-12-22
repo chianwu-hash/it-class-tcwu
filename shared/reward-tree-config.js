@@ -80,6 +80,7 @@ const GRADE3_115_1_ACTIVITIES = [
     { type: 'typing', rewardMode: 'five-then-flower', weekCode: '14', activityKey: 'typing_task_6', totalLevels: 6, pageHref: '/grade3/115-1/week14.html#typing', label: '第14週 快手中英打：魚屋與顏色小偵探' },
     { type: 'typing', rewardMode: 'five-then-flower', weekCode: '15', activityKey: 'typing_task_6', totalLevels: 6, pageHref: '/grade3/115-1/week15.html#typing', label: '第15週 快手中英打：狐狸的故事與我的書包' },
     { type: 'typing', rewardMode: 'five-then-flower', weekCode: '16', activityKey: 'typing_task_6', totalLevels: 6, pageHref: '/grade3/115-1/week16.html#typing', label: '第16週 快手中英打：巨人的花園與最愛文具' },
+    { type: 'typing', rewardMode: 'five-then-flower', weekCode: '17', activityKey: 'typing_task_6', totalLevels: 6, pageHref: '/grade3/115-1/week17.html#typing', label: '第17週 快手中英打：模仿貓與世界問候' },
     { "type": "typing", "weekCode": "10", "activityKey": "typing_task_5", "totalLevels": 5, "pageHref": "/grade3/115-1/week10.html", "label": "第 10 週 期中複習與標點魔王" }
 ];
 

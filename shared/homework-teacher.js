@@ -1,7 +1,7 @@
 import { initReading } from './reading-ui.js?v=20261002-bulk-review';
 import { initNavbarAuth } from './navbar-auth.js';
 import { isTeacher } from './auth.js';
-import { homeworkRequest, homeworkStatus } from './homework-api.js?v=20260910-stored';
+import { homeworkRequest, homeworkStatus } from './homework-api.js?v=20261222-g3';
 import { createHomeworkReview } from './homework-review-ui.js?v=20261218-zoom';
 
 const $ = id => document.getElementById(id);
@@ -51,7 +51,7 @@ function renderSwitcher() {
   container.replaceChildren();
   if (!assignments.length) {
     const empty = el('div', '', 'hw-assign-empty');
-    empty.append(el('span', '目前尚無六年級作業。'));
+    empty.append(el('span', '目前尚無作業。'));
     const btn = el('button', '＋ 建立第一份作業', 'secondary');
     btn.type = 'button';
     btn.onclick = () => { $('create-panel').open = true; $('title').focus(); };
@@ -60,17 +60,18 @@ function renderSwitcher() {
     return;
   }
   for (const a of assignments) {
+    const gradeLabel = a.course_id === 'grade3-115-1' ? '三年級' : '六年級';
     const chip = el('button', '', 'hw-assign-chip');
     chip.type = 'button';
     chip.dataset.assignmentId = a.id;
     if (a.id === selected) chip.setAttribute('aria-current', 'true');
     chip.append(
-      el('span', `第 ${Number(a.week_code)} 週`, 'hw-chip-week'),
+      el('span', `${gradeLabel}・第 ${Number(a.week_code)} 週`, 'hw-chip-week'),
       el('span', a.title, 'hw-chip-title')
     );
     const meta = el('span', '', 'hw-chip-meta');
     meta.append(
-      el('span', a.class_code === '*' ? '全部六年級' : `${a.class_code} 班`),
+      el('span', a.class_code === '*' ? `全部${gradeLabel}` : `${a.class_code} 班`),
       el('span', stateLabels[a.state] || a.state, `hw-state-pill ${a.state}`)
     );
     chip.append(meta);
@@ -88,10 +89,11 @@ function renderSwitcher() {
 }
 
 function renderAssignmentHeader(a) {
-  $('roster-title').textContent = `第 ${Number(a.week_code)} 週・${a.title}`;
+  const gradeLabel = a.course_id === 'grade3-115-1' ? '三年級' : '六年級';
+  $('roster-title').textContent = `${gradeLabel}・第 ${Number(a.week_code)} 週・${a.title}`;
   const meta = $('roster-meta');
   meta.replaceChildren(
-    el('span', a.class_code === '*' ? '全部六年級' : `${a.class_code} 班`),
+    el('span', a.class_code === '*' ? `全部${gradeLabel}` : `${a.class_code} 班`),
     el('span', stateLabels[a.state] || a.state, `hw-state-pill ${a.state}`)
   );
   const toggle = $('roster-toggle');
@@ -234,10 +236,19 @@ $('status-filter').addEventListener('change', renderRoster);
 $('class-filter').addEventListener('change', e => { selectedClass = e.target.value; renderRoster(); });
 $('student-search').addEventListener('input', e => { searchText = e.target.value.trim(); renderRoster(); });
 $('refresh-homework').addEventListener('click', () => { rosterNotice.textContent = ''; run(load); reading.refresh(); });
+const syncCourseClassPattern = () => {
+  const isG3 = $('course-id')?.value === 'grade3-115-1';
+  if ($('class-code')) $('class-code').pattern = isG3 ? '\\*|3[0-9]{2}' : '\\*|6[0-9]{2}';
+  if ($('class-code-note')) $('class-code-note').textContent = isG3
+    ? '* 代表全部三年級；也可填 301～306 等班級。'
+    : '* 代表全部六年級；也可填 603、604 等班級。';
+};
+$('course-id')?.addEventListener('change', syncCourseClassPattern);
+syncCourseClassPattern();
 $('create-homework').addEventListener('submit', e => {
   e.preventDefault();
   run(async g => {
-    const created = await call('create', { week_code: String(Number($('week').value)).padStart(2, '0'), class_code: $('class-code').value.trim(), title: $('title').value.trim(), instructions: $('instructions').value }, false, g);
+    const created = await call('create', { course_id: $('course-id')?.value || 'grade6-115-1', week_code: String(Number($('week').value)).padStart(2, '0'), class_code: $('class-code').value.trim(), title: $('title').value.trim(), instructions: $('instructions').value }, false, g);
     $('title').value = ''; $('instructions').value = ''; $('create-panel').open = false;
     if (created?.assignment?.id) selected = created.assignment.id;
     else if (created?.id) selected = created.id;
