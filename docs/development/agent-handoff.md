@@ -124,6 +124,7 @@
 
 | 狀態 | agent | 日期 | main來源 | 基準正式 | 變更 | 結果 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 已完成 | AGY-g3w17-layout | 2026-12-23T01:37:32.621Z | `daf04c4` | `dpl_ApdFC1jzWqwxXezmevRWgU1AdfNF` | grade3/115-1/week17.css、grade3/115-1/week17.html | `dpl_5vpKb9cN74CjmYiNxB9Rn8HJvpE3`／回滾 `dpl_ApdFC1jzWqwxXezmevRWgU1AdfNF`（eolOnly 0） |
 | 已完成 | AGY-g3w17-bonus | 2026-12-23T01:24:36.872Z | `513c5c6` | `dpl_AGF1maEZWZneZw4v7UJU2bf5aA54` | grade3/115-1/week17.html | `dpl_ApdFC1jzWqwxXezmevRWgU1AdfNF`／回滾 `dpl_AGF1maEZWZneZw4v7UJU2bf5aA54`（eolOnly 0） |
 | 已完成 | AGY-g3w17-hex | 2026-12-23T01:20:27.847Z | `a3251e8` | `dpl_3rJiiB9KiJukQe4N9of3qBtX1Qvw` | grade3/115-1/week17.html | `dpl_AGF1maEZWZneZw4v7UJU2bf5aA54`／回滾 `dpl_3rJiiB9KiJukQe4N9of3qBtX1Qvw`（eolOnly 0） |
 | 已完成 | AGY-g3w17-palette | 2026-12-23T01:17:15.693Z | `9fa6481` | `dpl_EJ29azKeVR46uLV8ZFFrLULzSXEf` | grade3/115-1/week17.html | `dpl_3rJiiB9KiJukQe4N9of3qBtX1Qvw`／回滾 `dpl_EJ29azKeVR46uLV8ZFFrLULzSXEf`（eolOnly 0） |
