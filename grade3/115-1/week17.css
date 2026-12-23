@@ -160,10 +160,11 @@
 
 /* 範例配色色碼小卡 */
 .palette-box {
+    margin-top: 16px;
     border-radius: 16px;
     border: 2px dashed #93c5fd;
     background: #f8fbff;
-    padding: 14px 16px;
+    padding: 16px 18px;
 }
 
 .palette-box summary {
@@ -174,10 +175,10 @@
 }
 
 .palette-lead {
-    margin: 10px 0 12px;
+    margin: 12px 0 18px;
     font-size: 0.96rem;
     color: #334155;
-    line-height: 1.6;
+    line-height: 2.15;
 }
 
 .swatch-grid {

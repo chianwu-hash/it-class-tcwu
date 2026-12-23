@@ -7,7 +7,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-  <link rel="stylesheet" href="week17.css?v=20261222">
+  <link rel="stylesheet" href="week17.css?v=20261223-spacing">
   <link rel="stylesheet" href="../../shared/image-lightbox.css?v=20261111">
 </head>
 <body>
@@ -92,6 +92,54 @@
             <span class="shape-use">畫 3～5 顆彩色圓球</span>
           </div>
         </div>
+
+        <!-- 範例各部位顏色與色碼卡（緊接示範圖下方，免上下捲動） -->
+        <details id="palette" class="palette-box" open>
+          <summary><i class="fa-solid fa-swatchbook" aria-hidden="true"></i> 各部位顏色與範例色碼（點色卡直接複製；也可直接點小畫家色塊）</summary>
+          <p class="palette-lead">想調出和範例圖一模一樣的顏色嗎？先點下面任一色卡複製 <strong>6 碼色碼（不含 #）</strong>，再到小畫家點右上角<strong>「編輯色彩」</strong> ➜ 按色碼欄右邊的 <code>×</code> 清空（原本的 <code>#</code> 不用刪）➜ 按 <kbd>Ctrl</kbd>＋<kbd>V</kbd> 貼上 ➜ 按確定！</p>
+          <div class="swatch-grid">
+            <button type="button" class="swatch-btn" data-copy-value="36C76A">
+              <span class="swatch-dot" style="background:#36C76A" aria-hidden="true"></span>
+              <span class="swatch-info"><span class="swatch-name">樹葉填色</span><span class="swatch-hex" data-copy-feedback>36C76A</span></span>
+            </button>
+            <button type="button" class="swatch-btn" data-copy-value="175B31">
+              <span class="swatch-dot" style="background:#175B31" aria-hidden="true"></span>
+              <span class="swatch-info"><span class="swatch-name">樹葉／彩球邊框</span><span class="swatch-hex" data-copy-feedback>175B31</span></span>
+            </button>
+            <button type="button" class="swatch-btn" data-copy-value="AD6B36">
+              <span class="swatch-dot" style="background:#AD6B36" aria-hidden="true"></span>
+              <span class="swatch-info"><span class="swatch-name">樹幹填色</span><span class="swatch-hex" data-copy-feedback>AD6B36</span></span>
+            </button>
+            <button type="button" class="swatch-btn" data-copy-value="5B321B">
+              <span class="swatch-dot" style="background:#5B321B" aria-hidden="true"></span>
+              <span class="swatch-info"><span class="swatch-name">樹幹邊框</span><span class="swatch-hex" data-copy-feedback>5B321B</span></span>
+            </button>
+            <button type="button" class="swatch-btn" data-copy-value="FFF200">
+              <span class="swatch-dot" style="background:#FFF200" aria-hidden="true"></span>
+              <span class="swatch-info"><span class="swatch-name">星星填色</span><span class="swatch-hex" data-copy-feedback>FFF200</span></span>
+            </button>
+            <button type="button" class="swatch-btn" data-copy-value="AD7900">
+              <span class="swatch-dot" style="background:#AD7900" aria-hidden="true"></span>
+              <span class="swatch-info"><span class="swatch-name">星星邊框</span><span class="swatch-hex" data-copy-feedback>AD7900</span></span>
+            </button>
+            <button type="button" class="swatch-btn" data-copy-value="ED1C24">
+              <span class="swatch-dot" style="background:#ED1C24" aria-hidden="true"></span>
+              <span class="swatch-info"><span class="swatch-name">彩球正紅</span><span class="swatch-hex" data-copy-feedback>ED1C24</span></span>
+            </button>
+            <button type="button" class="swatch-btn" data-copy-value="FFAEC9">
+              <span class="swatch-dot" style="background:#FFAEC9" aria-hidden="true"></span>
+              <span class="swatch-info"><span class="swatch-name">彩球粉紅</span><span class="swatch-hex" data-copy-feedback>FFAEC9</span></span>
+            </button>
+            <button type="button" class="swatch-btn" data-copy-value="99D9EA">
+              <span class="swatch-dot" style="background:#99D9EA" aria-hidden="true"></span>
+              <span class="swatch-info"><span class="swatch-name">彩球淺藍</span><span class="swatch-hex" data-copy-feedback>99D9EA</span></span>
+            </button>
+            <button type="button" class="swatch-btn" data-copy-value="C2E8F7">
+              <span class="swatch-dot" style="background:#C2E8F7" aria-hidden="true"></span>
+              <span class="swatch-info"><span class="swatch-name">加碼天空藍</span><span class="swatch-hex" data-copy-feedback>C2E8F7</span></span>
+            </button>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -140,54 +188,7 @@
                 <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
                 <div><strong>哎呀整張紙都變色了（漏色）怎麼辦？</strong>別緊張！馬上按 <kbd>Ctrl</kbd>＋<kbd>Z</kbd> 復原，檢查是不是點到框線上，或形狀邊框有缺口沒接好。</div>
               </div>
-
-              <!-- 範例各部位顏色與色碼卡（預設展開） -->
-              <details class="palette-box" open>
-                <summary><i class="fa-solid fa-swatchbook" aria-hidden="true"></i> 各部位顏色與範例色碼（點色卡直接複製；也可直接點小畫家色塊）</summary>
-                <p class="palette-lead">想調出和範例圖一模一樣的顏色嗎？先點下面任一色卡複製 <strong>6 碼色碼（不含 #）</strong>，再到小畫家點右上角<strong>「編輯色彩」</strong> ➜ 按色碼欄右邊的 <code>×</code> 清空（原本的 <code>#</code> 不用刪）➜ 按 <kbd>Ctrl</kbd>＋<kbd>V</kbd> 貼上 ➜ 按確定！</p>
-                <div class="swatch-grid">
-                  <button type="button" class="swatch-btn" data-copy-value="36C76A">
-                    <span class="swatch-dot" style="background:#36C76A" aria-hidden="true"></span>
-                    <span class="swatch-info"><span class="swatch-name">樹葉填色</span><span class="swatch-hex" data-copy-feedback>36C76A</span></span>
-                  </button>
-                  <button type="button" class="swatch-btn" data-copy-value="175B31">
-                    <span class="swatch-dot" style="background:#175B31" aria-hidden="true"></span>
-                    <span class="swatch-info"><span class="swatch-name">樹葉／彩球邊框</span><span class="swatch-hex" data-copy-feedback>175B31</span></span>
-                  </button>
-                  <button type="button" class="swatch-btn" data-copy-value="AD6B36">
-                    <span class="swatch-dot" style="background:#AD6B36" aria-hidden="true"></span>
-                    <span class="swatch-info"><span class="swatch-name">樹幹填色</span><span class="swatch-hex" data-copy-feedback>AD6B36</span></span>
-                  </button>
-                  <button type="button" class="swatch-btn" data-copy-value="5B321B">
-                    <span class="swatch-dot" style="background:#5B321B" aria-hidden="true"></span>
-                    <span class="swatch-info"><span class="swatch-name">樹幹邊框</span><span class="swatch-hex" data-copy-feedback>5B321B</span></span>
-                  </button>
-                  <button type="button" class="swatch-btn" data-copy-value="FFF200">
-                    <span class="swatch-dot" style="background:#FFF200" aria-hidden="true"></span>
-                    <span class="swatch-info"><span class="swatch-name">星星填色</span><span class="swatch-hex" data-copy-feedback>FFF200</span></span>
-                  </button>
-                  <button type="button" class="swatch-btn" data-copy-value="AD7900">
-                    <span class="swatch-dot" style="background:#AD7900" aria-hidden="true"></span>
-                    <span class="swatch-info"><span class="swatch-name">星星邊框</span><span class="swatch-hex" data-copy-feedback>AD7900</span></span>
-                  </button>
-                  <button type="button" class="swatch-btn" data-copy-value="ED1C24">
-                    <span class="swatch-dot" style="background:#ED1C24" aria-hidden="true"></span>
-                    <span class="swatch-info"><span class="swatch-name">彩球正紅</span><span class="swatch-hex" data-copy-feedback>ED1C24</span></span>
-                  </button>
-                  <button type="button" class="swatch-btn" data-copy-value="FFAEC9">
-                    <span class="swatch-dot" style="background:#FFAEC9" aria-hidden="true"></span>
-                    <span class="swatch-info"><span class="swatch-name">彩球粉紅</span><span class="swatch-hex" data-copy-feedback>FFAEC9</span></span>
-                  </button>
-                  <button type="button" class="swatch-btn" data-copy-value="99D9EA">
-                    <span class="swatch-dot" style="background:#99D9EA" aria-hidden="true"></span>
-                    <span class="swatch-info"><span class="swatch-name">彩球淺藍</span><span class="swatch-hex" data-copy-feedback>99D9EA</span></span>
-                  </button>
-                  <button type="button" class="swatch-btn" data-copy-value="C2E8F7">
-                    <span class="swatch-dot" style="background:#C2E8F7" aria-hidden="true"></span>
-                    <span class="swatch-info"><span class="swatch-name">加碼天空藍</span><span class="swatch-hex" data-copy-feedback>C2E8F7</span></span>
-                  </button>
-                </div>
-              </details>
+              <p><i class="fa-solid fa-swatchbook" aria-hidden="true"></i> 想複製範例同款 6 碼色碼？<a class="text-link" href="#palette">點這裡跳到上方範例色碼表 ↑</a></p>
               <div class="step-meta"><span class="book-chip"><i class="fa-solid fa-book-open" aria-hidden="true"></i> 課本 p.138–140</span></div>
             </div>
           </li>
