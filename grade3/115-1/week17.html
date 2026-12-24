@@ -7,7 +7,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-  <link rel="stylesheet" href="week17.css?v=20261223-spacing">
+  <link rel="stylesheet" href="week17.css?v=20261224-guide">
   <link rel="stylesheet" href="../../shared/image-lightbox.css?v=20261111">
 </head>
 <body>
@@ -224,16 +224,92 @@
               <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
             </div>
             <div class="step-card-body">
-              <div class="action-path" role="group" aria-label="存檔步驟：按 Ctrl+S，選下載資料夾，檔名輸入聖誕樹，按儲存">
-                <span class="action-chip">① 在小畫家按 <kbd>Ctrl</kbd>＋<kbd>S</kbd></span>
+              <div class="action-path" role="group" aria-label="存檔步驟：按 Ctrl+S，確認左邊是圖片、檔名不用改，直接按儲存">
+                <span class="action-chip">① 小畫家按 <kbd>Ctrl</kbd>＋<kbd>S</kbd></span>
                 <span class="path-arrow" aria-hidden="true">➜</span>
-                <span class="action-chip">② 左邊選「下載」</span>
+                <span class="action-chip chip-teal">② 左邊維持「圖片」（檔名不用打！）</span>
                 <span class="path-arrow" aria-hidden="true">➜</span>
-                <span class="action-chip chip-strong">③ 檔名打「聖誕樹」按儲存</span>
+                <span class="action-chip chip-strong">③ 直接按「儲存」</span>
               </div>
+
+              <!-- 存檔 ➜ 上傳 4 格模擬視窗圖解 -->
+              <div class="submit-guide-grid" role="group" aria-label="存檔與上傳交作業四步驟圖解">
+                <!-- 第 1 格：小畫家存檔 -->
+                <article class="guide-panel">
+                  <div class="guide-panel-head"><span class="guide-num">1</span><h4>小畫家按 <kbd>Ctrl</kbd>＋<kbd>S</kbd> 直接存檔</h4></div>
+                  <div class="mock-win" aria-hidden="true">
+                    <div class="mock-win-bar"><span>另存新檔</span><span class="mock-dots">─ □ ×</span></div>
+                    <div class="mock-win-body">
+                      <div class="mock-sidebar">
+                        <div class="mock-side-item">🖥️ 桌面</div>
+                        <div class="mock-side-item">⬇️ 下載</div>
+                        <div class="mock-side-item is-focus">🖼️ 圖片</div>
+                      </div>
+                      <div class="mock-main">
+                        <div class="mock-file-row"><span>檔案名稱：</span><span class="mock-input">未命名</span></div>
+                        <div class="mock-hint-tag">不用改名字！</div>
+                        <div class="mock-win-actions"><span class="mock-btn-primary">儲存</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="guide-cap">不用切注音打字！確認左邊在<strong>「圖片」</strong>，檔名維持「未命名」，直接按右下角<strong>「儲存」</strong>。</p>
+                </article>
+
+                <!-- 第 2 格：進交作業區選檔 -->
+                <article class="guide-panel">
+                  <div class="guide-panel-head"><span class="guide-num">2</span><h4>進交作業區，點虛線框選檔案</h4></div>
+                  <div class="mock-win mock-web" aria-hidden="true">
+                    <div class="mock-win-bar"><span>交作業｜三年級資訊課</span><span class="mock-login-pill">✓ 已登入</span></div>
+                    <div class="mock-web-body">
+                      <div class="mock-dropzone is-focus">
+                        <i class="fa-solid fa-folder-open"></i>
+                        <strong>點這裡選擇作品檔案</strong>
+                        <span>（或把檔案拖進來）</span>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="guide-cap">按下方紫色按鈕進入「三年級交作業區」，確認右上角已登入學校帳號，點<strong>虛線框</strong>打開檔案總管。</p>
+                </article>
+
+                <!-- 第 3 格：檔案總管找到圖 -->
+                <article class="guide-panel">
+                  <div class="guide-panel-head"><span class="guide-num">3</span><h4>左邊點「圖片」➜ 選圖 ➜ 按「開啟」</h4></div>
+                  <div class="mock-win" aria-hidden="true">
+                    <div class="mock-win-bar"><span>開啟</span><span class="mock-dots">─ □ ×</span></div>
+                    <div class="mock-win-body">
+                      <div class="mock-sidebar">
+                        <div class="mock-side-item">🖥️ 桌面</div>
+                        <div class="mock-side-item">⬇️ 下載</div>
+                        <div class="mock-side-item is-focus">🖼️ 圖片</div>
+                      </div>
+                      <div class="mock-main">
+                        <div class="mock-thumb is-focus"><span>🎄</span><span>未命名.png</span></div>
+                        <div class="mock-win-actions"><span class="mock-btn-primary">開啟</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="guide-cap">左邊點<strong>「圖片」</strong> ➜ 點選剛剛畫的聖誕樹（<code>未命名.png</code>）➜ 按右下角<strong>「開啟」</strong>。<br><span class="guide-sos">找不到圖？點左邊「下載」或「桌面」找找看！</span></p>
+                </article>
+
+                <!-- 第 4 格：一定要按確認上傳 -->
+                <article class="guide-panel guide-panel-alert">
+                  <div class="guide-panel-head"><span class="guide-num">4</span><h4>一定要按「確認上傳交作業」！</h4></div>
+                  <div class="mock-win mock-web" aria-hidden="true">
+                    <div class="mock-win-bar"><span>最後一步！別忘記按送出</span></div>
+                    <div class="mock-web-body">
+                      <div class="mock-picked">📄 已選取：未命名.png</div>
+                      <div class="mock-submit-btn is-focus">確認上傳交作業</div>
+                      <div class="mock-done-arrow">⬇ 看到下面綠牌才算完成！</div>
+                      <div class="mock-done-badge">✓ 已繳交・待評</div>
+                    </div>
+                  </div>
+                  <p class="guide-cap"><strong>看到檔名出現還沒交完喔！</strong>一定要按下<strong>「確認上傳交作業」</strong>，出現<strong>「已繳交・待評」</strong>才算交成功！</p>
+                </article>
+              </div>
+
               <div class="submit-cta-box">
                 <div class="submit-cta-text">
-                  <strong>存好檔了嗎？</strong>點右邊按鈕進入「三年級交作業區」，登入自己的學校 Google 帳號，把剛剛存好的 <code>聖誕樹.png</code> 上傳給老師看！交件就能幫努力樹長葉子喔！
+                  <strong>存好檔了嗎？</strong>點右邊按鈕進入「三年級交作業區」，把存在<strong>「圖片」</strong>資料夾的 <code>未命名.png</code> 上傳給老師看！交件就能幫努力樹長葉子喔！
                 </div>
                 <a class="action" href="homework.html"><i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i> 前往三年級交作業區</a>
               </div>
