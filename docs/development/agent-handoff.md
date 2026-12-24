@@ -124,6 +124,7 @@
 
 | 狀態 | agent | 日期 | main來源 | 基準正式 | 變更 | 結果 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 已完成 | AGY-g3w17-submitguide | 2026-12-24T02:51:05.328Z | `e10dc70` | `dpl_CrMSvjwY1aCjhJkeWBw8oHNro7Pb` | grade3/115-1/homework.html、grade3/115-1/week17.css、grade3/115-1/week17.html | `dpl_vbDBB1Neztsq2WcYPRAHSCUVmS6S`／回滾 `dpl_CrMSvjwY1aCjhJkeWBw8oHNro7Pb`（eolOnly 0） |
 | 已完成 | AGY-g3w17-simplifyA | 2026-12-24T00:21:04.823Z | `10f6df8` | `dpl_9Bmex4XPV27Z2ezqviNgF4XXeZXY` | grade3/115-1/images/week17/week17-tree-basic.webp、grade3/115-1/week17.html | `dpl_CrMSvjwY1aCjhJkeWBw8oHNro7Pb`／回滾 `dpl_9Bmex4XPV27Z2ezqviNgF4XXeZXY`（eolOnly 0） |
 | 已完成 | AGY-g3w17-palettetop | 2026-12-23T02:04:00.871Z | `762758e` | `dpl_8wPDDDpNrKagHFkKApF7SxETXfy7` | grade3/115-1/week17.css、grade3/115-1/week17.html | `dpl_9Bmex4XPV27Z2ezqviNgF4XXeZXY`／回滾 `dpl_8wPDDDpNrKagHFkKApF7SxETXfy7`（eolOnly 0） |
 | 已完成 | AGY-g3w17-colorswap | 2026-12-23T01:59:23.955Z | `8839e09` | `dpl_4iSWNq2zJZ2vSq673yDdLppwSEHV` | grade3/115-1/week17.html | `dpl_8wPDDDpNrKagHFkKApF7SxETXfy7`／回滾 `dpl_4iSWNq2zJZ2vSq673yDdLppwSEHV`（eolOnly 0） |
