@@ -3048,7 +3048,7 @@ grant execute on function public.quiz_action(text,jsonb) to postgres;
 grant execute on function public.quiz_action(text,jsonb) to authenticated;
 grant execute on function public.quiz_action(text,jsonb) to service_role;
 
--- quiz_action_before_learning(text,jsonb)  md5=9149816f957142b1a9b194d9e2510dea
+-- quiz_action_before_learning(text,jsonb)  md5=9f6c832afa794e76f236fc3dfa3f922c
 CREATE OR REPLACE FUNCTION public.quiz_action_before_learning(p_action text, p_data jsonb DEFAULT '{}'::jsonb)
  RETURNS jsonb
  LANGUAGE plpgsql
@@ -3208,7 +3208,7 @@ begin
    for q in select value from jsonb_array_elements(b->'questions') loop
     select coalesce(jsonb_agg(o->>'id' order by case when sess.shuffle_options and not coalesce((
       sess.access_mode='self' and q->>'type'='single'
-      and d#>>'{catalog,course_id}'='115-1-hanlin-g3-math'
+      and ((d#>>'{catalog,course_id}'='115-1-hanlin-g3-math'
       and encode(sha256(convert_to(q->>'id','UTF8')),'hex') in (
         '114571f75965c807475290e2635bbd8336d5fcbbb031ffd59ad608cb17c55410',
         '136c6be87a582ce3be364b480dd757286549ab61eb7953d50a7198b18e66d1b6',
@@ -3222,7 +3222,20 @@ begin
         'ccf37befa44af8de2e1fd42b474f2eb2df84655d54a1ad6f0347b0bb63e923cf',
         'ec36c24eae48edcc3fe797a281085bc464aafc9886742f0e7814e977eba953d0',
         'f77b08b52e8d3281c058206b10040f2d37d72dc50cce7628cd14ae6d6aceef5e'
-      )
+      )) or (
+        d#>>'{catalog,course_id}'='115-2-g9-publisher-science'
+        and encode(sha256(convert_to(q->>'id','UTF8')),'hex') in (
+          '00a65cb399c5b251ac16574df1b6bb39fc845a3e08cf4e837156da508fd9b303',
+          '2df20b0b26f731074d806a53ecf5816a430fbfc56cd4218b1f20128a018cb2f8',
+          '572f2d9b6a22f63bbe23a6a4b948e54f1432fedc92dd34b2f8163c29d3d9f1d5',
+          '6ac453d40c9566e4734f2cb0facad004d1aabcdf2dc226f6d39aab2fd52fd97b',
+          '836b018243adabe69506e681ff9fd5472a64d53c65f223c023a8dae857d87c73',
+          '860d1e99f66adc33d42b9f9fdb169d74b7b5dea15e2bf6e2167a44d87ca0d2ad',
+          '90c960b27d6bfb8a414a85cecb5ddba611422d76f4670ece736b259dfa4cf8a5',
+          'caf4f1fd87dc5395f21dab8cfdb92cf6ff5ea6de759a08ca7e1013baf240aa25',
+          'e9c7714dcbee667d186ae9b7c4dc2c653fc02ca9d023239b9eb5d42a4dbf9951'
+        )
+      ))
       and exists(select 1 from public.quiz_generated_papers g
                  where g.session_id=sess.id and g.user_id=uid and g.deleted_at is null
                  and g.config->>'kind'='self' and g.config->>'release_qa' is distinct from 'true')
