@@ -63,7 +63,7 @@ export function matchesPastScope(p, selected) {
 export function practiceScopeOptions(grade,{past=false,papers=[],compose=false}={}){
  if(Number(grade)===9)return [
   ['third','第3次段考'],['after','第2次段考'],['before','第1次段考'],
-  ...(compose && !past ? [['review8b','八下複習'],['review8a','八上複習'],['review7b','七下複習'],['review7a','七上複習']] : []),
+  ...(compose && !past ? [['review9b','九下單元'],['review8b','八下複習'],['review8a','八上複習'],['review7b','七下複習'],['review7a','七上複習']] : []),
   ...(past ? [...new Set(papers.filter(p=>p.grade===9).map(p=>mockExamScope(p.catalog || p)).filter(Boolean))]
    .sort().map(scope=>[scope, scope==='mock'?'模擬考（考次待核）':'第'+scope.slice(5)+'次模擬考']) : []),
   ...(past && papers.some(p=>p.grade===9 && (p.catalog||p).examType==='cap') ? [['cap','歷屆會考']] : []),
@@ -135,8 +135,18 @@ const scienceCourses = new Map([
  ['review7',['nani-science','南一']],
  ['review8',['hanlin-science','翰林']],
 ]);
-export const isReviewScope = value=>/^review[78][ab]$/.test(value);
+export const isReviewScope = value=>value==='review9b'||/^review[78][ab]$/.test(value);
 export function reviewCourseScope(c){
+ const lower=/^115-2-g9-publisher-([a-z]+)$/.exec(c.course_id||c.id);
+ if(lower){
+  const rule=new Map([...reviewSubjects,['hanlin-science',['翰林','自然']]]);
+  const entry=[...rule].find(([key])=>key.endsWith('-'+lower[1]));
+  if(!entry)return null;
+  const [, [publisher,subject]]=entry;
+  return c.subject===subject && (c.publisher===undefined||c.publisher===publisher)
+   && (c.grade===undefined||Number(c.grade)===9) && (c.school_year===undefined||String(c.school_year)==='115')
+   && c.volume==='9年級下學期'?'review9b':null;
+ }
  const match=/^115-1-g9-(review[78][ab])-(.+)$/.exec(c.course_id||c.id);
  if(!match)return null;
  const [science,publisher]=scienceCourses.get(match[1].slice(0,-1));
@@ -194,6 +204,7 @@ export function paperPracticeScope(p,{past=false}={}){
 }
 export const matchesPracticeScope=(classification,selected)=>selected==='all'||classification===selected||(classification==='mixed'&&!isReviewScope(selected));
 export function practiceScopeBadge(classification,{past=false,grade=3,basis=null}={}){
+ if(!past && Number(grade)===9 && classification==='review9b')return '九下單元';
  if(!past && Number(grade)===9 && classification==='review7a')return '七上複習';
  if(!past && Number(grade)===9 && classification==='review7b')return '七下複習';
  if(!past && Number(grade)===9 && classification==='review8a')return '八上複習';

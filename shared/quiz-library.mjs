@@ -60,7 +60,7 @@ function showScopeButtons(){
  const separate=separatePastScope();
  const compose=activeView==='mine';
  const options=practiceScopeOptions(pageGrade,{past:separate,papers:pastPapers,compose})
-  .filter(([value])=>!value.startsWith('review7')||composer.hasReview(value));
+  .filter(([value])=>(!value.startsWith('review7')&&value!=='review9b')||composer.hasReview(value));
  const key=options.map(([value])=>value).join(',');
  if(separate&&!options.some(([value])=>value===pastScope))pastScope='all';
  const selected=separate?pastScope:compose&&reviewScope?reviewScope:practiceScope;
