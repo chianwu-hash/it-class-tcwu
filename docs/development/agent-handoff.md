@@ -1,5 +1,7 @@
 ## 發布登記
 
+- [九下自組單元與逐卷驗收](quiz-g9-second-semester.md) 發布中（codex-g9s2-1226）。各批啟用、部署及逐題讀回狀態以[同一 PR 固定收據](https://github.com/chianwu-hash/it-class-tcwu/pull/823#issuecomment-8083082711)為準。未啟用課程不顯示九下入口。
+
 - [七上至九上自然公式與化學式](quiz-science-display.md) 發布中（codex-science-1220）。新增 595 筆停用暫存已逐欄讀回。實際發布狀態、啟用及個人與夥伴驗收見[同批固定收據](https://github.com/chianwu-hash/it-class-tcwu/pull/803#issuecomment-7880928994)。
 
 - [七上至八下數學公式](quiz-g78-math-display.md) 核對現行 7,375 題與舊版，沿用現有程式。正式資料及個人和夥伴驗收見[同批收據](https://github.com/chianwu-hash/it-class-tcwu/pull/802#issuecomment-7880422834)。
