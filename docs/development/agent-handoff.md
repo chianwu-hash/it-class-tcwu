@@ -1,6 +1,10 @@
 ## 發布登記
 
-- [九下自組單元與逐卷驗收](quiz-g9-second-semester.md) 發布中（codex-g9s2-1226）。各批啟用、部署及逐題讀回狀態以[同一 PR 固定收據](https://github.com/chianwu-hash/it-class-tcwu/pull/823#issuecomment-8083082711)為準。未啟用課程不顯示九下入口。
+- [九下自組單元與逐卷驗收](quiz-g9-second-semester.md) 已完成（codex-g9s2-1226）。各批啟用、部署及逐題讀回狀態以[同一 PR 固定收據](https://github.com/chianwu-hash/it-class-tcwu/pull/823#issuecomment-8083082711)為準。七科 31 單元已從學生端組卷核對。
+
+| 狀態 | 執行者 | 開始時間UTC | main來源 | 基準部署 | 預期異動 | 結果／回滾 |
+|---|---|---|---|---|---|---|
+| 已完成 | codex-g9s2-1226 | 2026-12-26T03:30:42.551Z | `b394843` | `dpl_vbDBB1Neztsq2WcYPRAHSCUVmS6S` | grade3/115-1/partner-practice.html、grade3/115-1/past-exam.html、grade3/115-1/quiz-library.html、grade3/115-1/quiz.html、grade4/115-1/partner-practice.html、grade4/115-1/past-exam.html、grade4/115-1/quiz-library.html、grade4/115-1/quiz.html、grade6/115-1/partner-practice.html、grade6/115-1/past-exam.html、grade6/115-1/quiz-library.html、grade6/115-1/quiz.html、grade9/115-1/partner-practice.html、grade9/115-1/past-exam.html、grade9/115-1/quiz-library.html、grade9/115-1/quiz.html、shared/quiz-library.mjs、shared/quiz-practice-scope.mjs、shared/quiz-workshop/generated/assets.json | `dpl_A25aZcYhDAyaqA2vNK2oC2DatRzF`／回滾 `dpl_vbDBB1Neztsq2WcYPRAHSCUVmS6S`（eolOnly 0） |
 
 - [七上至九上自然公式與化學式](quiz-science-display.md) 發布中（codex-science-1220）。新增 595 筆停用暫存已逐欄讀回。實際發布狀態、啟用及個人與夥伴驗收見[同批固定收據](https://github.com/chianwu-hash/it-class-tcwu/pull/803#issuecomment-7880928994)。
 
