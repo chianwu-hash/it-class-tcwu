@@ -13,11 +13,33 @@ export function checkUsage(reading, now = Date.now()) {
   return reading;
 }
 
+const detailPattern = /CDN Requests The number of cached and uncached requests[^/]*? ([\d,]+) \/ 1,000,000\b/;
 export function parseUsage(slug, text, checkedAt = Date.now()) {
-  const match = text.replace(/\s+/g, ' ').match(/CDN Requests The number of cached and uncached requests[^/]*? ([\d,]+) \/ 1,000,000\b/);
-  const value = match?.[1];
+  if (typeof text !== 'string') return checkUsage(null);
+  const value = text.replace(/\s+/g, ' ').match(detailPattern)?.[1];
   if (!value || !/^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(value)) return checkUsage(null);
   return checkUsage({slug, used:Number(value.replaceAll(',', '')), limit:1000000, checkedAt});
+}
+
+// Capture only the exact detail row, origin and timestamp before a rerender.
+export async function readUsageDetail(page) {
+  let handle;
+  try {
+    handle = await page.waitForFunction(source => {
+      const text = document.body?.innerText?.replace(/\s+/g, ' ');
+      const row = text?.match(new RegExp(source))?.[0];
+      return row && {row, origin:location.origin, path:location.pathname, at:Date.now()};
+    }, {polling:5000,timeout:24000}, detailPattern.source);
+    const snap = await handle.jsonValue();
+    if (snap?.origin !== 'https://vercel.com' || snap.path !== '/' + team + '/~/usage' ||
+        !Number.isSafeInteger(snap.at)) return checkUsage(null);
+    return parseUsage(team, snap.row, snap.at);
+  } catch (err) {
+    if (err?.code === 'PAUSE_ONLINE') throw err;
+    return checkUsage(null);
+  } finally {
+    try { await handle?.dispose?.(); } catch { /* tab already closed */ }
+  }
 }
 
 // One authenticated page per paper. Never certify a partially restored paper.

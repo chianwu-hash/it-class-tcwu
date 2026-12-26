@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {acceptPaper, checkUsage, parseUsage, team} from './lib/quiz-paper-oauth.mjs';
+import {acceptPaper, checkUsage, parseUsage, readUsageDetail, team} from './lib/quiz-paper-oauth.mjs';
 const reading=()=>({slug:team,used:899999,limit:1000000,checkedAt:Date.now()});
 function sample(){
   const calls=[];
@@ -33,5 +33,34 @@ test('changing quota or wrong restored option cannot create a receipt',async()=>
     if(key==='repeated')p.ids.push('q2');
     await assert.rejects(acceptPaper(p));assert(!p.calls.includes('commit'));
     if(key==='usage')assert.deepEqual(p.calls,['open','submit q1']);
+  }
+});
+
+test('usage is captured once even if the dashboard refreshes immediately', async()=>{
+  const text='CDN Requests\nThe number of cached and uncached requests received. 807,124 / 1,000,000';
+  let reads=0, releases=0;
+  const page={waitForFunction:async(fn,options,source)=>{
+    const doc={body:{get innerText(){ return ++reads===1?text:'807K'; }}};
+    const ctx={document:doc,location:{origin:'https://vercel.com',pathname:'/'+team+'/~/usage'},source};
+    const {runInNewContext}=await import('node:vm');
+    const value=runInNewContext('('+fn.toString()+')(source)',ctx);
+    return {jsonValue:async()=>value,dispose:async()=>{releases++;}};
+  }};
+  assert.equal((await readUsageDetail(page)).used,807124);
+  assert.equal(reads,1);
+  assert.equal(releases,1);
+  await assert.rejects(readUsageDetail(page),{code:'PAUSE_ONLINE'});
+  assert.equal(releases,2);
+});
+test('ambiguous dashboard state blocks the next action and cannot certify a paper', async()=>{
+  const row='CDN Requests The number of cached and uncached requests received. 900,000 / 1,000,000';
+  const snap={origin:'https://vercel.com',path:'/'+team+'/~/usage',row:row.replace('900,000','899,999'),at:Date.now()};
+  for(const delta of [{row},{origin:'https://example.invalid'},{path:'/other/~/usage'},{at:undefined},{at:Date.now()-120001},{row:null},{row:'900K'},null]){
+    const p=sample();
+    p.usage=()=>p.calls.length<4?reading():readUsageDetail({
+      waitForFunction:async()=>{if(!delta)throw new Error('timeout');return {jsonValue:async()=>({...snap,...delta})};}
+    });
+    await assert.rejects(acceptPaper(p),{code:'PAUSE_ONLINE'});
+    assert.deepEqual(p.calls,['open','submit q1','submit q2','submit q3']);
   }
 });
