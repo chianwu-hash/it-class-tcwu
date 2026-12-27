@@ -1,0 +1,137 @@
+{
+  "formalReadback": {
+    "papers": 30,
+    "enabled": 30,
+    "matching": 30,
+    "study": 30,
+    "maps": 30,
+    "grants": 0,
+    "partner": 0,
+    "regular_attempts": 0,
+    "awards": 0
+  },
+  "partnerCatalog": 30,
+  "partnerPreselection": 2,
+  "released": true,
+  "studentEntryOpen": false,
+  "personalPassed": true,
+  "partnerPassed": false,
+  "partnerDualStatus": "deferred-by-user",
+  "stats": [
+    {
+      "exam": 1,
+      "subject": "chinese",
+      "fields": 130,
+      "guide": 35,
+      "sample": 6,
+      "opened": 5,
+      "played": 0
+    },
+    {
+      "exam": 1,
+      "subject": "english",
+      "fields": 145,
+      "guide": 33,
+      "sample": 6,
+      "opened": 4,
+      "played": 5
+    },
+    {
+      "exam": 1,
+      "subject": "math",
+      "fields": 86,
+      "guide": 86,
+      "sample": 3,
+      "opened": 3,
+      "played": 0
+    },
+    {
+      "exam": 1,
+      "subject": "science",
+      "fields": 120,
+      "guide": 101,
+      "sample": 6,
+      "opened": 6,
+      "played": 0
+    },
+    {
+      "exam": 1,
+      "subject": "social",
+      "fields": 150,
+      "guide": 100,
+      "sample": 6,
+      "opened": 5,
+      "played": 0
+    },
+    {
+      "exam": 2,
+      "subject": "chinese",
+      "fields": 118,
+      "guide": 0,
+      "sample": 6,
+      "opened": 0,
+      "played": 0
+    },
+    {
+      "exam": 2,
+      "subject": "english",
+      "fields": 129,
+      "guide": 14,
+      "sample": 6,
+      "opened": 3,
+      "played": 3
+    },
+    {
+      "exam": 2,
+      "subject": "math",
+      "fields": 83,
+      "guide": 83,
+      "sample": 3,
+      "opened": 3,
+      "played": 0
+    },
+    {
+      "exam": 2,
+      "subject": "science",
+      "fields": 114,
+      "guide": 65,
+      "sample": 6,
+      "opened": 6,
+      "played": 0
+    },
+    {
+      "exam": 2,
+      "subject": "social",
+      "fields": 150,
+      "guide": 25,
+      "sample": 6,
+      "opened": 4,
+      "played": 0
+    }
+  ],
+  "assets": {
+    "workerImages": 474,
+    "audio": 77
+  },
+  "hashes": {
+    "mapped1": "f0e8f8c5e8639fedd8fdb7cb3b8e7f241c48a087d2b174ad471be1207e4bfa1b",
+    "mapped2": "0236c27efca2f1afbe4dab5dd6848ec55fae2a9732783196ffe6334f6833c18d",
+    "proof1": "a2debbb6d95f9ad33451ac539bf5f3e1a2b56820fa7fe2aa2c874179546aa8bd",
+    "proof2": "e37d36cceed166dd4af82c6dd1f220909adf4b854bba7fbb138717c980ca4d9d",
+    "reviews": "9a777b775f86205da06d66137bcb074a44c401c7cd43e648a65188a912c5a4b1",
+    "partner": "953e5e9e68ee75c0e57df4a5145be0a1c773ed7b0332b530d90a1c86e7f052cd",
+    "tables": "91f73ddd353a8be8ae26afc5f85f9202a3d7287d828a2f2839e66036c28f30ae",
+    "freeze-qa": "2a17f8cf08c1efcbbf52231f0b42ba4d6625576a6062b19f0784d1f9d9be175f",
+    "media-proof": "8f313716983434f9c603b6eb29b82c901c327b2347af0f19af9cf56d6b534f86",
+    "audio-storage": "e6b93da033f887e44a877dde19a739ec943c8645883543c11f741a2df0aba9fb",
+    "worker-http": "45e7065c591bafb1c136838cb09ab29b1086c49a0f2938b5edb6a26ad5989aac",
+    "sample": "5db7e0d7f93e3a08551e977dd300e4b3cb98d8cb7067756e2828dab5128d2246",
+    "personal-readback": "6c31e78cff574d6dc75f945b1286f5334027bcdc8f26c4dea06f41308fe81f28",
+    "freeze-released": "2a17f8cf08c1efcbbf52231f0b42ba4d6625576a6062b19f0784d1f9d9be175f",
+    "final-state": "18ac32d514df3753bfdd4eaf0ecf0c9a4aab42be340d88fd462177aa76766602",
+    "catalog-02": "c4661f62134dd3f73601265d80610dbbac164d0fde88c9938edb3188ca3f5788",
+    "ready-partner-02": "168777a4dcf9dffb10323726f4192586a98418daf04cc697eac2d69918666aa6",
+    "post-media": "cf2f48b24998bda3762c54c14a3eb1b0f135cd99960b50e25e042647c9fd4c1d",
+    "deployed": "b06226b0e935f45181190476856b97c3be0c76e363aed6234c8ae35d4a0d98e5"
+  }
+}

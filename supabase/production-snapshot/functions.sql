@@ -1417,7 +1417,7 @@ $function$;
 revoke all on function partner_pilot.can_access() from public, anon, authenticated, service_role;
 grant execute on function partner_pilot.can_access() to postgres;
 
--- partner_pilot.claim_award(uuid)  md5=14d6ba7051b5ee3103c13e1030384ce8
+-- partner_pilot.claim_award(uuid)  md5=a44f8422085dfd72cf8f65705d5c7ace
 CREATE OR REPLACE FUNCTION partner_pilot.claim_award(rid uuid)
  RETURNS void
  LANGUAGE plpgsql
@@ -1429,6 +1429,9 @@ begin
  select * into strict r from partner_pilot.rooms where id=rid for update;
  if not exists(select 1 from partner_pilot.members where room_id=rid and user_id=auth.uid()) then raise exception 'NOT_MEMBER';end if;
  if not r.finished or not partner_pilot.source_allowed(r.paper,true) then return;end if;
+ if exists(select 1 from partner_pilot.papers pp join public.quiz_past_papers s on s.id=pp.past_meta->>'sourcePaper'
+           where pp.id=r.paper and s.grade=9 and s.school_year=115 and s.semester=2 and not s.enabled)
+ then return;end if;
  snap:=partner_pilot.learning_snapshot(rid);
  if coalesce((snap#>>'{exercise,gradedTotal}')::int,0)=0 or (snap#>>'{exercise,correct}')::int*100<(snap#>>'{exercise,gradedTotal}')::int*60 then return;end if;
  select * into strict p from partner_pilot.papers where id=r.paper;
@@ -5205,7 +5208,7 @@ grant execute on function public.quiz_past_action(text,jsonb) to postgres;
 grant execute on function public.quiz_past_action(text,jsonb) to authenticated;
 grant execute on function public.quiz_past_action(text,jsonb) to service_role;
 
--- quiz_past_action_before_drafts(text,jsonb)  md5=62a8f2a6bdab8fb11a8b190575d6e4c1
+-- quiz_past_action_before_drafts(text,jsonb)  md5=80b2d3459324506cd1b39bac212c410b
 CREATE OR REPLACE FUNCTION public.quiz_past_action_before_drafts(p_action text, p_data jsonb DEFAULT '{}'::jsonb)
  RETURNS jsonb
  LANGUAGE plpgsql
@@ -5228,7 +5231,9 @@ begin
  select * into paper from public.quiz_past_papers where id=p_data->>'paper_id' for share;
  if not paper.enabled then qa_version:=public.quiz_past_acceptance_version(paper.id);end if;
  if paper.id is null or (not paper.enabled and qa_version is null)
-    or paper.grade<>(identity->>'grade')::integer or paper.school_year<>115 or paper.semester<>1
+    or paper.grade<>(identity->>'grade')::integer or paper.school_year<>115 or (paper.semester<>1 and not (
+      paper.grade=9 and paper.semester=2 and qa_version is not null
+    ))
  then raise exception 'paper_unavailable';end if;
  if p_action in('start','restart') then
   rid:=(p_data->>'request_id')::uuid;if rid is null then raise exception 'invalid_request';end if;
@@ -6924,14 +6929,20 @@ end $function$;
 revoke all on function partner_pilot.snapshot(uuid) from public, anon, authenticated, service_role;
 grant execute on function partner_pilot.snapshot(uuid) to postgres;
 
--- partner_pilot.source_allowed(text,boolean)  md5=26bb60da71915052db82c85e533fbef7
+-- partner_pilot.source_allowed(text,boolean)  md5=697af0615d390bdc45ed79f7bf94bff2
 CREATE OR REPLACE FUNCTION partner_pilot.source_allowed(pid text, continuing boolean DEFAULT false)
  RETURNS boolean
  LANGUAGE sql
  STABLE SECURITY DEFINER
  SET search_path TO ''
 AS $function$
- select exists(select 1 from partner_pilot.papers p join auth.users u on u.id=auth.uid() join public.student_enrollments e on e.email=lower(u.email) and e.school_year=115 where p.id=pid and p.enabled and p.is_real and left(e.class_code,1)=p.grade::text and case when p.origin='self' then p.total in (10,20) and exists(select 1 from partner_pilot.rooms r join partner_pilot.members m on m.room_id=r.id where r.paper=p.id and m.user_id=auth.uid()) when p.past_meta is not null then exists(select 1 from public.quiz_past_papers s where s.id=p.past_meta->>'sourcePaper' and s.enabled and s.grade=p.grade and (continuing or exists(select 1 from partner_pilot.allocation_specs a where a.version=p.source_version)) and (continuing or s.active_version=p.source_version)) else p.total in (10,20) and exists(select 1 from partner_pilot.paper_sources ps join public.quiz_sessions s on s.id=ps.session_id where ps.paper_id=p.id and s.status='open' and s.library_visible and s.access_mode='practice' and s.school_year=115 and public.quiz_session_class_allowed(s.id,e.class_code) and (continuing or s.version_id=p.source_version)) end)
+ select exists(select 1 from partner_pilot.papers p join auth.users u on u.id=auth.uid() join public.student_enrollments e on e.email=lower(u.email) and e.school_year=115 where p.id=pid and p.enabled and p.is_real and left(e.class_code,1)=p.grade::text and case when p.origin='self' then p.total in (10,20) and exists(select 1 from partner_pilot.rooms r join partner_pilot.members m on m.room_id=r.id where r.paper=p.id and m.user_id=auth.uid()) when p.past_meta is not null then exists(select 1 from public.quiz_past_papers s where s.id=p.past_meta->>'sourcePaper' and s.grade=p.grade and (
+    (s.enabled and (continuing or exists(select 1 from partner_pilot.allocation_specs a where a.version=p.source_version)) and (continuing or s.active_version=p.source_version))
+    or (s.school_year=115 and s.semester=2 and s.grade=9 and not s.enabled and s.active_version is null
+        and p.source_version=public.quiz_past_acceptance_version(s.id)
+        and exists(select 1 from partner_pilot.allocation_specs a where a.version=p.source_version
+                   and a.source_paper=s.id and a.document_sha=p.source_sha))
+   )) else p.total in (10,20) and exists(select 1 from partner_pilot.paper_sources ps join public.quiz_sessions s on s.id=ps.session_id where ps.paper_id=p.id and s.status='open' and s.library_visible and s.access_mode='practice' and s.school_year=115 and public.quiz_session_class_allowed(s.id,e.class_code) and (continuing or s.version_id=p.source_version)) end)
 $function$;
 revoke all on function partner_pilot.source_allowed(text,boolean) from public, anon, authenticated, service_role;
 grant execute on function partner_pilot.source_allowed(text,boolean) to postgres;
