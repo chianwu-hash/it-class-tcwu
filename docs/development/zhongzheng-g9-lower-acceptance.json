@@ -1,10 +1,10 @@
 {
   "formalReadback": {
     "papers": 30,
-    "enabled": 0,
-    "matching": 0,
-    "study": 0,
-    "maps": 0,
+    "enabled": 30,
+    "matching": 30,
+    "study": 30,
+    "maps": 30,
     "grants": 0,
     "partner": 0,
     "regular_attempts": 0,
@@ -12,10 +12,11 @@
   },
   "partnerCatalog": 30,
   "partnerPreselection": 2,
-  "released": false,
+  "released": true,
   "studentEntryOpen": false,
   "personalPassed": true,
   "partnerPassed": false,
+  "partnerDualStatus": "deferred-by-user",
   "stats": [
     {
       "exam": 1,
@@ -126,8 +127,11 @@
     "worker-http": "45e7065c591bafb1c136838cb09ab29b1086c49a0f2938b5edb6a26ad5989aac",
     "sample": "5db7e0d7f93e3a08551e977dd300e4b3cb98d8cb7067756e2828dab5128d2246",
     "personal-readback": "6c31e78cff574d6dc75f945b1286f5334027bcdc8f26c4dea06f41308fe81f28",
-    "final-state": "1eb97b0697f719eb2e00819001706d0e9a242b91417f83485f8ea50b3812e0fd",
+    "freeze-released": "2a17f8cf08c1efcbbf52231f0b42ba4d6625576a6062b19f0784d1f9d9be175f",
+    "final-state": "18ac32d514df3753bfdd4eaf0ecf0c9a4aab42be340d88fd462177aa76766602",
     "catalog-02": "c4661f62134dd3f73601265d80610dbbac164d0fde88c9938edb3188ca3f5788",
-    "ready-partner-02": "168777a4dcf9dffb10323726f4192586a98418daf04cc697eac2d69918666aa6"
+    "ready-partner-02": "168777a4dcf9dffb10323726f4192586a98418daf04cc697eac2d69918666aa6",
+    "post-media": "cf2f48b24998bda3762c54c14a3eb1b0f135cd99960b50e25e042647c9fd4c1d",
+    "deployed": "b06226b0e935f45181190476856b97c3be0c76e363aed6234c8ae35d4a0d98e5"
   }
 }
