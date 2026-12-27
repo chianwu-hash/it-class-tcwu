@@ -1,0 +1,29 @@
+{
+  "totals": {
+    "1": {
+      "practice": 100,
+      "fields": 631,
+      "refs": 379,
+      "manual": 21,
+      "sample": 27
+    },
+    "2": {
+      "practice": 55,
+      "fields": 594,
+      "refs": 203,
+      "manual": 11,
+      "sample": 27
+    }
+  },
+  "sha256": {
+    "upstream": "59f21fd60e23cefc50f80bf78b0f543fe0989614a05e9603f952076e78e3d1ba",
+    "partner": "44ea785b0f416a011e4a52dced85a58c78c06ce04ca30b46aa5af04f10210c58",
+    "live-guides": "202067341b74abf5f4d715d20690e21b303747873c55312dc5c4e102acbaefd6",
+    "docs": "cd10bea4641cf5ab0960dd933028520f196531d2a2e842adffbf453b76042f84",
+    "pool": "8321f33edf2ba8ee85b5dbe7843a75374f04a12b377908e439f7c08b3c0ecba0",
+    "mapped1": "069c9c6b9b6194e2811ba390346d34ead9da7bc64d9af6b866e11345dae7b429",
+    "proof1": "94c334bb98d800f398608cbcae90fb8be16a511a7e884d9e745bd71dff0e4042",
+    "mapped2": "8d2cc634db6df12ca654de5727b89be8425ad9165993f1e4ed394f3bfdd5ec10",
+    "proof2": "0d5ac47731afa6cc31c19cf035b3f6e2202da487f09abc8c9104b6bfb0426e0c"
+  }
+}
