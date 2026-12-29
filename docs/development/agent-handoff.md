@@ -1,5 +1,7 @@
 ## 發布登記
 
+- 三年級第 18 週新年賀卡已發布（#831、#832）。正式站 14 檔讀回一致，六關與努力樹目錄已登記。第 17 週聖誕樹和第 18 週賀卡均對全部三年級收件，教師依兩週作品核對過關與加分。
+
 - 2026-12-27 [中正九下考古卷總帳與收據](zhongzheng-grade9-lower-exams.md) 已更新。九下 30 卷、1,225 欄已啟用固定版本，學生入口維持關閉。542 欄掛教冊，683 欄附 AI 解析及範圍。
 
 - 2026-12-26 [九下 35 筆逐題複核、總帳與正式收據](quiz-g9-second-semester.md) 已完成。新增 21 題，14 筆保留。21 題均核對教冊頁，抽驗 12 題、正式逐題讀回及七科組卷通過。九下累計 4,823 題。沿用正式網站與資料庫函式。
@@ -12,7 +14,7 @@
 
 | 狀態 | 執行者 | 開始時間UTC | main來源 | 基準部署 | 預期異動 | 結果／回滾 |
 |---|---|---|---|---|---|---|
-| 發布中 | codex-g3w18-1229 | 2026-12-29T13:58:52.8838199Z | 待合併 | dpl_A25aZcYhDAyaqA2vNK2oC2DatRzF | 三年級第 18 週新年賀卡、六關與週次入口 | 第 17 週保留補交 |
+| 已完成 | codex-g3w18-1229 | 2026-12-29T14:01:09.074Z | `8a737a4` | `dpl_A25aZcYhDAyaqA2vNK2oC2DatRzF` | admin-progress.html、grade3/115-1/index.html、grade3/115-1/navbar.js、shared/reward-tree-config.js、grade3/115-1/partner-practice.html、grade3/115-1/past-exam.html、grade3/115-1/quiz-library.html、grade3/115-1/quiz.html、grade4/115-1/partner-practice.html、grade4/115-1/past-exam.html、grade4/115-1/quiz-library.html、grade4/115-1/quiz.html、grade6/115-1/partner-practice.html、grade6/115-1/past-exam.html、grade6/115-1/quiz-library.html、grade6/115-1/quiz.html、grade9/115-1/partner-practice.html、grade9/115-1/past-exam.html、grade9/115-1/quiz-library.html、grade9/115-1/quiz.html、shared/quiz-workshop/generated/assets.json、+grade3/115-1/week18-content.mjs、+grade3/115-1/week18.css、+grade3/115-1/week18.html、+grade3/115-1/week18.js、+grade3/LessonPlan/115-1/Week 18.md、+grade3/115-1/images/week18/lantern-basic.webp、+grade3/115-1/images/week18/lantern-bonus.webp、+grade3/115-1/images/week18/rocket-basic.webp、+grade3/115-1/images/week18/rocket-bonus.webp | `dpl_6uMxc5cwX6UXutKnqubpjUudndcM`／回滾 `dpl_A25aZcYhDAyaqA2vNK2oC2DatRzF`（eolOnly 0） |
 | 已完成 | codex-g9s2-1226 | 2026-12-26T03:30:42.551Z | `b394843` | `dpl_vbDBB1Neztsq2WcYPRAHSCUVmS6S` | grade3/115-1/partner-practice.html、grade3/115-1/past-exam.html、grade3/115-1/quiz-library.html、grade3/115-1/quiz.html、grade4/115-1/partner-practice.html、grade4/115-1/past-exam.html、grade4/115-1/quiz-library.html、grade4/115-1/quiz.html、grade6/115-1/partner-practice.html、grade6/115-1/past-exam.html、grade6/115-1/quiz-library.html、grade6/115-1/quiz.html、grade9/115-1/partner-practice.html、grade9/115-1/past-exam.html、grade9/115-1/quiz-library.html、grade9/115-1/quiz.html、shared/quiz-library.mjs、shared/quiz-practice-scope.mjs、shared/quiz-workshop/generated/assets.json | `dpl_A25aZcYhDAyaqA2vNK2oC2DatRzF`／回滾 `dpl_vbDBB1Neztsq2WcYPRAHSCUVmS6S`（eolOnly 0） |
 
 - [七上至九上自然公式與化學式](quiz-science-display.md) 發布中（codex-science-1220）。新增 595 筆停用暫存已逐欄讀回。實際發布狀態、啟用及個人與夥伴驗收見[同批固定收據](https://github.com/chianwu-hash/it-class-tcwu/pull/803#issuecomment-7880928994)。
