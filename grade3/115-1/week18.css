@@ -1,0 +1,53 @@
+@import url('./week17.css?v=20261224-guide');
+
+[data-theme][hidden] { display: none !important; }
+.receipt, .year-help {
+    display: flex;
+    align-items: center;
+    gap: 12px 20px;
+}
+.receipt {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background: #fffbeb;
+    color: #78350f;
+    border: 2px solid #fde68a;
+    padding: 12px 18px;
+    border-radius: 16px;
+}
+.receipt p { margin: 0; }
+.receipt a { font-weight: 900; color: #6d28d9; text-decoration: underline; }
+.choices {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 20px 0;
+}
+.choices button {
+    font-size: clamp(18px, 2.3vw, 24px);
+    font-weight: 900;
+    background: #f0fdfa;
+    color: #115e59;
+    border: 3px solid #5eead4;
+    border-radius: 18px;
+    padding: 12px 6px;
+    cursor: pointer;
+}
+.choices button[aria-pressed="true"] {
+    color: white;
+    background: #047857;
+    border-color: #065f46;
+    box-shadow: 0 4px 0 #064e3b;
+}
+.choices button[aria-pressed="true"]::before { content: "✓ "; color: #fef08a; }
+.choices button:hover { border-color: #0f766e; }
+.choices button:focus-visible { outline: 4px solid #f59e0b; outline-offset: 4px; }
+.shape-chips { margin: 16px 0 22px; }
+.sample-tip { text-align: center; color: #475569; font-weight: 700; margin-top: 12px; }
+.year-help { margin-top: 12px; }
+.year-help button { min-width: 170px; }
+@media (max-width: 580px) {
+    .choices { gap: 8px; }
+    .choices button { font-size: 16px; padding: 12px 2px; }
+    .year-help { flex-direction: column; align-items: stretch; }
+}
