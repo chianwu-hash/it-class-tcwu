@@ -49,53 +49,36 @@
       <div class="card-body">
         <div class="receipt">
           <p>第 17 週聖誕樹、第 18 週賀卡，<strong>交一週就過關，兩週都交再加分！</strong></p>
-          <a href="homework.html">查收或補交聖誕樹 <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a href="homework.html">先登入查收｜找樹最多一分鐘，找不到就畫賀卡 <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
         </div>
         <div class="choices" role="group" aria-label="選擇賀卡主題">
           <button type="button" data-choice="lantern" aria-pressed="true"><span>🏮 我要畫紅燈籠</span></button>
           <button type="button" data-choice="rocket" aria-pressed="false"><span>🚀 我要畫火箭</span></button>
         </div>
-        <div class="sample-grid" data-theme="lantern">
-          <div class="sample-card sample-basic">
-            <span class="sample-badge">紅燈籠・基本過關版</span>
-            <figure>
-              <a class="infographic-link" href="images/week18/lantern-basic.webp" data-image-lightbox aria-haspopup="dialog" aria-label="放大紅燈籠基本過關版">
-                <img src="images/week18/lantern-basic.webp" width="1280" height="720" alt="白底紅燈籠、金色流蘇和黑色 2027">
-              </a>
-              <figcaption>畫一盞燈籠，打上 2027 就能交。</figcaption>
-            </figure>
-          </div>
-          <div class="sample-card sample-bonus">
-            <span class="sample-badge">紅燈籠・加碼挑戰版</span>
-            <figure>
-              <a class="infographic-link" href="images/week18/lantern-bonus.webp" data-image-lightbox aria-haspopup="dialog" aria-label="放大紅燈籠加碼挑戰版">
-                <img src="images/week18/lantern-bonus.webp" width="1280" height="720" alt="淺藍底、紅燈籠、2027、三顆金星和新年快樂">
-              </a>
-              <figcaption>換上藍天，加三顆星和祝福。</figcaption>
-            </figure>
-          </div>
-        </div>
-        <div class="sample-grid" data-theme="rocket" hidden>
-          <div class="sample-card sample-basic">
-            <span class="sample-badge">火箭・基本過關版</span>
-            <figure>
-              <a class="infographic-link" href="images/week18/rocket-basic.webp" data-image-lightbox aria-haspopup="dialog" aria-label="放大火箭基本過關版">
-                <img src="images/week18/rocket-basic.webp" width="1307" height="740" alt="白底、紅色尖頭的藍色火箭、2027、新年快樂和星星">
-              </a>
-              <figcaption>只要火箭和 2027。星星、祝福語都選做！</figcaption>
-            </figure>
-          </div>
-          <div class="sample-card sample-bonus">
-            <span class="sample-badge">火箭・加碼挑戰版</span>
-            <figure>
-              <a class="infographic-link" href="images/week18/rocket-bonus.webp" data-image-lightbox aria-haspopup="dialog" aria-label="放大火箭加碼挑戰版">
-                <img src="images/week18/rocket-bonus.webp" width="1307" height="740" alt="藍天白雲中的火箭、星星和 2027 新年快樂">
-              </a>
-              <figcaption>把白底變藍天，再加兩朵白雲。</figcaption>
-            </figure>
-          </div>
-        </div>
-        <p class="sample-tip">點圖可以放大。先交基本版，有時間再加裝飾。</p>
+        <figure style="max-width:560px;margin:0 auto;text-align:center">
+          <div data-theme="lantern"><svg viewBox="0 0 480 200" width="100%" role="img" aria-label="基本版，紅色橢圓上加黃色矩形，右邊寫 2027" style="background:white;border:2px solid #cbd5e1;border-radius:14px">
+            <g stroke="#111" stroke-width="4">
+              <g class="basic-lantern">
+                <ellipse cx="115" cy="108" rx="84" ry="66" fill="#ed1c24"/>
+                <rect x="72" y="29" width="86" height="20" fill="#ffc90e"/>
+              </g>
+
+            </g>
+            <text x="232" y="130" font-size="86" font-family="Arial,sans-serif" font-weight="bold" fill="#111">2027</text>
+          </svg></div>
+          <div data-theme="rocket" hidden><svg viewBox="0 0 480 200" width="100%" role="img" aria-label="基本版，淺藍圓角矩形上加紅色三角形，右邊寫 2027" style="background:white;border:2px solid #cbd5e1;border-radius:14px">
+            <g stroke="#111" stroke-width="4">
+
+              <g class="basic-rocket">
+                <rect x="74" y="69" width="82" height="109" rx="12" fill="#99d9ea"/>
+                <path d="M115 18 L62 79 H168 Z" fill="#ed1c24"/>
+              </g>
+            </g>
+            <text x="232" y="130" font-size="86" font-family="Arial,sans-serif" font-weight="bold" fill="#111">2027</text>
+          </svg></div>
+          <figcaption><strong>基本過關版｜</strong><span data-theme="lantern">紅燈身＋一個金蓋</span><span data-theme="rocket" hidden>淺藍機身＋紅尖頭</span>＋2027</figcaption>
+        </figure>
+        <p class="sample-tip">畫好就<a class="text-link" href="#submit-work">存檔交作業</a>，不用等全班。看到「已繳交・待評」再挑戰。</p>
       </div>
     </section>
     <section id="draw-steps" class="card card-sky">
@@ -109,11 +92,7 @@
           </div>
           <div class="shape-chip">
             <svg width="60" height="42" viewBox="0 0 60 42" stroke="#111827" stroke-width="3" aria-hidden="true"><rect x="5" y="11" width="50" height="20" fill="#ffc90e"/></svg>
-            <span class="shape-name">矩形</span><span class="shape-use">上下金蓋和穗子</span>
-          </div>
-          <div class="shape-chip">
-            <svg width="60" height="42" viewBox="0 0 60 42" stroke="#111827" stroke-width="3" aria-hidden="true"><path d="M30 2V40"/></svg>
-            <span class="shape-name">線條</span><span class="shape-use">掛燈籠的繩子</span>
+            <span class="shape-name">矩形</span><span class="shape-use">一個金蓋</span>
           </div>
           <div class="shape-chip">
             <svg width="60" height="42" viewBox="0 0 60 42" stroke="#111827" stroke-width="3" aria-hidden="true"><text x="30" y="35" font-size="38" stroke="none" fill="#111827" text-anchor="middle">A</text></svg>
@@ -127,11 +106,7 @@
           </div>
           <div class="shape-chip">
             <svg width="60" height="42" viewBox="0 0 60 42" stroke="#111827" stroke-width="3" aria-hidden="true"><path d="M30 3L52 39H8Z" fill="#ed1c24"/></svg>
-            <span class="shape-name">三角形</span><span class="shape-use">火箭頭和機翼</span>
-          </div>
-          <div class="shape-chip">
-            <svg width="60" height="42" viewBox="0 0 60 42" stroke="#111827" stroke-width="3" aria-hidden="true"><ellipse cx="18" cy="21" rx="13" ry="13" fill="white"/><ellipse cx="46" cy="21" rx="9" ry="16" fill="#ff7f27"/></svg>
-            <span class="shape-name">橢圓形</span><span class="shape-use">圓窗和火焰</span>
+            <span class="shape-name">三角形</span><span class="shape-use">火箭尖頭</span>
           </div>
           <div class="shape-chip">
             <svg width="60" height="42" viewBox="0 0 60 42" stroke="#111827" stroke-width="3" aria-hidden="true"><text x="30" y="35" font-size="38" stroke="none" fill="#111827" text-anchor="middle">A</text></svg>
@@ -171,35 +146,28 @@
             <div class="step-card-header">
               <div class="step-card-title-group">
                 <span class="step-badge">步驟 2</span>
-                <h3><span data-theme="lantern">金蓋、穗子和吊繩</span><span data-theme="rocket" hidden>裝上尖頭、機翼和圓窗</span></h3>
+                <h3><span data-theme="lantern">加一個金蓋</span><span data-theme="rocket" hidden>裝上尖頭</span></h3>
               </div>
               <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
             </div>
             <div class="step-card-body">
-              <div data-theme="lantern">
-                <div class="action-path"><span class="action-chip">選「矩形」</span><span class="path-arrow" aria-hidden="true">➜</span><span class="action-chip chip-teal">右鍵點黃色</span><span class="path-arrow" aria-hidden="true">➜</span><span class="action-chip chip-strong">左鍵拉出三條穗子</span></div>
-                <p>每畫完一條就點空白處固定。穗子畫在燈籠下方，長短不同也沒關係。再畫上、下兩個扁扁的黃矩形，讓下蓋壓住穗子頂端。</p>
-                <p>最後選「線條」，從上蓋往上拉一條黑色吊繩。</p>
-              </div>
-              <div data-theme="rocket" hidden>
-                <div class="action-path"><span class="action-chip">選「三角形」</span><span class="path-arrow" aria-hidden="true">➜</span><span class="action-chip chip-teal">右鍵點紅色</span><span class="path-arrow" aria-hidden="true">➜</span><span class="action-chip chip-strong">左鍵畫尖頭和兩片機翼</span></div>
-                <p>大三角形蓋在機身上方，兩個小三角形放在左右下方。每畫完一個就點空白處固定。</p>
-                <p>換「橢圓形」，右鍵點白色，左鍵在機身畫圓窗。<strong>先點空白處固定圓窗</strong>，再右鍵點橘色，左鍵在底下畫火焰。畫完也要點空白處。</p>
-              </div>
+              <p data-theme="lantern">選「矩形」，右鍵點黃色，左鍵在燈身上方畫一個扁扁的金蓋。點空白處固定。</p>
+              <p data-theme="rocket" hidden>選「三角形」，右鍵點紅色，左鍵畫一個尖頭，底邊蓋住機身上端。點空白處固定。</p>
+              <p><strong>主角完成！直接打 2027。</strong>先不用加裝飾。</p>
             </div>
           </li>
           <li class="step-card" data-main-step="3">
             <div class="step-card-header">
               <div class="step-card-title-group">
                 <span class="step-badge">步驟 3</span>
-                <h3>打上大大的 2027</h3>
+                <h3>打上看得清楚的 2027</h3>
               </div>
               <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
             </div>
             <div class="step-card-body">
               <div class="action-path"><span class="action-chip">左鍵點深色小色票，點「A」</span><span class="path-arrow" aria-hidden="true">➜</span><span class="action-chip chip-teal">在右邊拉寬文字框</span><span class="path-arrow" aria-hidden="true">➜</span><span class="action-chip chip-strong">切到「英」打 2027</span></div>
-              <p>把字號調大，也可以選粗體。四個數字都在同一行，再點框外固定。點到框外就不能直接改字了。</p>
-              <div class="year-help"><button type="button" class="copy-phrase-btn" data-copy-value="2027"><span class="copy-phrase-main">2027</span><span class="copy-phrase-sub" data-copy-feedback>點一下複製</span></button><p>打出注音了？也可以複製左邊的數字，回文字框按 <kbd>Ctrl</kbd>＋<kbd>V</kbd>。看不到 7，就把框拉寬。</p></div>
+              <p>四個數字都看得見就點框外固定，不用挑字型或調粗體。</p>
+              <div class="year-help"><button type="button" class="copy-phrase-btn" data-copy-value="2027"><span class="copy-phrase-main">2027</span><span class="copy-phrase-sub" data-copy-feedback>點一下複製</span></button><p>打不出來？直接複製左邊的數字，回文字框按 <kbd>Ctrl</kbd>＋<kbd>V</kbd>。看不到 7，就把框拉寬。</p></div>
               <div class="step-meta"><span class="book-chip">課本 p.144</span><a class="text-link" href="#submit-work">畫好了，先去交作業！</a></div>
             </div>
           </li>
@@ -227,7 +195,6 @@
                 <span class="path-arrow" aria-hidden="true">➜</span>
                 <span class="action-chip chip-strong">③ 直接按「存檔」</span>
               </div>
-
               <!-- 存檔 ➜ 上傳 4 格模擬視窗圖解 -->
               <div class="submit-guide-grid" role="group" aria-label="存檔與上傳交作業四步驟圖解">
                 <!-- 第 1 格：小畫家存檔 -->
@@ -248,9 +215,8 @@
                       </div>
                     </div>
                   </div>
-                  <p class="guide-cap">不用切注音打字！在「另存新檔」左邊點<strong>「圖片」</strong>，保留「未命名.png」，直接按右下角<strong>「存檔」</strong>。<br><span class="guide-sos">問你要不要取代？按「否」，請老師幫忙，別蓋掉舊圖。</span></p>
+                  <p class="guide-cap">不用切注音打字！在「另存新檔」左邊點<strong>「圖片」</strong>，若老師指定「第18週」資料夾就再點進去。保留「未命名.png」，直接按右下角<strong>「存檔」</strong>。<br><span class="guide-sos">問你要不要取代？按「否」，請老師幫忙，別蓋掉舊圖。</span></p>
                 </article>
-
                 <!-- 第 2 格：進交作業區選檔 -->
                 <article class="guide-panel">
                   <div class="guide-panel-head"><span class="guide-num">2</span><h4>找第 18 週，點虛線框選檔案</h4></div>
@@ -266,7 +232,6 @@
                   </div>
                   <p class="guide-cap">按下方紫色按鈕，確認是自己的學校帳號。賀卡找<strong>第 18 週</strong>，補交聖誕樹找<strong>第 17 週</strong>，再點<strong>虛線框</strong>打開檔案總管。</p>
                 </article>
-
                 <!-- 第 3 格：檔案總管找到圖 -->
                 <article class="guide-panel">
                   <div class="guide-panel-head"><span class="guide-num">3</span><h4>左邊點「圖片」➜ 選圖 ➜ 按「開啟」</h4></div>
@@ -284,9 +249,8 @@
                       </div>
                     </div>
                   </div>
-                  <p class="guide-cap">左邊點<strong>「圖片」</strong> ➜ 看縮圖，點選自己的作品（<code>未命名.png</code>）➜ 按右下角<strong>「開啟」</strong>。<br><span class="guide-sos">老師幫你另建資料夾了嗎？點進去找自己的圖。</span></p>
+                  <p class="guide-cap">左邊點<strong>「圖片」</strong> ➜ 看縮圖，點選自己的作品（<code>未命名.png</code>）➜ 按右下角<strong>「開啟」</strong>。<br><span class="guide-sos">如果存到「第18週」或老師幫你建的資料夾，記得點進去找。</span></p>
                 </article>
-
                 <!-- 第 4 格：一定要按確認上傳 -->
                 <article class="guide-panel guide-panel-alert">
                   <div class="guide-panel-head"><span class="guide-num">4</span><h4>一定要按「確認上傳交作業」！</h4></div>
@@ -302,7 +266,6 @@
                   <p class="guide-cap"><strong>看到檔名出現還沒交完喔！</strong>一定要按下<strong>「確認上傳交作業」</strong>，出現<strong>「已繳交・待評」</strong>才算交成功！</p>
                 </article>
               </div>
-
               <div class="submit-cta-box">
                 <div class="submit-cta-text">
                   <strong>存好檔了嗎？</strong>賀卡交<strong>第 18 週</strong>。檔名相同時，看縮圖選自己的作品。
@@ -310,17 +273,73 @@
                 <a class="action" href="homework.html"><i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i> 前往三年級交作業區</a>
               </div>
               <div class="alt-method">
-                <strong>收到了再加碼！</strong> 左鍵點淺藍色小色票，點工具區的油漆桶圖示，再點白底變藍天，數字 0 中間如果還是白色，就再點一下。 塗錯就按 <kbd>Ctrl</kbd>＋<kbd>Z</kbd>。
+                <strong>挑戰版｜收到作品後，選一樣試試就好。</strong>
+                <div data-theme="lantern">
+                  <p>選「矩形」，右鍵點黃色，在燈身下方畫一條細穗子，點空白處固定。再畫兩條，或試試下面的複製方法。</p>
+                <details class="alt-method">
+                  <summary style="cursor:pointer;font-weight:700">選做｜畫一條，變三條！複製一次，貼上兩次</summary>
+                  <ol style="list-style:decimal;margin:8px 0 8px 1.5em">
+                    <li>畫好第一條並點空白處固定後，點工具列左邊虛線方框下的小箭頭，選「矩形」。框住整條穗子，別框到紅燈籠。</li>
+                    <li>按 <kbd>Ctrl</kbd>＋<kbd>C</kbd> 複製一次，再按 <kbd>Ctrl</kbd>＋<kbd>V</kbd> 貼上。</li>
+                    <li>到<strong>畫布左上角</strong>找新穗子。從虛線框裡面按住左鍵，拖到第一條旁邊。放開後點空白處固定。</li>
+                    <li>再按一次 <kbd>Ctrl</kbd>＋<kbd>V</kbd>，拖好第三條，點空白處固定。不用再複製！</li>
+                  </ol>
+                  <p>第一條不見了？按 <kbd>Ctrl</kbd>＋<kbd>Z</kbd> 復原，也可以直接畫完另外兩條。</p>
+                </details>
+                  <p>回到「形狀」選「矩形」，畫下蓋壓住穗子頂端。再用「線條」從金蓋往上拉出吊繩。</p>
+                </div>
+                <p data-theme="rocket" hidden>選「三角形」，右鍵點紅色，在機身左右下方各畫一片機翼。換「橢圓形」，右鍵點白色，左鍵畫圓窗。再右鍵點橘色，左鍵畫火焰。每畫完一個就點空白處固定。</p>
+                <strong>想換背景嗎？</strong> 左鍵點淺藍色小色票，點工具區的油漆桶圖示，再點白底變藍天，數字 0 中間如果還是白色，就再點一下。 塗錯就按 <kbd>Ctrl</kbd>＋<kbd>Z</kbd>。
                 <p data-theme="lantern">選「五角星形」，左鍵點黑色恢復黑框，右鍵點黃色，左鍵畫三顆星。每畫完一顆就點空白處。再用「A」在年份下方貼上祝福。</p>
                 <p data-theme="rocket">選「橢圓形」，在白色小色票上先點一下左鍵，再點一下右鍵，讓框和裡面都變白。用左鍵拉幾個重疊的橢圓形當雲，每畫完一個就點空白處。左鍵選回深色再寫祝福。</p>
                 <div class="year-help"><button type="button" class="copy-phrase-btn" data-copy-value="新年快樂！"><span class="copy-phrase-main">新年快樂！</span><span class="copy-phrase-sub" data-copy-feedback>點一下複製</span></button><p>加裝飾不用重交。兩週都交才有加分。</p></div>
+                <p><strong>挑戰版範例</strong>　點圖可放大，不必全部畫完。</p>
+                <div class="sample-grid" data-theme="lantern">
+                  <div class="sample-card sample-basic">
+                    <span class="sample-badge">紅燈籠・白底挑戰</span>
+                    <figure>
+                      <a class="infographic-link" href="images/week18/lantern-basic.webp" data-image-lightbox aria-haspopup="dialog" aria-label="放大紅燈籠白底挑戰">
+                        <img src="images/week18/lantern-basic.webp" width="1280" height="720" alt="白底紅燈籠、金色流蘇和黑色 2027">
+                      </a>
+                      <figcaption>加下蓋、穗子和吊繩。</figcaption>
+                    </figure>
+                  </div>
+                  <div class="sample-card sample-bonus">
+                    <span class="sample-badge">紅燈籠・加碼挑戰版</span>
+                    <figure>
+                      <a class="infographic-link" href="images/week18/lantern-bonus.webp" data-image-lightbox aria-haspopup="dialog" aria-label="放大紅燈籠加碼挑戰版">
+                        <img src="images/week18/lantern-bonus.webp" width="1280" height="720" alt="淺藍底、紅燈籠、2027、三顆金星和新年快樂">
+                      </a>
+                      <figcaption>換上藍天，加三顆星和祝福。</figcaption>
+                    </figure>
+                  </div>
+                </div>
+                <div class="sample-grid" data-theme="rocket" hidden>
+                  <div class="sample-card sample-basic">
+                    <span class="sample-badge">火箭・白底挑戰</span>
+                    <figure>
+                      <a class="infographic-link" href="images/week18/rocket-basic.webp" data-image-lightbox aria-haspopup="dialog" aria-label="放大火箭白底挑戰">
+                        <img src="images/week18/rocket-basic.webp" width="1307" height="740" alt="白底、紅色尖頭的藍色火箭、2027、新年快樂和星星">
+                      </a>
+                      <figcaption>加機翼、圓窗和火焰，還能寫祝福。</figcaption>
+                    </figure>
+                  </div>
+                  <div class="sample-card sample-bonus">
+                    <span class="sample-badge">火箭・加碼挑戰版</span>
+                    <figure>
+                      <a class="infographic-link" href="images/week18/rocket-bonus.webp" data-image-lightbox aria-haspopup="dialog" aria-label="放大火箭加碼挑戰版">
+                        <img src="images/week18/rocket-bonus.webp" width="1307" height="740" alt="藍天白雲中的火箭、星星和 2027 新年快樂">
+                      </a>
+                      <figcaption>把白底變藍天，再加兩朵白雲。</figcaption>
+                    </figure>
+                  </div>
+                </div>
               </div>
             </div>
           </li>
         </ol>
       </div>
     </section>
-
     <!-- 快手任務（與第 15、16 週相同三欄） -->
     <section id="fast" class="card card-sky">
       <div class="card-heading"><span class="icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></span><h2>快手任務｜交完作業後選一項</h2></div>
@@ -350,7 +369,6 @@
         </div>
       </div>
     </section>
-
     <!-- WEEK18_TYPING -->
     <section id="typing" class="card card-amber">
       <div class="card-heading"><span class="icon"><i class="fa-solid fa-keyboard" aria-hidden="true"></i></span><h2>快手中英打｜拜訪火燒島 × I Can Read</h2></div>
