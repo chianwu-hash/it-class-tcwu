@@ -1,3 +1,4 @@
+import { initPaintRoster } from './paint-roster.mjs?v=20261229';
 import { initReading } from './reading-ui.js?v=20261002-bulk-review';
 import { initNavbarAuth } from './navbar-auth.js';
 import { isTeacher } from './auth.js';
@@ -21,6 +22,19 @@ const reviewUI = createHomeworkReview({
   isTeacher: () => isTeacher(session),
   onSaved: () => run(load)
 });
+const paint = initPaintRoster({
+  statuses: homeworkStatus,
+  read: (id, g) => call('roster', { assignment_id: id }, false, g),
+  review: (a, s) => reviewUI.openLatest(a, s.user_id, s.display_name, { drive_file_id: s.drive_file_id })
+});
+$('paint-toggle').addEventListener('click', () => {
+  const panel = $('paint-panel');
+  panel.hidden = !panel.hidden;
+  $('paint-toggle').setAttribute('aria-expanded', String(!panel.hidden));
+  if (panel.hidden) paint.clear();
+  else run(g => paint.refresh(assignments, g));
+});
+
 const reading = initReading({ root: $('reading-teacher-body'), teacher: true });
 function el(tag, text, cls) { const n = document.createElement(tag); if (text) n.textContent = text; if (cls) n.className = cls; return n; }
 function lock() {
@@ -126,6 +140,7 @@ async function showSelected(g) {
   const a = assignments.find(x => x.id === selected);
   renderSwitcher();
   if (!a) {
+    roster = null;
     $('roster-panel').hidden = true;
     return;
   }
@@ -162,6 +177,7 @@ async function showSelected(g) {
 }
 
 async function load(g) {
+  paint.clear();
   const data = await call('list', {}, false, g);
   assignments = [...data.assignments].sort((x, y) => Number(y.week_code) - Number(x.week_code) || String(y.created_at || '').localeCompare(String(x.created_at || '')));
   status.textContent = `共 ${assignments.length} 份作業。單檔上限 ${Math.floor(data.max_file_bytes / 1048576)} MB，點選上方作業即可立即切換收件牆。`;
@@ -169,6 +185,7 @@ async function load(g) {
     selected = pickDefaultAssignment(assignments)?.id || null;
   }
   await showSelected(g);
+  await paint.refresh(assignments, g, roster);
 }
 
 async function loadRoster(g) {
@@ -215,7 +232,9 @@ function renderRoster() {
         button.addEventListener('click', () => run(async current => {
           await homeworkRequest(session, 'save', { assignment_id: a.id, upload_id: s.upload_id, status: code }, false, true);
           if (current !== generation) return;
+          paint.clear();
           await loadRoster(current);
+          await paint.refresh(assignments, current, roster);
           const msg = code === 'submitted' ? '已收回評比，恢復待評；作品、批註與回饋保留，努力樹已同步。' : '評比與努力樹紀錄已同步保存。';
           status.textContent = msg; rosterNotice.textContent = msg;
         }));
@@ -261,13 +280,19 @@ $('create-homework').addEventListener('submit', e => {
 initNavbarAuth({
   onSessionResolved(next) {
     const changed = session?.user?.id !== next?.user?.id; session = next;
-    if (changed) { generation++; selected = null; roster = null; assignments = []; reviewUI.reset(); $('assignment-list').replaceChildren(); $('roster-panel').hidden = true; rosterNotice.textContent = ''; }
+    if (changed) { generation++; paint.reset(); selected = null; roster = null; assignments = []; reviewUI.reset(); $('assignment-list').replaceChildren(); $('roster-panel').hidden = true; rosterNotice.textContent = ''; }
     const ok = isTeacher(session);
     $('teacher-tools').hidden = !ok;
     if (changed) reading.setSession(ok ? session : null);
     lock();
     if (!session?.user) { status.textContent = '請先登入網站教師帳號（chianwu@gmail.com）。'; return; }
     if (!ok) { status.textContent = '這個帳號沒有教師收件權限。'; return; }
-    if (changed) setTimeout(() => run(load), 0);
+    if (changed) {
+      if (location.hash === '#paint-panel') {
+        $('paint-panel').hidden = false;
+        $('paint-toggle').setAttribute('aria-expanded', 'true');
+      }
+      setTimeout(() => run(load), 0);
+    }
   }
 });

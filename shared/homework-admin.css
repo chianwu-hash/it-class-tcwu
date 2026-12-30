@@ -277,3 +277,34 @@
     max-width: none;
   }
 }
+
+/* 三年級小畫家兩週總表 */
+#paint-panel { border-top: 4px solid #6045b8; }
+#paint-panel .note { margin: 8px 0 12px; }
+.paint-tools, #paint-counts { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.paint-tools select { width: 112px; font-weight: 700; }
+.paint-tools input { width: 180px; margin-left: auto; }
+#paint-counts button { color: #443279; background: #f1eefb; font-weight: 700; }
+#paint-counts button[aria-pressed="true"] { background: #51399f; color: #fff; }
+.paint-scroll { max-height: 62vh; overflow: auto; border: 1px solid #dde2ee; border-radius: 12px; }
+.paint-scroll table { width: 100%; border-collapse: collapse; table-layout: fixed; text-align: center; }
+.paint-scroll th, .paint-scroll td { padding: 6px; border-bottom: 1px solid #e6e9f1; overflow-wrap: anywhere; }
+.paint-scroll th:first-child { width: 29%; text-align: left; padding-left: 16px; }
+.paint-scroll thead th { position: sticky; top: 0; background: #f1f3fa; color: #414c68; }
+.paint-scroll tr:hover { background: #f7f8ff; }
+.paint-scroll button.paint-review { padding: 6px 10px; text-decoration: underline; text-underline-offset: 3px; }
+.paint-scroll .submitted { color: #164e8c; background: #e4f2ff; }
+.paint-scroll .needs_revision { color: #97330c; background: #ffead7; font-weight: bold; }
+.paint-scroll .passed { color: #106541; background: #def7eb; }
+.paint-scroll td:last-child { font-weight: 800; }
+.paint-missing { color: #b32341; }
+.paint-passed { color: #117052; }
+.paint-bonus { color: #6640bb; }
+@media (max-width: 700px) {
+  #paint-panel { padding: 12px; }
+  #paint-counts { order: 3; display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+  .paint-tools input { flex: 1; min-width: 112px; }
+  .paint-scroll table { font-size: 14px; }
+  .paint-scroll th:first-child, .paint-scroll td { padding: 6px 2px; }
+  .paint-scroll button.paint-review { padding: 8px 2px; }
+}
