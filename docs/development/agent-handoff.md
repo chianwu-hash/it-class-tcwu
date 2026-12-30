@@ -14,7 +14,7 @@
 
 | 狀態 | 執行者 | 開始時間UTC | main來源 | 基準部署 | 預期異動 | 結果／回滾 |
 |---|---|---|---|---|---|---|
-| 發布中 | codex-time-1230 | 2026-12-30T01:50:55.0543654Z | 待合併 | dpl_8PVE9upTkMSMcpu53jXknbYkgCVz | 三年級第 17、18 週精簡基本版與交件後挑戰 | 待驗收 |
+| 已完成 | codex-time-1230 | 2026-12-30T01:51:24.075Z | `f3f889f` | `dpl_8PVE9upTkMSMcpu53jXknbYkgCVz` | grade3/115-1/week17.html、grade3/115-1/week18.html、grade3/LessonPlan/115-1/Week 17.md、grade3/LessonPlan/115-1/Week 18.md | `dpl_9yTM2w5VB3Un1L6TgUGkzvxuh4Wv`／回滾 `dpl_8PVE9upTkMSMcpu53jXknbYkgCVz`（eolOnly 0） |
 | 已完成 | codex-right-1230 | 2026-12-30T01:27:06.839Z | `efa063e` | `dpl_Ej6KZPbdAeofGUBoLAAqpiZEUsoX` | grade3/115-1/week17.html、grade3/115-1/week18.html、grade3/LessonPlan/115-1/Week 17.md、grade3/LessonPlan/115-1/Week 18.md、+grade3/115-1/images/paint-right-click.png | `dpl_8PVE9upTkMSMcpu53jXknbYkgCVz`／回滾 `dpl_Ej6KZPbdAeofGUBoLAAqpiZEUsoX`（eolOnly 0） |
 | 已完成 | codex-paint-ui-1230 | 2026-12-30T01:12:26.003Z | `63d5294` | `dpl_9dcBn88RgaVeV5FQKupGVUNzV7MW` | grade3/115-1/week17.html、grade3/115-1/week18.html、grade3/LessonPlan/115-1/Week 17.md、grade3/LessonPlan/115-1/Week 18.md、+grade3/115-1/images/paint-shape-fill.png | `dpl_Ej6KZPbdAeofGUBoLAAqpiZEUsoX`／回滾 `dpl_9dcBn88RgaVeV5FQKupGVUNzV7MW`（eolOnly 0） |
 | 已完成 | codex-paint-1229 | 2026-12-30T00:13:58.571Z | `ec138c0` | `dpl_6uMxc5cwX6UXutKnqubpjUudndcM` | admin-homework.html、shared/homework-admin.css、shared/homework-teacher.js、+shared/paint-roster.mjs | `dpl_9dcBn88RgaVeV5FQKupGVUNzV7MW`／回滾 `dpl_6uMxc5cwX6UXutKnqubpjUudndcM`（eolOnly 0） |
