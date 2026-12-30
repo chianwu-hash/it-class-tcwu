@@ -70,9 +70,9 @@
           </div>
         </div>
 
-        <!-- 進階選用色碼表（預設收合，基本版直接點小畫家內建色塊即可） -->
+        <!-- 進階選用色碼表（預設收合，基本版用右鍵點小畫家內建色塊即可） -->
         <details id="palette" class="palette-box">
-          <summary><i class="fa-solid fa-swatchbook" aria-hidden="true"></i> 進階選用：範例色碼表（基本版直接點小畫家內建色塊就好，想微調再展開）</summary>
+          <summary><i class="fa-solid fa-swatchbook" aria-hidden="true"></i> 進階選用：範例色碼表（基本版用右鍵點小畫家內建色塊就好，想微調再展開）</summary>
           <div class="swatch-grid">
             <button type="button" class="swatch-btn" data-copy-value="36C76A">
               <span class="swatch-dot" style="background:#36C76A" aria-hidden="true"></span>
@@ -115,7 +115,7 @@
               <span class="swatch-info"><span class="swatch-name">加碼天空藍</span><span class="swatch-hex" data-copy-feedback>C2E8F7</span></span>
             </button>
           </div>
-          <p class="palette-lead">進階使用方式：畫黑框圖案時，用<strong>「色彩 1」（上方圓＝外框色）</strong>、<strong>「色彩 2」（下方圓＝填滿色）</strong>。想自訂色碼時，先點上方或下方圓 ➜ 點色卡複製 <strong>6 碼色碼（不含 #）</strong> ➜ 點小畫家「編輯色彩」➜ 按色碼欄右邊的 <code>×</code> 清空（原本的 <code>#</code> 不用刪）➜ 按 <kbd>Ctrl</kbd>＋<kbd>V</kbd> 貼上 ➜ 按確定，點回上方的色彩 1 再畫。</p>
+          <p class="palette-lead">進階使用方式：畫黑框圖案時，用<strong>「色彩 1」（上方圓＝外框色）</strong>、<strong>「色彩 2」（下方圓＝填滿色）</strong>。想自訂色碼時，先點上方或下方圓 ➜ 點色卡複製 <strong>6 碼色碼（不含 #）</strong> ➜ 點小畫家「編輯色彩」➜ 按色碼欄右邊的 <code>×</code> 清空（原本的 <code>#</code> 不用刪）➜ 按 <kbd>Ctrl</kbd>＋<kbd>V</kbd> 貼上 ➜ 按確定。調完自訂色碼後，請確認上方大圓已選取。</p>
         </details>
 
         <div class="shape-chips" role="group" aria-label="今天會用到的四種小畫家形狀工具">
@@ -162,17 +162,24 @@
               <p>先選「矩形」。看「形狀」右邊，上方選<strong>「實心外框」</strong>，下方點<strong>「圖形填滿」</strong>，選第二項<strong>「實心填滿」</strong>。</p>
               <details>
                 <summary style="cursor:pointer;font-weight:700">找不到「實心填滿」？點開看老師的畫面</summary>
-                <p>看紅框裡的選單。「無填滿」下面那一行就是「實心填滿」。選好後，記得點回上方的黑色大圓再畫。想畫粗一點，可把粗細調到 5 px。</p>
+                <p>看紅框裡的選單。「無填滿」下面那一行就是「實心填滿」。這張圖只看填滿選單，選色請照下一步做。想畫粗一點，可把粗細調到 5 px。</p>
                 <img src="images/paint-shape-fill.png" loading="lazy" style="max-width:100%;height:auto" alt="形狀右側下方的圖形填滿選單，第二項是實心填滿。">
               </details>
-              <p>點上方大圓（色彩 1）選黑色，點下方大圓（色彩 2）選裡面的顏色。<strong>每次換完顏色，先點回上方大圓，再按住左鍵畫。</strong></p>
+              <p><strong>開始時做一次：</strong>用左鍵點上方大圓（色彩 1），再左鍵點黑色小色票。看見黑色大圓外面有一圈藍線，就可以開始畫了。</p>
+              <p><strong>右鍵選色，左鍵畫，點空白，才換色。</strong>右鍵只點一下小色票，放開後再到畫布上畫。下方大圓會自己換色，不用點它。</p>
               <div class="action-path" role="group" aria-label="畫樹幹的選色順序">
-                <span class="action-chip">① 色彩 1 選黑色</span>
+                <span class="action-chip">① 右鍵點咖啡色小色票</span>
                 <span class="path-arrow" aria-hidden="true">➜</span>
-                <span class="action-chip chip-teal">② 色彩 2 選咖啡色</span>
+                <span class="action-chip chip-teal">② 左鍵拉出樹幹</span>
                 <span class="path-arrow" aria-hidden="true">➜</span>
-                <span class="action-chip chip-strong">③ 點回色彩 1，拉出樹幹</span>
+                <span class="action-chip chip-strong">③ 左鍵點畫布空白處</span>
               </div>
+              <details>
+                <summary style="cursor:pointer;font-weight:700">黑框變色了？上一個圖形也變色了？</summary>
+                <img src="images/paint-right-click.png" loading="lazy" style="max-width:100%;height:auto" alt="右鍵點紅色小色票後，上方黑色大圓仍有藍圈，下方大圓變成紅色。">
+                <p><strong>黑框變色：</strong>左鍵點上方大圓，再左鍵點黑色小色票。接著用右鍵點你要的內色。看圖，選紅色後，藍圈還在上面。</p>
+                <p><strong>上一個圖形也變色：</strong>虛線框還在時，右鍵點原來的顏色換回來。再用左鍵點畫布空白處，等虛線框消失才換色。</p>
+              </details>
               <div class="alt-method">
                 <strong>小技巧（一定要記住！）：</strong>形狀畫出來、<strong>虛線框還在時</strong>，都可以拖曳移動、拉邊角調大小或換顏色；一旦點外面空白處就會「印在畫布上」固定不動囉！如果固定後畫歪了，馬上按 <kbd>Ctrl</kbd>＋<kbd>Z</kbd> 復原重畫就好。
               </div>
@@ -190,8 +197,8 @@
               <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
             </div>
             <div class="step-card-body">
-              <p>選「三角形」，確認是「實心填滿」。色彩 2 選綠色，<strong>點回色彩 1</strong>，從下往上疊 3 層，下面大、上面小。</p>
-              <p>點空白處固定樹冠。換「五角星形」，色彩 2 選黃色，<strong>點回色彩 1</strong>，在樹頂畫一顆星星。</p>
+              <p>選「三角形」，<strong>右鍵點綠色小色票</strong>，用左鍵從下往上疊 3 層，下面大、上面小。每畫完一層就點空白處固定，同一種顏色不用重選。</p>
+              <p>換「五角星形」，<strong>右鍵點黃色</strong>，左鍵在樹頂拉出星星，再點空白處固定。</p>
               <div class="kid-tip" role="note">
                 <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
                 <div><strong>為什麼要用「實心填滿」由下往上疊？</strong>實心形狀會自動把底下的樹幹頂端和上一層重疊的框線蓋得乾乾淨淨，完全不用油漆桶、也不會漏色！畫歪了就立刻按 <kbd>Ctrl</kbd>＋<kbd>Z</kbd> 重來。</div>
@@ -210,7 +217,7 @@
               <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
             </div>
             <div class="step-card-body">
-              <p>選「橢圓形」和「實心填滿」。<strong>色彩 2 選喜歡的顏色，點回色彩 1，再拉出彩球。</strong>點空白處固定一顆，再換色畫下一顆。掛上 3～5 顆就能存檔交作業囉！</p>
+              <p>選「橢圓形」。<strong>右鍵點紅色，左鍵拉出第一顆彩球，點空白處固定。</strong>再右鍵點淺藍色，畫第二顆。看看第一顆還是紅色嗎？掛上 3～5 顆就能存檔交作業囉！</p>
               <div class="step-meta"><span class="book-chip"><i class="fa-solid fa-book-open" aria-hidden="true"></i> 課本 p.140</span></div>
             </div>
           </li>
@@ -325,7 +332,7 @@
                 <strong>加碼挑戰（交完基本版還有時間再升級！）：</strong>
                 <ol style="margin:8px 0 0 20px;padding:0;display:grid;gap:6px;">
                   <li>
-                    <strong>加上聖誕祝福語（課本 p.144）：</strong>色彩 1 選深色，點工具列的 <strong>A（文字工具）</strong>，在樹旁邊拉出文字框、把字體調大（約 36～48），輸入或點下面按鈕一鍵複製再按 <kbd>Ctrl</kbd>＋<kbd>V</kbd> 貼上。檢查好再點框外，文字就固定了。
+                    <strong>加上聖誕祝福語（課本 p.144）：</strong>左鍵點深色小色票，點工具列的 <strong>A（文字工具）</strong>，在樹旁邊拉出文字框、把字體調大（約 36～48），輸入或點下面按鈕一鍵複製再按 <kbd>Ctrl</kbd>＋<kbd>V</kbd> 貼上。檢查好再點框外，文字就固定了。
                     <div class="copy-text-grid" style="margin-top:8px;">
                       <button type="button" class="copy-phrase-btn" data-copy-value="聖誕快樂！">
                         <span class="copy-phrase-main">聖誕快樂！</span>
@@ -341,8 +348,8 @@
                       </button>
                     </div>
                   </li>
-                  <li><strong>升級藍天雪地（免重畫）：</strong>色彩 1 選淺藍色，選「線條」，在樹底高度從畫布<strong>最左邊緣</strong>拉到樹左邊，再從樹右邊拉到<strong>最右邊緣</strong>（頂到邊緣才不會漏色），再用工具區的油漆桶圖示點上半部空白處，上半部立刻變藍天、下半部自動留白當雪地！</li>
-                  <li><strong>補禮物盒與更多彩球：</strong>在樹下白色雪地上用「矩形＋線條」畫禮物盒、多加彩球。加裝飾不用重交。想換作品，先存檔，再到第 17 週點「修改作品／重新繳交」，選好圖後按「確認重交新版本」。</li>
+                  <li><strong>升級藍天雪地（免重畫）：</strong>左鍵點淺藍色小色票，選「線條」，在樹底高度從畫布<strong>最左邊緣</strong>拉到樹左邊，再從樹右邊拉到<strong>最右邊緣</strong>（頂到邊緣才不會漏色），再用工具區的油漆桶圖示點上半部空白處，上半部立刻變藍天、下半部自動留白當雪地！</li>
+                  <li><strong>補禮物盒與更多彩球：</strong>先用左鍵點黑色小色票，恢復黑框。再用右鍵選內色，在樹下白色雪地上用「矩形＋線條」畫禮物盒、多加彩球。加裝飾不用重交。想換作品，先存檔，再到第 17 週點「修改作品／重新繳交」，選好圖後按「確認重交新版本」。</li>
                 </ol>
               </div>
             </div>
