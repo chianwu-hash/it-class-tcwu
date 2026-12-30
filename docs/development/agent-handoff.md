@@ -1,6 +1,6 @@
 ## 發布登記
 
-- 三年級第 18 週新年賀卡已發布（#831、#832）。正式站 14 檔讀回一致，六關與努力樹目錄已登記。第 17 週聖誕樹和第 18 週賀卡均對全部三年級收件，教師依兩週作品核對過關與加分。
+- 三年級第 18 週新年賀卡已發布（#831、#832）。正式站 14 檔讀回一致，六關與努力樹目錄已登記。第 17 週聖誕樹和第 18 週賀卡均對全部三年級收件，[教師小畫家總表](../../admin-homework.html#paint-panel)依繳交週數自動分類（#834）。教師登入逐班核對與正式庫一致，原評比不變。
 
 - 2026-12-27 [中正九下考古卷總帳與收據](zhongzheng-grade9-lower-exams.md) 已更新。九下 30 卷、1,225 欄已啟用固定版本，學生入口維持關閉。542 欄掛教冊，683 欄附 AI 解析及範圍。
 
@@ -14,7 +14,7 @@
 
 | 狀態 | 執行者 | 開始時間UTC | main來源 | 基準部署 | 預期異動 | 結果／回滾 |
 |---|---|---|---|---|---|---|
-| 發布中 | codex-paint-1229 | 2026-12-30T00:13:32.4455090Z | 待合併 | dpl_6uMxc5cwX6UXutKnqubpjUudndcM | 三年級小畫家兩週繳交總表 | 僅教師後台 |
+| 已完成 | codex-paint-1229 | 2026-12-30T00:13:58.571Z | `ec138c0` | `dpl_6uMxc5cwX6UXutKnqubpjUudndcM` | admin-homework.html、shared/homework-admin.css、shared/homework-teacher.js、+shared/paint-roster.mjs | `dpl_9dcBn88RgaVeV5FQKupGVUNzV7MW`／回滾 `dpl_6uMxc5cwX6UXutKnqubpjUudndcM`（eolOnly 0） |
 | 已完成 | codex-g3w18-1229 | 2026-12-29T14:01:09.074Z | `8a737a4` | `dpl_A25aZcYhDAyaqA2vNK2oC2DatRzF` | admin-progress.html、grade3/115-1/index.html、grade3/115-1/navbar.js、shared/reward-tree-config.js、grade3/115-1/partner-practice.html、grade3/115-1/past-exam.html、grade3/115-1/quiz-library.html、grade3/115-1/quiz.html、grade4/115-1/partner-practice.html、grade4/115-1/past-exam.html、grade4/115-1/quiz-library.html、grade4/115-1/quiz.html、grade6/115-1/partner-practice.html、grade6/115-1/past-exam.html、grade6/115-1/quiz-library.html、grade6/115-1/quiz.html、grade9/115-1/partner-practice.html、grade9/115-1/past-exam.html、grade9/115-1/quiz-library.html、grade9/115-1/quiz.html、shared/quiz-workshop/generated/assets.json、+grade3/115-1/week18-content.mjs、+grade3/115-1/week18.css、+grade3/115-1/week18.html、+grade3/115-1/week18.js、+grade3/LessonPlan/115-1/Week 18.md、+grade3/115-1/images/week18/lantern-basic.webp、+grade3/115-1/images/week18/lantern-bonus.webp、+grade3/115-1/images/week18/rocket-basic.webp、+grade3/115-1/images/week18/rocket-bonus.webp | `dpl_6uMxc5cwX6UXutKnqubpjUudndcM`／回滾 `dpl_A25aZcYhDAyaqA2vNK2oC2DatRzF`（eolOnly 0） |
 | 已完成 | codex-g9s2-1226 | 2026-12-26T03:30:42.551Z | `b394843` | `dpl_vbDBB1Neztsq2WcYPRAHSCUVmS6S` | grade3/115-1/partner-practice.html、grade3/115-1/past-exam.html、grade3/115-1/quiz-library.html、grade3/115-1/quiz.html、grade4/115-1/partner-practice.html、grade4/115-1/past-exam.html、grade4/115-1/quiz-library.html、grade4/115-1/quiz.html、grade6/115-1/partner-practice.html、grade6/115-1/past-exam.html、grade6/115-1/quiz-library.html、grade6/115-1/quiz.html、grade9/115-1/partner-practice.html、grade9/115-1/past-exam.html、grade9/115-1/quiz-library.html、grade9/115-1/quiz.html、shared/quiz-library.mjs、shared/quiz-practice-scope.mjs、shared/quiz-workshop/generated/assets.json | `dpl_A25aZcYhDAyaqA2vNK2oC2DatRzF`／回滾 `dpl_vbDBB1Neztsq2WcYPRAHSCUVmS6S`（eolOnly 0） |
 
