@@ -14,7 +14,7 @@
 
 | 狀態 | 執行者 | 開始時間UTC | main來源 | 基準部署 | 預期異動 | 結果／回滾 |
 |---|---|---|---|---|---|---|
-| 發布中 | codex-easy-1231 | 2026-12-31T05:22:37.393195+00:00 | 待合併 | dpl_7v3cR9Cj3McqYS5upxUwFR9xSUdt | 第 18 週圖示化選色步驟 | 待驗收 |
+| 已完成 | codex-easy-1231 | 2026-12-31T05:23:16.774Z | `8e8414e` | `dpl_7v3cR9Cj3McqYS5upxUwFR9xSUdt` | grade3/115-1/week18.html | `dpl_8RYCdgZZ7FHzNDbcDB869LU2ZzVm`／回滾 `dpl_7v3cR9Cj3McqYS5upxUwFR9xSUdt`（eolOnly 0） |
 | 已完成 | codex-rocket-1230 | 2026-12-30T01:59:43.709Z | `135c234` | `dpl_9yTM2w5VB3Un1L6TgUGkzvxuh4Wv` | grade3/115-1/week18.html | `dpl_7v3cR9Cj3McqYS5upxUwFR9xSUdt`／回滾 `dpl_9yTM2w5VB3Un1L6TgUGkzvxuh4Wv`（eolOnly 0） |
 | 已完成 | codex-time-1230 | 2026-12-30T01:51:24.075Z | `f3f889f` | `dpl_8PVE9upTkMSMcpu53jXknbYkgCVz` | grade3/115-1/week17.html、grade3/115-1/week18.html、grade3/LessonPlan/115-1/Week 17.md、grade3/LessonPlan/115-1/Week 18.md | `dpl_9yTM2w5VB3Un1L6TgUGkzvxuh4Wv`／回滾 `dpl_8PVE9upTkMSMcpu53jXknbYkgCVz`（eolOnly 0） |
 | 已完成 | codex-right-1230 | 2026-12-30T01:27:06.839Z | `efa063e` | `dpl_Ej6KZPbdAeofGUBoLAAqpiZEUsoX` | grade3/115-1/week17.html、grade3/115-1/week18.html、grade3/LessonPlan/115-1/Week 17.md、grade3/LessonPlan/115-1/Week 18.md、+grade3/115-1/images/paint-right-click.png | `dpl_8PVE9upTkMSMcpu53jXknbYkgCVz`／回滾 `dpl_Ej6KZPbdAeofGUBoLAAqpiZEUsoX`（eolOnly 0） |
