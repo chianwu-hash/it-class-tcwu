@@ -27,6 +27,14 @@
     .paint-help{display:flex;gap:4px 24px;flex-wrap:wrap;font-size:17px}
     .paint-help summary{display:list-item;color:#075985;text-decoration:underline}
     .paint-help details[open]{flex-basis:100%}
+    .paint-start mark,#submit-work mark{background:#fef08a;color:#422006;border-radius:5px;padding:1px 5px;font-weight:900}
+    #submit-work .guide-panel-head h4,#submit-work .mock-submit-btn{font-size:clamp(18px,1.6vw,22px);line-height:1.45}
+    #submit-work .guide-cap,#submit-work .mock-btn-primary,#submit-work .mock-side-item.is-focus,#submit-work .mock-done-badge{font-size:18px;line-height:1.5}
+    #submit-work .guide-cap{margin:0}
+    #submit-work .stop-note{color:#a5270a}
+    #submit-work .received{color:#065f46;background:#d1fae5;border-radius:6px;padding:3px 6px;display:inline-block}
+    #submit-work .open-work{align-self:flex-start;background:#6d28d9;color:white;margin:0;padding:9px 18px;font-size:19px;border-radius:12px}
+    .file-help summary{font-size:18px;cursor:pointer;font-weight:800;color:#5b21b6;text-decoration:underline}
   </style>
 </head>
 <body>
@@ -177,9 +185,16 @@
               <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
             </div>
             <div class="step-card-body">
-              <p data-theme="lantern">選「矩形」，右鍵點黃色，左鍵在燈身上方畫一個扁扁的金蓋。點空白處固定。</p>
-              <p data-theme="rocket" hidden>選「三角形」，右鍵點紅色，左鍵畫一個尖頭，底邊蓋住機身上端。點空白處固定。</p>
-              <p><strong>主角完成！直接打 2027。</strong>先不用加裝飾。</p>
+              <div class="paint-start">
+                <div><b>1</b> 選形狀 <strong data-theme="lantern">▭ 矩形</strong><strong data-theme="rocket" hidden>△ 三角形</strong></div>
+              </div>
+              <div class="paint-draw">
+                <div><b>右鍵</b><span data-theme="lantern">點 <i style="background:#ffc90e"></i> 黃色</span><span data-theme="rocket" hidden>點 <i style="background:#ed1c24"></i> 紅色</span></div>
+                <div><b>左鍵</b><span data-theme="lantern">燈身上方拉扁金蓋</span><span data-theme="rocket" hidden>機身上方拉尖頭</span></div>
+                <div><b>左鍵</b>點空白處固定</div>
+              </div>
+
+
             </div>
           </li>
           <li class="step-card" data-main-step="3">
@@ -191,9 +206,13 @@
               <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
             </div>
             <div class="step-card-body">
-              <div class="action-path"><span class="action-chip">左鍵點深色小色票，點「A」</span><span class="path-arrow" aria-hidden="true">➜</span><span class="action-chip chip-teal">在右邊拉寬文字框</span><span class="path-arrow" aria-hidden="true">➜</span><span class="action-chip chip-strong">切到「英」打 2027</span></div>
-              <p>四個數字都看得見就點框外固定，不用挑字型或調粗體。</p>
-              <div class="year-help"><button type="button" class="copy-phrase-btn" data-copy-value="2027"><span class="copy-phrase-main">2027</span><span class="copy-phrase-sub" data-copy-feedback>點一下複製</span></button><p>打不出來？直接複製左邊的數字，回文字框按 <kbd>Ctrl</kbd>＋<kbd>V</kbd>。看不到 7，就把框拉寬。</p></div>
+              <div class="paint-start">
+                <div><b>1</b> 左鍵點深色 → 選 <strong>Ａ 文字</strong></div>
+                <div><b>2</b> 在右邊拉寬框 → 切到「英」打 <mark>2027</mark></div>
+                <div><b>3</b> 看見四個數字 → <strong>點框外固定</strong></div>
+              </div>
+
+              <div class="year-help"><button type="button" class="copy-phrase-btn" data-copy-value="2027"><span class="copy-phrase-main">2027</span><span class="copy-phrase-sub" data-copy-feedback>點一下複製</span></button><p>打不出來？點 2027 複製，回文字框按 <kbd>Ctrl</kbd>＋<kbd>V</kbd>。<br>少了 7？把框拉寬。</p></div>
               <div class="step-meta"><span class="book-chip">課本 p.144</span><a class="text-link" href="#submit-work">畫好了，先去交作業！</a></div>
             </div>
           </li>
@@ -209,23 +228,28 @@
             <div class="step-card-header">
               <div class="step-card-title-group">
                 <span class="step-badge">步驟 4</span>
-                <h3>存成 PNG 圖檔，上傳到三年級交作業區</h3>
+                <h3>先存檔，再交作業</h3>
               </div>
               <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
             </div>
             <div class="step-card-body">
-              <div class="action-path" role="group" aria-label="存檔步驟：按 Ctrl+S，確認左邊是圖片、檔名不用改，直接按存檔">
-                <span class="action-chip">① 小畫家按 <kbd>Ctrl</kbd>＋<kbd>S</kbd></span>
-                <span class="path-arrow" aria-hidden="true">➜</span>
-                <span class="action-chip chip-teal">② 左邊點「圖片」（檔名不用打！）</span>
-                <span class="path-arrow" aria-hidden="true">➜</span>
-                <span class="action-chip chip-strong">③ 直接按「存檔」</span>
+              <div class="action-path" aria-label="小畫家存檔順序">
+                <span class="action-chip">按 <kbd>Ctrl</kbd>＋<kbd>S</kbd></span>
+                ➜ <span class="action-chip chip-teal">左邊點「圖片」</span>
+                ➜ <span class="action-chip chip-strong">按「存檔」</span>
+                <strong>檔名不用打！</strong>
               </div>
+
+
+
+
+
+
               <!-- 存檔 ➜ 上傳 4 格模擬視窗圖解 -->
               <div class="submit-guide-grid" role="group" aria-label="存檔與上傳交作業四步驟圖解">
                 <!-- 第 1 格：小畫家存檔 -->
                 <article class="guide-panel">
-                  <div class="guide-panel-head"><span class="guide-num">1</span><h4>小畫家按 <kbd>Ctrl</kbd>＋<kbd>S</kbd> 直接存檔</h4></div>
+                  <div class="guide-panel-head"><span class="guide-num">1</span><h4>存到 <mark>圖片</mark>，按「存檔」</h4></div>
                   <div class="mock-win" aria-hidden="true">
                     <div class="mock-win-bar"><span>另存新檔</span><span class="mock-dots">─ □ ×</span></div>
                     <div class="mock-win-body">
@@ -241,26 +265,27 @@
                       </div>
                     </div>
                   </div>
-                  <p class="guide-cap">不用切注音打字！在「另存新檔」左邊點<strong>「圖片」</strong>，若老師指定「第18週」資料夾就再點進去。保留「未命名.png」，直接按右下角<strong>「存檔」</strong>。<br><span class="guide-sos">問你要不要取代？按「否」，請老師幫忙，別蓋掉舊圖。</span></p>
+                  <p class="guide-cap">保留「未命名.png」。<br><strong class="stop-note">要取代嗎？按「否」，舉手找老師。</strong></p>
                 </article>
                 <!-- 第 2 格：進交作業區選檔 -->
                 <article class="guide-panel">
-                  <div class="guide-panel-head"><span class="guide-num">2</span><h4>找第 18 週，點虛線框選檔案</h4></div>
+                  <div class="guide-panel-head"><span class="guide-num">2</span><h4>找 <mark>第 18 週</mark>，點虛線框</h4></div>
                   <div class="mock-win mock-web" aria-hidden="true">
-                    <div class="mock-win-bar"><span>交作業｜三年級資訊課</span><span class="mock-login-pill">✓ 已登入</span></div>
+                    <div class="mock-win-bar"><span>示意圖｜第 18 週賀卡</span><span class="mock-login-pill">✓ 已登入</span></div>
                     <div class="mock-web-body">
                       <div class="mock-dropzone is-focus">
                         <i class="fa-solid fa-folder-open"></i>
                         <strong>點這裡選擇作品檔案</strong>
-                        <span>（或把檔案拖進來）</span>
+
                       </div>
                     </div>
                   </div>
-                  <p class="guide-cap">按下方紫色按鈕，確認是自己的學校帳號。賀卡找<strong>第 18 週</strong>，補交聖誕樹找<strong>第 17 週</strong>，再點<strong>虛線框</strong>打開檔案總管。</p>
+                  <p class="guide-cap">用自己的學校帳號登入。<br>補交聖誕樹才選 <strong>第 17 週</strong>。</p>
+                  <a class="action open-work" href="homework.html">前往交作業區 →</a>
                 </article>
                 <!-- 第 3 格：檔案總管找到圖 -->
                 <article class="guide-panel">
-                  <div class="guide-panel-head"><span class="guide-num">3</span><h4>左邊點「圖片」➜ 選圖 ➜ 按「開啟」</h4></div>
+                  <div class="guide-panel-head"><span class="guide-num">3</span><h4>點 <mark>圖片</mark> → 選自己的圖 → 開啟</h4></div>
                   <div class="mock-win" aria-hidden="true">
                     <div class="mock-win-bar"><span>開啟</span><span class="mock-dots">─ □ ×</span></div>
                     <div class="mock-win-body">
@@ -275,29 +300,32 @@
                       </div>
                     </div>
                   </div>
-                  <p class="guide-cap">左邊點<strong>「圖片」</strong> ➜ 看縮圖，點選自己的作品（<code>未命名.png</code>）➜ 按右下角<strong>「開啟」</strong>。<br><span class="guide-sos">如果存到「第18週」或老師幫你建的資料夾，記得點進去找。</span></p>
+                  <p class="guide-cap"><strong>看縮圖</strong>，確認是自己的作品。</p>
                 </article>
                 <!-- 第 4 格：一定要按確認上傳 -->
                 <article class="guide-panel guide-panel-alert">
-                  <div class="guide-panel-head"><span class="guide-num">4</span><h4>一定要按「確認上傳交作業」！</h4></div>
+                  <div class="guide-panel-head"><span class="guide-num">4</span><h4>按 <mark>確認上傳交作業</mark></h4></div>
                   <div class="mock-win mock-web" aria-hidden="true">
-                    <div class="mock-win-bar"><span>最後一步！別忘記按送出</span></div>
+                    <div class="mock-win-bar"><span>示意圖｜只看到檔名，還沒交完！</span></div>
                     <div class="mock-web-body">
                       <div class="mock-picked">📄 已選取：未命名.png</div>
                       <div class="mock-submit-btn is-focus">確認上傳交作業</div>
-                      <div class="mock-done-arrow">⬇ 看到下面綠牌才算完成！</div>
+                      <div class="mock-done-arrow">↓ 送出後，找這行字</div>
                       <div class="mock-done-badge">✓ 已繳交・待評</div>
                     </div>
                   </div>
-                  <p class="guide-cap"><strong>看到檔名出現還沒交完喔！</strong>一定要按下<strong>「確認上傳交作業」</strong>，出現<strong>「已繳交・待評」</strong>才算交成功！</p>
+                  <p class="guide-cap">作業區出現 <strong class="received">✓ 已繳交・待評</strong> 才完成！</p>
                 </article>
               </div>
-              <div class="submit-cta-box">
-                <div class="submit-cta-text">
-                  <strong>存好檔了嗎？</strong>賀卡交<strong>第 18 週</strong>。檔名相同時，看縮圖選自己的作品。
-                </div>
-                <a class="action" href="homework.html"><i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i> 前往三年級交作業區</a>
-              </div>
+              <details class="file-help">
+                <summary>找不到圖？老師有指定資料夾嗎？</summary>
+                <p>若老師指定「第18週」，存檔和選圖都要點「圖片」→「第18週」。</p>
+              </details>
+
+
+
+
+
             </div>
           </li>
         </ol>
@@ -347,28 +375,28 @@
         </div>
         <details class="alt-method">
           <summary style="cursor:pointer;font-weight:700">🚀 火箭｜加機翼、圓窗和火焰</summary>
-          <p>選「三角形」，右鍵點紅色，在機身左右下方各畫一片機翼。換「橢圓形」，右鍵點白色，左鍵畫圓窗。再右鍵點橘色，左鍵畫火焰。每畫完一個就點空白處固定。</p>
+          <p><strong>三角形</strong> → 紅色機翼，左右各一片。<br><strong>橢圓形</strong> → 白色圓窗、橘色火焰。<br>每畫一個，點空白處固定。</p>
         </details>
         <details class="alt-method">
           <summary style="cursor:pointer;font-weight:700">🏮 紅燈籠｜加穗子、下蓋和吊繩</summary>
-            <p>選「矩形」，右鍵點黃色，在燈身下方畫一條細穗子，點空白處固定。再畫兩條，或試試下面的複製方法。</p>
+            <p>選<strong>矩形</strong> → 右鍵點黃色 → 畫一條長穗子。<br>點空白處，再畫兩條或試試複製。</p>
           <details class="alt-method">
             <summary style="cursor:pointer;font-weight:700">選做｜畫一條，變三條！複製一次，貼上兩次</summary>
             <ol style="list-style:decimal;margin:8px 0 8px 1.5em">
-              <li>畫好第一條並點空白處固定後，點工具列左邊虛線方框下的小箭頭，選「矩形」。框住整條穗子，別框到紅燈籠。</li>
-              <li>按 <kbd>Ctrl</kbd>＋<kbd>C</kbd> 複製一次，再按 <kbd>Ctrl</kbd>＋<kbd>V</kbd> 貼上。</li>
-              <li>到<strong>畫布左上角</strong>找新穗子。從虛線框裡面按住左鍵，拖到第一條旁邊。放開後點空白處固定。</li>
-              <li>再按一次 <kbd>Ctrl</kbd>＋<kbd>V</kbd>，拖好第三條，點空白處固定。不用再複製！</li>
+              <li>點虛線方框下的箭頭 →「矩形」→ 只框住穗子。</li>
+              <li>按 <kbd>Ctrl</kbd>＋<kbd>C</kbd> 複製，再按 <kbd>Ctrl</kbd>＋<kbd>V</kbd> 貼上。</li>
+              <li>從<strong>畫布左上角</strong>拖出新穗子，點空白處。</li>
+              <li>再按 <kbd>Ctrl</kbd>＋<kbd>V</kbd>，拖好第三條，點空白處。</li>
             </ol>
             <p>第一條不見了？按 <kbd>Ctrl</kbd>＋<kbd>Z</kbd> 復原，也可以直接畫完另外兩條。</p>
           </details>
-            <p>回到「形狀」選「矩形」，畫下蓋壓住穗子頂端。再用「線條」從金蓋往上拉出吊繩。</p>
+            <p><strong>矩形</strong> → 畫下蓋，蓋住穗子頂端。<br><strong>線條</strong> → 從上蓋往上畫吊繩。</p>
         </details>
         <div class="alt-method">
-          <p><strong>想換背景嗎？</strong> 左鍵點淺藍色小色票，點工具區的油漆桶圖示，再點白底變藍天，數字 0 中間如果還是白色，就再點一下。 塗錯就按 <kbd>Ctrl</kbd>＋<kbd>Z</kbd>。</p>
-          <p><strong>火箭的白雲：</strong>選「橢圓形」，在白色小色票上先點一下左鍵，再點一下右鍵，讓框和裡面都變白。用左鍵拉幾個重疊的橢圓形當雲，每畫完一個就點空白處。左鍵選回深色再寫祝福。</p>
-          <p><strong>燈籠旁的星星：</strong>選「五角星形」，左鍵點黑色恢復黑框，右鍵點黃色，左鍵畫三顆星。每畫完一顆就點空白處。再用「A」在年份下方貼上祝福。</p>
-          <div class="year-help"><button type="button" class="copy-phrase-btn" data-copy-value="新年快樂！"><span class="copy-phrase-main">新年快樂！</span><span class="copy-phrase-sub" data-copy-feedback>點一下複製</span></button><p>加裝飾不用重交。兩週都交才有加分。</p></div>
+          <p><strong>藍天</strong>　左鍵點淺藍色 → 油漆桶 → 點白底。<br>0 中間還白白的？再點一下。塗錯按 <kbd>Ctrl</kbd>＋<kbd>Z</kbd>。</p>
+          <p><strong>白雲</strong>　選橢圓形 → 白色小色票先點左鍵、再點右鍵 → 畫幾個重疊的橢圓。</p>
+          <p><strong>星星</strong>　選五角星形 → 左鍵點黑色 → 右鍵點黃色 → 畫星星。</p>
+          <div class="year-help"><button type="button" class="copy-phrase-btn" data-copy-value="新年快樂！"><span class="copy-phrase-main">新年快樂！</span><span class="copy-phrase-sub" data-copy-feedback>點一下複製</span></button><p>左鍵點深色 → 選 A → 在年份下方貼上祝福。<br>加裝飾不用重交。</p></div>
         </div>
       </div>
     </section>
@@ -379,13 +407,13 @@
         <div class="quick-grid">
           <article>
             <h3><i class="fa-solid fa-keyboard" aria-hidden="true"></i> 中英打六關</h3>
-            <p>本週練國語閱讀階梯二〈拜訪火燒島〉與英語 I Can Read，從本週已保存的進度繼續。</p>
+            <p>接著練〈拜訪火燒島〉和 I Can Read。</p>
             <div class="step-meta"><span class="book-chip">閱讀階梯二・英語 I Can Read</span></div>
             <div class="quick-actions"><a class="action" href="#typing">開始第 18 週六關</a></div>
           </article>
           <article>
             <h3><i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i> 中英打基礎</h3>
-            <p>想練習注音選字或英文指法？選一項從自己的進度接著練。</p>
+            <p>選中打或英打，接著上次練。</p>
             <div class="step-meta"><span class="book-chip">課本 p.102–103、119–122</span></div>
             <div class="quick-actions">
               <a class="action" href="zhuyin-foundation.html">中打基礎</a>
@@ -394,7 +422,7 @@
           </article>
           <article>
             <h3><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i> 考前練功坊</h3>
-            <p>期末考快到了！選一科已教過的單元練題，答錯時看看解析再想一次。</p>
+            <p>選學過的單元，答錯看解析。</p>
             <div class="step-meta"><span class="book-chip">校本各科題庫</span></div>
             <div class="quick-actions"><a class="action" href="quiz-library.html">前往考前練功坊</a></div>
           </article>
