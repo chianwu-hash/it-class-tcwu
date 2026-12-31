@@ -9,6 +9,12 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <link rel="stylesheet" href="week17.css?v=20261224-guide">
   <link rel="stylesheet" href="../../shared/image-lightbox.css?v=20261111">
+  <style>
+    #submit-work .paint-save-tip p{margin:8px 0;font-size:clamp(18px,1.6vw,22px);line-height:1.7}
+    .paint-save-tip strong{display:inline-block;padding:1px 9px;border-radius:8px;background:#dbeafe;color:#1e40af}
+    .paint-save-tip p+p strong{background:#ccfbf1;color:#115e59}
+    .paint-save-tip b{color:#78350f;background:#fef3c7}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到本週任務</a>
@@ -241,19 +247,20 @@
               <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
             </div>
             <div class="step-card-body">
-              <div class="action-path" role="group" aria-label="存檔步驟：按 Ctrl+S，確認左邊是圖片、檔名不用改，直接按存檔">
-                <span class="action-chip">① 小畫家按 <kbd>Ctrl</kbd>＋<kbd>S</kbd></span>
-                <span class="path-arrow" aria-hidden="true">➜</span>
-                <span class="action-chip chip-teal">② 左邊點「圖片」（檔名不用打！）</span>
-                <span class="path-arrow" aria-hidden="true">➜</span>
-                <span class="action-chip chip-strong">③ 直接按「存檔」</span>
+              <div class="action-path" role="group" aria-label="回到小畫家存檔">
+                <strong>先回到小畫家</strong>
+                <span aria-hidden="true">➜</span>
+                <span class="action-chip chip-strong">按左上角 💾「存檔」鈕</span>
               </div>
-
+              <div class="paint-save-tip">
+                <p><strong>第一次存檔</strong>　「另存新檔」→ 點「圖片」→ 按「存檔」。<b>檔名不用打！</b></p>
+                <p><strong>第二次存同一張圖</strong>　直接更新原檔，<b>不會再跳出「另存新檔」</b>。</p>
+              </div>
               <!-- 存檔 ➜ 上傳 4 格模擬視窗圖解 -->
               <div class="submit-guide-grid" role="group" aria-label="存檔與上傳交作業四步驟圖解">
                 <!-- 第 1 格：小畫家存檔 -->
                 <article class="guide-panel">
-                  <div class="guide-panel-head"><span class="guide-num">1</span><h4>小畫家按 <kbd>Ctrl</kbd>＋<kbd>S</kbd> 直接存檔</h4></div>
+                  <div class="guide-panel-head"><span class="guide-num">1</span><h4>第一次存檔：點「圖片」→ 按「存檔」</h4></div>
                   <div class="mock-win" aria-hidden="true">
                     <div class="mock-win-bar"><span>另存新檔</span><span class="mock-dots">─ □ ×</span></div>
                     <div class="mock-win-body">
@@ -269,7 +276,7 @@
                       </div>
                     </div>
                   </div>
-                  <p class="guide-cap">不用切注音打字！在「另存新檔」左邊點<strong>「圖片」</strong>，保留「未命名.png」，直接按右下角<strong>「存檔」</strong>。<br><span class="guide-sos">問你要不要取代？按「否」，請老師幫忙，別蓋掉舊圖。</span></p>
+                  <p class="guide-cap">保留「未命名.png」。<br><span class="guide-sos">問你要不要取代？按「否」，請老師幫忙，別蓋掉舊圖。</span></p>
                 </article>
 
                 <!-- 第 2 格：進交作業區選檔 -->
