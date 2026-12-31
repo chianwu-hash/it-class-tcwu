@@ -9,6 +9,25 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <link rel="stylesheet" href="week18.css?v=20261229">
   <link rel="stylesheet" href="../../shared/image-lightbox.css?v=20261111">
+  <style>
+    .paint-start,.paint-draw,.paint-help{font-size:clamp(18px,1.65vw,23px);line-height:1.5}
+    .paint-start>div,.paint-draw>div{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap}
+    .paint-start>div{padding:5px 0}
+    .paint-start b{background:#075985;color:white;border-radius:50%;width:1.6em;text-align:center}
+    .paint-start strong{color:#075985;background:#e0f2fe;padding:2px 10px;border-radius:8px}
+    .paint-start i,.paint-draw i{display:inline-block;width:1em;height:1em;border:2px solid #172554;border-radius:50%;vertical-align:-.13em}
+    .paint-start .paint-oval{width:1.5em;background:white}
+    .paint-start .paint-body{border-radius:5px;height:1.2em;background:white}
+    .paint-start .paint-black{background:black;outline:2px solid #0284c7;outline-offset:2px;margin-right:4px}
+    .paint-draw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:10px;margin:14px 0;font-weight:800}
+    .paint-draw>div{background:#ecfdf5;color:#064e3b;padding:10px;border-radius:12px}
+    .paint-draw b{padding:3px 10px;background:#047857;color:white;border-radius:8px}
+    .paint-draw>div:first-child{background:#fff1e4;color:#7c2d12}
+    .paint-draw>div:first-child b{background:#b9380b}
+    .paint-help{display:flex;gap:4px 24px;flex-wrap:wrap;font-size:17px}
+    .paint-help summary{display:list-item;color:#075985;text-decoration:underline}
+    .paint-help details[open]{flex-basis:100%}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到本週任務</a>
@@ -123,23 +142,30 @@
               <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
             </div>
             <div class="step-card-body">
-              <p>先選<span data-theme="lantern">「橢圓形」</span><span data-theme="rocket" hidden>「圓角矩形」</span>。看「形狀」右邊，上方選<strong>「實心外框」</strong>，下方點<strong>「圖形填滿」</strong>，選第二項<strong>「實心填滿」</strong>。</p>
+              <div class="paint-start">
+                <div><b>1</b> 選形狀 <strong data-theme="lantern"><i class="paint-oval"></i> 橢圓形</strong><strong data-theme="rocket" hidden><i class="paint-body"></i> 圓角矩形</strong></div>
+                <div><b>2</b> 形狀右邊 <strong>上方：實心外框</strong><strong>下方：實心填滿（第 2 項）</strong></div>
+                <div><b>3</b> 左鍵點 <strong><i class="paint-black"></i> 上方大圓</strong> → 再點黑色小色票</div>
+              </div>
+              <div class="paint-draw">
+                <div><b>右鍵</b><span data-theme="lantern">點 <i style="background:#ed1c24"></i> 紅色小色票</span><span data-theme="rocket" hidden>點 <i style="background:#99d9ea"></i> 淺藍色小色票</span></div>
+                <div><b>左鍵</b><span data-theme="lantern">拉出胖橢圓</span><span data-theme="rocket" hidden>往下拉長機身</span></div>
+                <div><b>左鍵</b>點空白處固定</div>
+              </div>
+              <div class="paint-help">
               <details>
-                <summary style="cursor:pointer;font-weight:700">找不到「實心填滿」？點開看老師的畫面</summary>
+                <summary style="cursor:pointer;font-weight:700">找不到填滿？看圖</summary>
                 <p>看紅框裡的選單。「無填滿」下面那一行就是「實心填滿」。這張圖只看填滿選單，選色請照下一步做。想畫粗一點，可把粗細調到 5 px。</p>
                 <img src="images/paint-shape-fill.png" loading="lazy" style="max-width:100%;height:auto" alt="形狀右側下方的圖形填滿選單，第二項是實心填滿。">
               </details>
-              <p><strong>開始時做一次：</strong>用左鍵點上方大圓（色彩 1），再左鍵點黑色小色票。看見黑色大圓外面有一圈藍線，就可以開始畫了。</p>
-              <p><strong>右鍵選色，左鍵畫，點空白，才換色。</strong>右鍵只點一下小色票，放開後再到畫布上畫。下方大圓會自己換色，不用點它。</p>
-              <div class="action-path"><span class="action-chip"><span data-theme="lantern">右鍵點紅色</span><span data-theme="rocket" hidden>右鍵點淺藍色</span></span><span class="path-arrow" aria-hidden="true">➜</span><span class="action-chip chip-teal">左鍵拖出形狀</span><span class="path-arrow" aria-hidden="true">➜</span><span class="action-chip chip-strong">左鍵點空白處固定</span></div>
-              <p><span data-theme="lantern">按住左鍵拉一個胖胖的紅橢圓，上下留一點空間。</span><span data-theme="rocket" hidden>按住左鍵往下拉一個直立的圓角矩形，上面要留位置給火箭頭。</span></p>
-              <div class="alt-method">虛線框還在時可以移動和調整大小。畫歪又點到框外了？按 <kbd>Ctrl</kbd>＋<kbd>Z</kbd> 復原。</div>
               <details>
-                <summary style="cursor:pointer;font-weight:700">黑框變色了？上一個圖形也變色了？</summary>
+                <summary style="cursor:pointer;font-weight:700">畫歪了？顏色不對？</summary>
+                <p>虛線框還在就能移動、調大小。畫錯按 <kbd>Ctrl</kbd>＋<kbd>Z</kbd>。上面留空給金蓋或尖頭。</p>
                 <img src="images/paint-right-click.png" loading="lazy" style="max-width:100%;height:auto" alt="右鍵點紅色小色票後，上方黑色大圓仍有藍圈，下方大圓變成紅色。">
                 <p><strong>黑框變色：</strong>左鍵點上方大圓，再左鍵點黑色小色票。接著用右鍵點你要的內色。看圖，選紅色後，藍圈還在上面。</p>
                 <p><strong>上一個圖形也變色：</strong>虛線框還在時，右鍵點原來的顏色換回來。再用左鍵點畫布空白處，等虛線框消失才換色。</p>
               </details>
+              </div>
             </div>
           </li>
           <li class="step-card" data-main-step="2">
