@@ -14,6 +14,7 @@
 
 | 狀態 | 執行者 | 開始時間UTC | main來源 | 基準部署 | 預期異動 | 結果／回滾 |
 |---|---|---|---|---|---|---|
+| 發布中 | codex-save-1231 | 2026-12-31T06:07:33.724633+00:00 | 待合併 | dpl_DRsRMZADbCwaHE1yexkdJ91sSmti | 第 17、18 週改按小畫家存檔鈕 | 待驗收 |
 | 已完成 | codex-steps-1231 | 2026-12-31T05:29:55.108Z | `c51d617` | `dpl_8RYCdgZZ7FHzNDbcDB869LU2ZzVm` | grade3/115-1/week18.html | `dpl_DRsRMZADbCwaHE1yexkdJ91sSmti`／回滾 `dpl_8RYCdgZZ7FHzNDbcDB869LU2ZzVm`（eolOnly 0） |
 | 已完成 | codex-easy-1231 | 2026-12-31T05:23:16.774Z | `8e8414e` | `dpl_7v3cR9Cj3McqYS5upxUwFR9xSUdt` | grade3/115-1/week18.html | `dpl_8RYCdgZZ7FHzNDbcDB869LU2ZzVm`／回滾 `dpl_7v3cR9Cj3McqYS5upxUwFR9xSUdt`（eolOnly 0） |
 | 已完成 | codex-rocket-1230 | 2026-12-30T01:59:43.709Z | `135c234` | `dpl_9yTM2w5VB3Un1L6TgUGkzvxuh4Wv` | grade3/115-1/week18.html | `dpl_7v3cR9Cj3McqYS5upxUwFR9xSUdt`／回滾 `dpl_9yTM2w5VB3Un1L6TgUGkzvxuh4Wv`（eolOnly 0） |

@@ -36,6 +36,12 @@
     #submit-work .open-work{align-self:flex-start;background:#6d28d9;color:white;margin:0;padding:9px 18px;font-size:19px;border-radius:12px}
     .file-help summary{font-size:18px;cursor:pointer;font-weight:800;color:#5b21b6;text-decoration:underline}
   </style>
+  <style>
+    #submit-work .paint-save-tip p{margin:8px 0;font-size:clamp(18px,1.6vw,22px);line-height:1.7}
+    .paint-save-tip strong{display:inline-block;padding:1px 9px;border-radius:8px;background:#dbeafe;color:#1e40af}
+    .paint-save-tip p+p strong{background:#ccfbf1;color:#115e59}
+    .paint-save-tip b{color:#78350f;background:#fef3c7}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到本週任務</a>
@@ -233,23 +239,20 @@
               <button type="button" class="step-check-btn" aria-pressed="false"><i class="fa-regular fa-circle-check" aria-hidden="true"></i> 我做完了</button>
             </div>
             <div class="step-card-body">
-              <div class="action-path" aria-label="小畫家存檔順序">
-                <span class="action-chip">按 <kbd>Ctrl</kbd>＋<kbd>S</kbd></span>
-                ➜ <span class="action-chip chip-teal">左邊點「圖片」</span>
-                ➜ <span class="action-chip chip-strong">按「存檔」</span>
-                <strong>檔名不用打！</strong>
+              <div class="action-path" role="group" aria-label="回到小畫家存檔">
+                <strong>先回到小畫家</strong>
+                <span aria-hidden="true">➜</span>
+                <span class="action-chip chip-strong">按左上角 💾「存檔」鈕</span>
               </div>
-
-
-
-
-
-
+              <div class="paint-save-tip">
+                <p><strong>第一次存檔</strong>　「另存新檔」→ 點「圖片」→ 按「存檔」。<b>檔名不用打！</b></p>
+                <p><strong>第二次存同一張圖</strong>　直接更新原檔，<b>不會再跳出「另存新檔」</b>。</p>
+              </div>
               <!-- 存檔 ➜ 上傳 4 格模擬視窗圖解 -->
               <div class="submit-guide-grid" role="group" aria-label="存檔與上傳交作業四步驟圖解">
                 <!-- 第 1 格：小畫家存檔 -->
                 <article class="guide-panel">
-                  <div class="guide-panel-head"><span class="guide-num">1</span><h4>存到 <mark>圖片</mark>，按「存檔」</h4></div>
+                  <div class="guide-panel-head"><span class="guide-num">1</span><h4>第一次存檔：點 <mark>圖片</mark> → 按「存檔」</h4></div>
                   <div class="mock-win" aria-hidden="true">
                     <div class="mock-win-bar"><span>另存新檔</span><span class="mock-dots">─ □ ×</span></div>
                     <div class="mock-win-body">
